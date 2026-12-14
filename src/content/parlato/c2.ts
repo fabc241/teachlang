@@ -1,0 +1,230 @@
+import type { Esercizio, Parlato } from '../tipi';
+
+// Speaking C2 — one set per unit, with the words and grammar of its lessons.
+// Each set: six sentences to read aloud and three questions to answer aloud.
+//
+// In the accepted answers: * = any word (even a few words in a row), # = a number.
+// Contractions and full forms count the same (I've = I have), numbers also in digits.
+// To fix a sentence just edit it here.
+
+type SenzaId<T> = T extends unknown ? Omit<T, 'id'> : never;
+
+function parlato(id: string, dati: Omit<Parlato, 'id' | 'esercizi' | 'livello'>, esercizi: SenzaId<Esercizio>[]): Parlato {
+  return { id, livello: 'C2', ...dati, esercizi: esercizi.map((e, i) => ({ ...e, id: `${id}-e${i + 1}` }) as Esercizio) };
+}
+
+export const PARLATI_C2: Parlato[] = [
+  parlato(
+    'c2-par-1',
+    { titolo: 'Il registro e il garbo', descrizione: 'Chiedi con garbo, di\' di no con gentilezza, evita di ripetere.', unitaId: 'c2-u1' },
+    [
+      { tipo: 'leggi', testo: 'Would you mind opening the window?', traduzione: 'Le dispiacerebbe aprire la finestra?' },
+      { tipo: 'leggi', testo: 'I was wondering if you could help me.', traduzione: 'Mi chiedevo se potesse aiutarmi.' },
+      { tipo: 'leggi', testo: "I'm afraid that is not possible.", traduzione: 'Temo che non sia possibile.' },
+      { tipo: 'leggi', testo: 'I love chocolate, and so does my brother.', traduzione: 'Amo il cioccolato, e anche mio fratello.' },
+      { tipo: 'leggi', testo: "I'd love to, but I can't.", traduzione: 'Mi piacerebbe, ma non posso.' },
+      { tipo: 'leggi', testo: 'Please accept our sincere apologies.', traduzione: 'Vi preghiamo di accettare le nostre sincere scuse.' },
+      {
+        tipo: 'rispondi',
+        domanda: 'Would you mind lending me your pen?',
+        traduzione: 'Ti dispiacerebbe prestarmi la penna?',
+        suggerimento: 'Di\' che non ti dispiace: Not at all.',
+        risposte: ['Not at all.', 'Not at all, here you are.', 'Not at all, here it is.', 'No, not at all.', 'Of course not.', 'Of course not, here you are.'],
+        esempio: 'Not at all, here you are.',
+        spiegazione: 'Would you mind = ti dispiace? Se va bene: Not at all.',
+      },
+      {
+        tipo: 'rispondi',
+        domanda: 'I enjoy walking in the rain.',
+        traduzione: 'Mi piace camminare sotto la pioggia.',
+        suggerimento: "Di' che piace anche a te, con So do I.",
+        risposte: ['So do I.', 'I do too.', 'So do I, actually.', 'So do I *.'],
+        esempio: 'So do I.',
+        spiegazione: 'So + ausiliare + soggetto = anch\'io.',
+      },
+      {
+        tipo: 'rispondi',
+        domanda: 'Could you work late tonight?',
+        traduzione: 'Potresti fare tardi stasera?',
+        suggerimento: "Rifiuta con garbo: I'm afraid I can't.",
+        risposte: ["I'm afraid I can't.", "I'm afraid I can't *.", "I'm afraid not.", "I'm afraid I can't work late tonight."],
+        esempio: "I'm afraid I can't work late tonight.",
+        spiegazione: "I'm afraid è un modo cortese di dare una cattiva notizia.",
+      },
+    ],
+  ),
+  parlato(
+    'c2-par-2',
+    { titolo: 'Strutture avanzate', descrizione: 'Più… più…, per quanto, whose, le espressioni fisse con -ing.', unitaId: 'c2-u2' },
+    [
+      { tipo: 'leggi', testo: 'The more you practise, the better you get.', traduzione: 'Più ti eserciti, più migliori.' },
+      { tipo: 'leggi', testo: "However hard I try, I can't open it.", traduzione: 'Per quanto mi sforzi, non riesco ad aprirlo.' },
+      { tipo: 'leggi', testo: 'Whatever you decide, I will support you.', traduzione: 'Qualunque cosa tu decida, ti sosterrò.' },
+      { tipo: 'leggi', testo: 'The woman whose car was stolen is here.', traduzione: 'La donna a cui hanno rubato la macchina è qui.' },
+      { tipo: 'leggi', testo: "It's no use complaining.", traduzione: 'È inutile lamentarsi.' },
+      { tipo: 'leggi', testo: "There's no point in waiting any longer.", traduzione: 'Non ha senso aspettare ancora.' },
+      {
+        tipo: 'rispondi',
+        domanda: 'Does practice help you learn a language?',
+        traduzione: 'Esercitarsi aiuta a imparare una lingua?',
+        suggerimento: 'Rispondi con The more you practise, the better you get.',
+        risposte: [
+          'The more you practise, the better you get.',
+          'The more I practise, the better I get.',
+          'The more you practise, the better.',
+          'Yes, the more you practise, the better you get.',
+          'Yes, the more I practise, the better I get.',
+        ],
+        esempio: 'Yes, the more you practise, the better you get.',
+        spiegazione: 'The + comparativo, the + comparativo = più… più…',
+      },
+      {
+        tipo: 'rispondi',
+        domanda: 'Is it worth visiting your city?',
+        traduzione: 'Vale la pena visitare la tua città?',
+        suggerimento: 'Rispondi con It is worth visiting.',
+        risposte: ['It is worth visiting.', 'Yes, it is worth visiting.', 'It is really worth visiting.', 'Yes, it is well worth visiting.', 'It is well worth visiting.', 'It is worth visiting *.'],
+        esempio: 'Yes, it is well worth visiting.',
+        spiegazione: "It's worth + forma in -ing.",
+      },
+      {
+        tipo: 'rispondi',
+        domanda: 'Do you give up easily?',
+        traduzione: 'Ti arrendi facilmente?',
+        suggerimento: 'Rispondi con No matter how hard it is, I never give up.',
+        risposte: [
+          'No matter how hard it is, I never give up.',
+          'However hard it is, I never give up.',
+          'No, no matter how hard it is, I never give up.',
+          'No, however hard it is, I never give up.',
+          'No, I never give up.',
+        ],
+        esempio: 'No matter how hard it is, I never give up.',
+        spiegazione: 'No matter how + aggettivo = per quanto…',
+      },
+    ],
+  ),
+  parlato(
+    'c2-par-3',
+    { titolo: 'Descrivere e raccontare con stile', descrizione: 'Aggettivi composti, verbi precisi, avverbi che rinforzano.', unitaId: 'c2-u3' },
+    [
+      { tipo: 'leggi', testo: 'We took a three-hour flight to Rome.', traduzione: 'Abbiamo preso un volo di tre ore per Roma.' },
+      { tipo: 'leggi', testo: 'She is a very well-known writer.', traduzione: 'È una scrittrice molto famosa.' },
+      { tipo: 'leggi', testo: 'We strolled along the beach at sunset.', traduzione: 'Abbiamo passeggiato lungo la spiaggia al tramonto.' },
+      { tipo: 'leggi', testo: 'He muttered something under his breath.', traduzione: 'Ha borbottato qualcosa sottovoce.' },
+      { tipo: 'leggi', testo: 'I was absolutely exhausted after the trip.', traduzione: 'Dopo il viaggio ero esausto.' },
+      { tipo: 'leggi', testo: 'It was bitterly cold, so we stayed inside.', traduzione: 'Faceva un freddo pungente, così siamo rimasti dentro.' },
+      {
+        tipo: 'rispondi',
+        domanda: 'How was your last holiday?',
+        traduzione: "Com'è stata la tua ultima vacanza?",
+        suggerimento: 'Rispondi con un aggettivo forte: absolutely wonderful, utterly boring…',
+        risposte: ['It was absolutely *.', 'It was utterly *.', 'It was completely *.', 'Absolutely *.'],
+        esempio: 'It was absolutely wonderful.',
+        spiegazione: 'Con un aggettivo estremo si usa absolutely, non very.',
+      },
+      {
+        tipo: 'rispondi',
+        domanda: 'What kind of home would you like to live in?',
+        traduzione: 'In che tipo di casa ti piacerebbe vivere?',
+        suggerimento: 'Rispondi con un aggettivo composto: a two-bedroom flat…',
+        risposte: ['I would like to live in a * flat.', 'I would like to live in a * house.', 'A * flat.', 'A * house.', 'I would like a * flat.', 'I would like a * house.'],
+        esempio: 'I would like to live in a two-bedroom flat.',
+        spiegazione: 'Nell\'aggettivo composto il nome resta singolare: two-bedroom.',
+      },
+      {
+        tipo: 'rispondi',
+        domanda: 'Is it a long walk to the station?',
+        traduzione: 'È lunga la strada fino alla stazione?',
+        suggerimento: 'Rispondi con a ten-minute walk.',
+        risposte: ['It is a ten-minute walk.', 'It is a * walk.', 'No, it is a * walk.', 'No, it is only a * walk.', 'It is only a * walk.'],
+        esempio: 'No, it is only a ten-minute walk.',
+        spiegazione: 'Numero + nome singolare + nome: a ten-minute walk.',
+      },
+    ],
+  ),
+  parlato(
+    'c2-par-4',
+    { titolo: 'Parole e sfumature', descrizione: 'Proverbi, parole che si confondono, verbi formali, stile dei giornali.', unitaId: 'c2-u4' },
+    [
+      { tipo: 'leggi', testo: 'The weather will affect the match.', traduzione: 'Il tempo influirà sulla partita.' },
+      { tipo: 'leggi', testo: 'It was a historic day for the town.', traduzione: 'È stata una giornata storica per la città.' },
+      { tipo: 'leggi', testo: 'Better late than never.', traduzione: 'Meglio tardi che mai.' },
+      { tipo: 'leggi', testo: 'Actions speak louder than words.', traduzione: 'I fatti contano più delle parole.' },
+      { tipo: 'leggi', testo: 'All visitors must comply with the rules.', traduzione: 'Tutti i visitatori devono rispettare le regole.' },
+      { tipo: 'leggi', testo: 'There has been a sharp rise in prices.', traduzione: 'Si è registrato un forte aumento dei prezzi.' },
+      {
+        tipo: 'rispondi',
+        domanda: 'What would you say to a friend who is always late?',
+        traduzione: 'Che cosa diresti a un amico che arriva sempre in ritardo?',
+        suggerimento: 'Rispondi con Better late than never!',
+        risposte: ['Better late than never.', 'I would say better late than never.', 'I would say, better late than never.'],
+        esempio: 'I would say better late than never.',
+        spiegazione: 'È un proverbio: meglio tardi che mai.',
+      },
+      {
+        tipo: 'rispondi',
+        domanda: 'Do you believe that actions speak louder than words?',
+        traduzione: 'Credi che i fatti contino più delle parole?',
+        suggerimento: "Rispondi con Yes, I do. oppure No, I don't.",
+        risposte: ['Yes, I do.', 'Yes, I do *.', "No, I don't.", "No, I don't *."],
+        esempio: 'Yes, I do, because people can say anything.',
+        spiegazione: 'Yes, I do. / No, I don\'t. + un motivo.',
+      },
+      {
+        tipo: 'rispondi',
+        domanda: 'Is your country famous for anything historic?',
+        traduzione: 'Il tuo paese è famoso per qualcosa di storico?',
+        suggerimento: 'Rispondi con Yes, it is famous for its historic…',
+        risposte: ['Yes, it is famous for its historic *.', 'Yes, it is famous for its *.', 'Yes, it is famous for *.', 'No, not really.', 'Not really.'],
+        esempio: 'Yes, it is famous for its historic towns.',
+        spiegazione: 'Historic = importante nella storia.',
+      },
+    ],
+  ),
+  parlato(
+    'c2-par-5',
+    { titolo: 'Argomentare e persuadere', descrizione: 'Dai un\'opinione con prudenza, usa l\'understatement, chiudi una mail formale.', unitaId: 'c2-u5' },
+    [
+      { tipo: 'leggi', testo: 'It could be argued that the plan is not realistic.', traduzione: 'Si potrebbe sostenere che il piano non sia realistico.' },
+      { tipo: 'leggi', testo: 'Granted, it is expensive, but it is worth it.', traduzione: 'Certo, è caro, ma ne vale la pena.' },
+      { tipo: 'leggi', testo: 'While it is true that cars are useful, they cause pollution.', traduzione: 'Se è vero che le auto sono utili, causano inquinamento.' },
+      { tipo: 'leggi', testo: 'On balance, the benefits outweigh the risks.', traduzione: 'A conti fatti, i vantaggi superano i rischi.' },
+      { tipo: 'leggi', testo: "It wasn't bad, to be honest.", traduzione: 'Non era male, a dire il vero.' },
+      { tipo: 'leggi', testo: 'I look forward to hearing from you.', traduzione: 'Attendo una sua risposta.' },
+      {
+        tipo: 'rispondi',
+        domanda: 'Do you think cities should ban cars?',
+        traduzione: 'Pensi che le città dovrebbero vietare le auto?',
+        suggerimento: "Dai un'opinione con prudenza: It could be argued that…",
+        risposte: ['It could be argued that *.', 'I think *.', "I don't think *.", 'Yes, I think *.', "No, I don't think *."],
+        esempio: 'It could be argued that cities would be quieter.',
+        spiegazione: 'It could be argued that = si potrebbe sostenere che.',
+      },
+      {
+        tipo: 'rispondi',
+        domanda: 'How was the film you saw last week?',
+        traduzione: "Com'era il film che hai visto la settimana scorsa?",
+        suggerimento: 'Rispondi con Not bad. (vuol dire: abbastanza o molto buono).',
+        risposte: ['Not bad.', 'Not bad at all.', 'It was not bad.', 'It was not bad at all.', 'Not bad *.'],
+        esempio: 'It was not bad at all.',
+        spiegazione: 'Not bad è un esempio di understatement.',
+      },
+      {
+        tipo: 'rispondi',
+        domanda: 'How would you close a formal email?',
+        traduzione: 'Come chiuderesti una mail formale?',
+        suggerimento: 'Rispondi con I look forward to hearing from you.',
+        risposte: [
+          'I look forward to hearing from you.',
+          'I would close it with I look forward to hearing from you.',
+          'I would write I look forward to hearing from you.',
+          'Yours sincerely.',
+          'Yours faithfully.',
+        ],
+        esempio: 'I look forward to hearing from you.',
+        spiegazione: 'Nella chiusura: I look forward to hearing from you + Yours sincerely / faithfully.',
+      },
+    ],
+  ),
+];

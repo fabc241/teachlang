@@ -1,0 +1,50 @@
+[
+  { "id": 401, "livello": "C2", "testo": "Would you mind to close the door? She doesn't like fish and neither do he. I am afraid of I cannot come tonight. I am writing to inquiry about the job.",
+    "errori": [
+      { "originale": "mind to close", "deve": ["mind closing"] },
+      { "originale": "neither do he", "deve": ["neither does he"] },
+      { "originale": "afraid of I cannot", "deve": ["afraid I cannot", "afraid that I cannot"] },
+      { "originale": "to inquiry", "deve": ["to inquire", "to enquire"] } ] },
+  { "id": 402, "livello": "C2", "testo": "The harder you try, harder it gets. No matter how clever is she, she makes mistakes. It's no good to argue with him. The woman whom husband works here is my aunt.",
+    "errori": [
+      { "originale": "harder it gets", "deve": ["the harder it gets"] },
+      { "originale": "how clever is she", "deve": ["clever she is"] },
+      { "originale": "no good to argue", "deve": ["no good arguing"] },
+      { "originale": "whom husband", "deve": ["whose husband"] } ] },
+  { "id": 403, "livello": "C2", "testo": "I can't hardly breathe in this room. He is a five-years-old boy. We took a ten-minutes walk. It was a three-courses meal.",
+    "errori": [
+      { "originale": "can't hardly", "deve": ["can hardly"] },
+      { "originale": "five-years-old", "deve": ["five-year-old"] },
+      { "originale": "ten-minutes walk", "deve": ["ten-minute walk"] },
+      { "originale": "three-courses meal", "deve": ["three-course meal"] } ] },
+  { "id": 404, "livello": "C2", "testo": "Two men stole a jewellery shop in the centre. The new rules will not effect us. This is a historical moment for the club. They stole the museum last year.",
+    "errori": [
+      { "originale": "stole a jewellery shop", "deve": ["robbed a jewellery shop"] },
+      { "originale": "will not effect us", "deve": ["not affect us"] },
+      { "originale": "a historical moment", "deve": ["a historic moment"] },
+      { "originale": "stole the museum", "deve": ["robbed the museum"] } ] },
+  { "id": 405, "livello": "C2", "testo": "There was a sharp decline of the birth rate. The company complies to the regulations. Students must abide with the rules. He dwelled about his mistakes for years.",
+    "errori": [
+      { "originale": "decline of the birth rate", "deve": ["decline in the birth rate", "decline in birth rate"] },
+      { "originale": "complies to the", "deve": ["complies with the"] },
+      { "originale": "abide with the", "deve": ["abide by the"] },
+      { "originale": "dwelled about", "deve": ["dwelled on"] } ] },
+  { "id": 406, "livello": "C2", "testo": "Dear Sir or Madam, I am writing for inform you about a mistake. The delivery was late, however it arrived intact. I look forward to meet you next week. Yours sincerely, Paolo Bianchi.",
+    "errori": [
+      { "originale": "writing for inform", "deve": ["writing to inform"] },
+      { "originale": "late, however it", "deve": ["late, but it", "late; however, it"] },
+      { "originale": "look forward to meet", "deve": ["forward to meeting"] },
+      { "originale": "Yours sincerely", "deve": ["Yours faithfully"] } ] },
+  { "id": 407, "livello": "C2", "testo": "I am not understand this chapter. Much he tries, he always fails. The more you read, more you know. Hard I try, I can't remember her name.",
+    "errori": [
+      { "originale": "I am not understand", "deve": ["do not understand", "don't understand"] },
+      { "originale": "Much he tries", "deve": ["Much as he tries"] },
+      { "originale": "more you know", "deve": ["the more you know"] },
+      { "originale": "Hard I try", "deve": ["Hard as I try"] } ] },
+  { "id": 408, "livello": "C2", "testo": "It is worth to visit the castle. I couldn't help to cry at the end. The lack of jobs are worrying. She and her brother likes jazz and so does I.",
+    "errori": [
+      { "originale": "worth to visit", "deve": ["worth visiting"] },
+      { "originale": "help to cry", "deve": ["help crying"] },
+      { "originale": "lack of jobs are", "deve": ["jobs is"] },
+      { "originale": "so does I", "deve": ["so do I"] } ] }
+]

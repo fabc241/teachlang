@@ -1,0 +1,843 @@
+[
+  {
+    "caso": {
+      "id": 401,
+      "livello": "C2",
+      "testo": "Would you mind to close the door? She doesn't like fish and neither do he. I am afraid of I cannot come tonight. I am writing to inquiry about the job.",
+      "errori": [
+        {
+          "originale": "mind to close",
+          "deve": [
+            "mind closing"
+          ]
+        },
+        {
+          "originale": "neither do he",
+          "deve": [
+            "neither does he"
+          ]
+        },
+        {
+          "originale": "afraid of I cannot",
+          "deve": [
+            "afraid I cannot",
+            "afraid that I cannot"
+          ]
+        },
+        {
+          "originale": "to inquiry",
+          "deve": [
+            "to inquire",
+            "to enquire"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Would you mind closing the door? She doesn't like fish and neither does he. I am afraid I cannot come tonight. I am writing to inquire about the job.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 4176,
+    "msSpiegazioni": 0,
+    "token": 41,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "to close",
+          "corretto": "closing",
+          "inizio": 15,
+          "fine": 23,
+          "prima": "you mind ",
+          "dopo": "the",
+          "spiegazione": "Dopo would you mind serve la forma in -ing: Would you mind opening the window?",
+          "schedaId": "c2-diplomazia",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "do",
+          "corretto": "does",
+          "inizio": 68,
+          "fine": 70,
+          "prima": "and neither ",
+          "dopo": "he",
+          "spiegazione": "Dopo neither (e so) si ripete lo stesso ausiliare della frase prima, prima del soggetto: I don't smoke, and neither does my brother.",
+          "schedaId": "c2-ellissi",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "of I",
+          "corretto": "that I",
+          "inizio": 87,
+          "fine": 91,
+          "prima": "am afraid ",
+          "dopo": "cannot",
+          "spiegazione": "I'm afraid è seguito direttamente dalla frase, senza of: I'm afraid that it is not possible (o anche solo I'm afraid it is not possible).",
+          "schedaId": "c2-diplomazia",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "inquiry",
+          "corretto": "inquire",
+          "inizio": 129,
+          "fine": 136,
+          "prima": "writing to ",
+          "dopo": "about",
+          "spiegazione": "Enquiry (o inquiry) è il nome, il verbo è enquire (o inquire): I am writing to enquire about the course.",
+          "schedaId": "c2-registro",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "Would you mind closing the door? She doesn't like fish and neither does he. I am afraid that I cannot come tonight. I am writing to inquire about the job.",
+      "consiglio": "Da ripassare: Chiedere e dire no con garbo; Non ripetere: ellissi e sostituzione; Formale e informale: la stessa cosa in due modi. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c2-diplomazia",
+        "c2-ellissi",
+        "c2-registro"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 402,
+      "livello": "C2",
+      "testo": "The harder you try, harder it gets. No matter how clever is she, she makes mistakes. It's no good to argue with him. The woman whom husband works here is my aunt.",
+      "errori": [
+        {
+          "originale": "harder it gets",
+          "deve": [
+            "the harder it gets"
+          ]
+        },
+        {
+          "originale": "how clever is she",
+          "deve": [
+            "clever she is"
+          ]
+        },
+        {
+          "originale": "no good to argue",
+          "deve": [
+            "no good arguing"
+          ]
+        },
+        {
+          "originale": "whom husband",
+          "deve": [
+            "whose husband"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"The harder you try, the harder it gets. No matter how clever she is, she makes mistakes. It's no good to argue with him. The woman whom his husband works here is my aunt.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 2624,
+    "msSpiegazioni": 0,
+    "token": 48,
+    "correzione": {
+      "voto": 7,
+      "errori": [
+        {
+          "originale": "harder",
+          "corretto": "the harder",
+          "inizio": 20,
+          "fine": 26,
+          "prima": "you try, ",
+          "dopo": "it",
+          "spiegazione": "Più… più… si dice the more… the more…: la seconda parte vuole the anche lei (The more cars, the more pollution).",
+          "schedaId": "c2-comparativi",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "clever is she",
+          "corretto": "clever she is",
+          "inizio": 50,
+          "fine": 63,
+          "prima": "matter how ",
+          "dopo": "she",
+          "spiegazione": "Dopo however e no matter how l'ordine è aggettivo + soggetto + verbo: However hard the exam is, I will pass it.",
+          "schedaId": "c2-concessive",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "to argue",
+          "corretto": "arguing",
+          "inizio": 98,
+          "fine": 106,
+          "prima": "no good ",
+          "dopo": "with",
+          "spiegazione": "Dopo no point si usa in + -ing (o direttamente -ing) e dopo it's no use si usa -ing: There is no point (in) waiting, It's no use crying.",
+          "schedaId": "c2-ing-fisse",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "whom husband",
+          "corretto": "whose husband",
+          "inizio": 127,
+          "fine": 139,
+          "prima": "The woman ",
+          "dopo": "works",
+          "spiegazione": "Per dire \"di cui\" con un possessore si usa whose + nome: The man whose car was stolen called the police.",
+          "schedaId": "c2-relative",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "The harder you try, the harder it gets. No matter how clever she is, she makes mistakes. It's no good arguing with him. The woman whose husband works here is my aunt.",
+      "consiglio": "Da ripassare: Confronti avanzati: the more… the more; Per quanto… (frasi concessive); Espressioni fisse con la forma in -ing. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c2-comparativi",
+        "c2-concessive",
+        "c2-ing-fisse"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 403,
+      "livello": "C2",
+      "testo": "I can't hardly breathe in this room. He is a five-years-old boy. We took a ten-minutes walk. It was a three-courses meal.",
+      "errori": [
+        {
+          "originale": "can't hardly",
+          "deve": [
+            "can hardly"
+          ]
+        },
+        {
+          "originale": "five-years-old",
+          "deve": [
+            "five-year-old"
+          ]
+        },
+        {
+          "originale": "ten-minutes walk",
+          "deve": [
+            "ten-minute walk"
+          ]
+        },
+        {
+          "originale": "three-courses meal",
+          "deve": [
+            "three-course meal"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"I can't hardly breathe in this room. He is a five-year-old boy. We took a ten-minute walk. It was a three-course meal.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 2277,
+    "msSpiegazioni": 0,
+    "token": 38,
+    "correzione": {
+      "voto": 5,
+      "errori": [
+        {
+          "originale": "can't",
+          "corretto": "can",
+          "inizio": 2,
+          "fine": 7,
+          "prima": "I ",
+          "dopo": "hardly",
+          "spiegazione": "Hardly, barely e scarcely hanno già senso negativo: niente secondo negativo. Si dice I can hardly see, non I can't hardly see.",
+          "schedaId": "c2-intensificatori",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "five-years-old",
+          "corretto": "five-year-old",
+          "inizio": 45,
+          "fine": 59,
+          "prima": "is a ",
+          "dopo": "boy",
+          "spiegazione": "Nell'aggettivo composto il nome resta singolare: a three-hour flight, a five-year-old boy (senza -s).",
+          "schedaId": "c2-composti",
+          "fonte": "regola"
+        },
+        {
+          "originale": "ten-minutes",
+          "corretto": "ten-minute",
+          "inizio": 75,
+          "fine": 86,
+          "prima": "took a ",
+          "dopo": "walk",
+          "spiegazione": "Nell'aggettivo composto il nome resta singolare: a three-hour flight, a five-year-old boy (senza -s).",
+          "schedaId": "c2-composti",
+          "fonte": "regola"
+        },
+        {
+          "originale": "three-courses",
+          "corretto": "three-course",
+          "inizio": 102,
+          "fine": 115,
+          "prima": "was a ",
+          "dopo": "meal",
+          "spiegazione": "Nell'aggettivo composto il nome resta singolare: a three-hour flight, a five-year-old boy (senza -s).",
+          "schedaId": "c2-composti",
+          "fonte": "regola"
+        }
+      ],
+      "testoCorretto": "I can hardly breathe in this room. He is a five-year-old boy. We took a ten-minute walk. It was a three-course meal.",
+      "consiglio": "Da ripassare: Gli aggettivi composti; Avverbi che rinforzano e attenuano. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c2-composti",
+        "c2-intensificatori"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 404,
+      "livello": "C2",
+      "testo": "Two men stole a jewellery shop in the centre. The new rules will not effect us. This is a historical moment for the club. They stole the museum last year.",
+      "errori": [
+        {
+          "originale": "stole a jewellery shop",
+          "deve": [
+            "robbed a jewellery shop"
+          ]
+        },
+        {
+          "originale": "will not effect us",
+          "deve": [
+            "not affect us"
+          ]
+        },
+        {
+          "originale": "a historical moment",
+          "deve": [
+            "a historic moment"
+          ]
+        },
+        {
+          "originale": "stole the museum",
+          "deve": [
+            "robbed the museum"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Two men stole a jewellery shop in the centre. The new rules will not affect us. This is a historical moment for the club. They stole the museum last year.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 2407,
+    "msSpiegazioni": 0,
+    "token": 41,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "stole",
+          "corretto": "robbed",
+          "inizio": 8,
+          "fine": 13,
+          "prima": "Two men ",
+          "dopo": "a",
+          "spiegazione": "Si ruba una cosa (steal) e si deruba una persona o un luogo (rob): Someone stole my phone, Two men robbed the bank.",
+          "schedaId": "c2-confondibili",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "effect",
+          "corretto": "affect",
+          "inizio": 69,
+          "fine": 75,
+          "prima": "will not ",
+          "dopo": "us",
+          "spiegazione": "Affect è il verbo (influenzare), effect è il nome (effetto): The weather will affect the match, The medicine had a good effect.",
+          "schedaId": "c2-confondibili",
+          "fonte": "regola"
+        },
+        {
+          "originale": "a historical",
+          "corretto": "a historic",
+          "inizio": 88,
+          "fine": 100,
+          "prima": "This is ",
+          "dopo": "moment",
+          "spiegazione": "Historic è importante nella storia (a historic victory), historical riguarda il passato (a historical novel).",
+          "schedaId": "c2-confondibili",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "stole",
+          "corretto": "robbed",
+          "inizio": 127,
+          "fine": 132,
+          "prima": "They ",
+          "dopo": "the",
+          "spiegazione": "Si ruba una cosa (steal) e si deruba una persona o un luogo (rob): Someone stole my phone, Two men robbed the bank.",
+          "schedaId": "c2-confondibili",
+          "fonte": "regola",
+          "soloRegola": true
+        }
+      ],
+      "testoCorretto": "Two men robbed a jewellery shop in the centre. The new rules will not affect us. This is a historic moment for the club. They robbed the museum last year.",
+      "consiglio": "Da ripassare: Parole che si confondono. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c2-confondibili"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 405,
+      "livello": "C2",
+      "testo": "There was a sharp decline of the birth rate. The company complies to the regulations. Students must abide with the rules. He dwelled about his mistakes for years.",
+      "errori": [
+        {
+          "originale": "decline of the birth rate",
+          "deve": [
+            "decline in the birth rate",
+            "decline in birth rate"
+          ]
+        },
+        {
+          "originale": "complies to the",
+          "deve": [
+            "complies with the"
+          ]
+        },
+        {
+          "originale": "abide with the",
+          "deve": [
+            "abide by the"
+          ]
+        },
+        {
+          "originale": "dwelled about",
+          "deve": [
+            "dwelled on"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"There was a sharp decline in the birth rate. The company complies with the regulations. Students must abide by the rules. He dwelled about his mistakes for years.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 2385,
+    "msSpiegazioni": 0,
+    "token": 41,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "of",
+          "corretto": "in",
+          "inizio": 26,
+          "fine": 28,
+          "prima": "sharp decline ",
+          "dopo": "the",
+          "spiegazione": "Dopo rise, increase, fall, drop e decline si usa in: a rise in prices, an increase in unemployment.",
+          "schedaId": "c2-nominalizzazione",
+          "fonte": "regola"
+        },
+        {
+          "originale": "to",
+          "corretto": "with",
+          "inizio": 66,
+          "fine": 68,
+          "prima": "company complies ",
+          "dopo": "the",
+          "spiegazione": "Questi verbi formali vogliono una preposizione fissa: comply with (rispettare), abide by (attenersi a).",
+          "schedaId": "c2-verbi-formali",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "with",
+          "corretto": "by",
+          "inizio": 106,
+          "fine": 110,
+          "prima": "must abide ",
+          "dopo": "the",
+          "spiegazione": "Questi verbi formali vogliono una preposizione fissa: comply with (rispettare), abide by (attenersi a).",
+          "schedaId": "c2-verbi-formali",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "about",
+          "corretto": "on",
+          "inizio": 133,
+          "fine": 138,
+          "prima": "He dwelled ",
+          "dopo": "his",
+          "spiegazione": "Dwell vuole on: dwell on the past (rimuginare sul passato).",
+          "schedaId": "c2-verbi-formali",
+          "fonte": "regola",
+          "soloRegola": true
+        }
+      ],
+      "testoCorretto": "There was a sharp decline in the birth rate. The company complies with the regulations. Students must abide by the rules. He dwelled on his mistakes for years.",
+      "consiglio": "Da ripassare: Verbi e preposizioni nello scritto formale; Lo stile dei giornali: i nomi al posto dei verbi. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c2-verbi-formali",
+        "c2-nominalizzazione"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 406,
+      "livello": "C2",
+      "testo": "Dear Sir or Madam, I am writing for inform you about a mistake. The delivery was late, however it arrived intact. I look forward to meet you next week. Yours sincerely, Paolo Bianchi.",
+      "errori": [
+        {
+          "originale": "writing for inform",
+          "deve": [
+            "writing to inform"
+          ]
+        },
+        {
+          "originale": "late, however it",
+          "deve": [
+            "late, but it",
+            "late; however, it"
+          ]
+        },
+        {
+          "originale": "look forward to meet",
+          "deve": [
+            "forward to meeting"
+          ]
+        },
+        {
+          "originale": "Yours sincerely",
+          "deve": [
+            "Yours faithfully"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Dear Sir or Madam, I am writing to inform you about a mistake. The delivery was late, however it arrived intact. I look forward to meeting you next week. Yours sincerely, Paolo Bianchi.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 2925,
+    "msSpiegazioni": 0,
+    "token": 49,
+    "correzione": {
+      "voto": 7,
+      "errori": [
+        {
+          "originale": "for",
+          "corretto": "to",
+          "inizio": 32,
+          "fine": 35,
+          "prima": "am writing ",
+          "dopo": "inform",
+          "spiegazione": "Per dire perché scrivi si usa to + verbo: I am writing to enquire about the course.",
+          "schedaId": "c2-lettera-formale",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "however",
+          "corretto": "but",
+          "inizio": 87,
+          "fine": 94,
+          "prima": "was late, ",
+          "dopo": "it",
+          "spiegazione": "However non unisce due frasi con la virgola: serve but (The plan is expensive, but it is worth it) oppure un punto e virgola prima di however.",
+          "schedaId": "c2-argomentare",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "meet",
+          "corretto": "meeting",
+          "inizio": 132,
+          "fine": 136,
+          "prima": "forward to ",
+          "dopo": "you",
+          "spiegazione": "Dopo look forward to il verbo va in -ing (qui to è una preposizione): I'm looking forward to seeing you.",
+          "schedaId": "b1-gerundio-infinito",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "sincerely",
+          "corretto": "faithfully",
+          "inizio": 158,
+          "fine": 167,
+          "prima": "Yours ",
+          "dopo": "Paolo",
+          "spiegazione": "Con Dear Sir or Madam si chiude con Yours faithfully; con un nome (Dear Mr Brown) si chiude con Yours sincerely.",
+          "schedaId": "c2-lettera-formale",
+          "fonte": "regola",
+          "soloRegola": true
+        }
+      ],
+      "testoCorretto": "Dear Sir or Madam, I am writing to inform you about a mistake. The delivery was late, but it arrived intact. I look forward to meeting you next week. Yours faithfully, Paolo Bianchi.",
+      "consiglio": "Da ripassare: Lettere e mail formali; Costruire un argomento; Doing o to do? Verbo + -ing o to. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c2-lettera-formale",
+        "c2-argomentare",
+        "b1-gerundio-infinito"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 407,
+      "livello": "C2",
+      "testo": "I am not understand this chapter. Much he tries, he always fails. The more you read, more you know. Hard I try, I can't remember her name.",
+      "errori": [
+        {
+          "originale": "I am not understand",
+          "deve": [
+            "do not understand",
+            "don't understand"
+          ]
+        },
+        {
+          "originale": "Much he tries",
+          "deve": [
+            "Much as he tries"
+          ]
+        },
+        {
+          "originale": "more you know",
+          "deve": [
+            "the more you know"
+          ]
+        },
+        {
+          "originale": "Hard I try",
+          "deve": [
+            "Hard as I try"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"I am not understanding this chapter. Much he tries, he always fails. The more you read, the more you know. Hard I try, I can't remember her name.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 2461,
+    "msSpiegazioni": 0,
+    "token": 43,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": " am not understand",
+          "corretto": " do not understand",
+          "inizio": 1,
+          "fine": 19,
+          "prima": "",
+          "dopo": "this",
+          "spiegazione": "Con i verbi come agree, know, understand il negativo si fa con do not, non con be: I do not agree, She does not know.",
+          "schedaId": "c2-understatement",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "Much he",
+          "corretto": "Much as he",
+          "inizio": 34,
+          "fine": 41,
+          "prima": "",
+          "dopo": "tries",
+          "spiegazione": "Nelle concessive con much e hard serve as: Much as I like her, I don't trust her (per quanto mi piaccia…).",
+          "schedaId": "c2-concessive",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "more",
+          "corretto": "the more",
+          "inizio": 85,
+          "fine": 89,
+          "prima": "you read, ",
+          "dopo": "you",
+          "spiegazione": "Più… più… si dice the more… the more…: la seconda parte vuole the anche lei (The more cars, the more pollution).",
+          "schedaId": "c2-comparativi",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "Hard I",
+          "corretto": "Hard as I",
+          "inizio": 100,
+          "fine": 106,
+          "prima": "",
+          "dopo": "try",
+          "spiegazione": "Nelle concessive con much e hard serve as: Much as I like her, I don't trust her (per quanto mi piaccia…).",
+          "schedaId": "c2-concessive",
+          "fonte": "regola",
+          "soloRegola": true
+        }
+      ],
+      "testoCorretto": "I do not understand this chapter. Much as he tries, he always fails. The more you read, the more you know. Hard as I try, I can't remember her name.",
+      "consiglio": "Da ripassare: Per quanto… (frasi concessive); Dire meno per dire di più: l'understatement; Confronti avanzati: the more… the more. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c2-concessive",
+        "c2-understatement",
+        "c2-comparativi"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 408,
+      "livello": "C2",
+      "testo": "It is worth to visit the castle. I couldn't help to cry at the end. The lack of jobs are worrying. She and her brother likes jazz and so does I.",
+      "errori": [
+        {
+          "originale": "worth to visit",
+          "deve": [
+            "worth visiting"
+          ]
+        },
+        {
+          "originale": "help to cry",
+          "deve": [
+            "help crying"
+          ]
+        },
+        {
+          "originale": "lack of jobs are",
+          "deve": [
+            "jobs is"
+          ]
+        },
+        {
+          "originale": "so does I",
+          "deve": [
+            "so do I"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"It is worth visiting the castle. I couldn't help crying at the end. The lack of jobs is worrying. She and her brother like jazz, and so does I.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [
+      "\"likes\" → \"like\" (Per i verbi di stato o di sentimento, si usa il singolare (is).)"
+    ],
+    "ms": 2474,
+    "msSpiegazioni": 3751,
+    "token": 42,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "to visit",
+          "corretto": "visiting",
+          "inizio": 12,
+          "fine": 20,
+          "prima": "is worth ",
+          "dopo": "the",
+          "spiegazione": "Per i verbi di movimento o di stato continuo, si usa il gerundio (ingregio).",
+          "fonte": "prof"
+        },
+        {
+          "originale": "to cry",
+          "corretto": "crying",
+          "inizio": 49,
+          "fine": 55,
+          "prima": "couldn't help ",
+          "dopo": "at",
+          "spiegazione": "Per i verbi di stato o di sentimento, si usa il gerundio (ingregio).",
+          "fonte": "prof"
+        },
+        {
+          "originale": "are",
+          "corretto": "is",
+          "inizio": 85,
+          "fine": 88,
+          "prima": "of jobs ",
+          "dopo": "worrying",
+          "spiegazione": "Per i verbi di stato o di sentimento, si usa il singolare (is).",
+          "fonte": "prof"
+        },
+        {
+          "originale": "likes",
+          "corretto": "like",
+          "inizio": 119,
+          "fine": 124,
+          "prima": "her brother ",
+          "dopo": "jazz",
+          "spiegazione": "Per i verbi di stato o di sentimento, si usa il singolare (is).",
+          "fonte": "prof"
+        },
+        {
+          "originale": "does",
+          "corretto": "do",
+          "inizio": 137,
+          "fine": 141,
+          "prima": "and so ",
+          "dopo": "I",
+          "spiegazione": "Dopo so e neither l'ausiliare si accorda con il soggetto che segue: so do I, so does he, neither do they.",
+          "schedaId": "c2-ellissi",
+          "fonte": "regola",
+          "soloRegola": true
+        }
+      ],
+      "testoCorretto": "It is worth visiting the castle. I couldn't help crying at the end. The lack of jobs is worrying. She and her brother like jazz and so do I.",
+      "consiglio": "Da ripassare: Non ripetere: ellissi e sostituzione. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c2-ellissi"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    },
+    "spiegazioniValide": true
+  }
+]

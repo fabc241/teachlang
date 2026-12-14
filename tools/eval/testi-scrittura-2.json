@@ -1,0 +1,21 @@
+[
+  { "id": 21, "livello": "A1", "testo": "My name is Elena and I am from Bologna. I am 35 years. I am a teacher in a school. My husband is a engineer.",
+    "errori": [ { "originale": "I am 35 years", "deve": ["35 years old", "i am 35.", "i'm 35."] }, { "originale": "a engineer", "deve": ["an engineer"] } ] },
+  { "id": 22, "livello": "A1", "testo": "There is two cats in my house. They are black and white. My cats name are Tom and Lily.",
+    "errori": [ { "originale": "There is two", "deve": ["there are two"] }, { "originale": "My cats name are", "deve": ["names are", "are called", "cats' names"] } ] },
+  { "id": 23, "livello": "A1", "testo": "Good morning! I'm Davide. I live in Venice with my parents and my sister. We have a small dog.", "errori": [] },
+  { "id": 24, "livello": "A1", "testo": "She have a big family. Her brothers is students and her sister work in a shop.",
+    "errori": [ { "originale": "She have", "deve": ["she has"] }, { "originale": "brothers is", "deve": ["brothers are"] }, { "originale": "sister work", "deve": ["sister works"] } ] },
+  { "id": 25, "livello": "A2", "testo": "Last weekend we goed to the sea. The weather was beautiful and we swimmed a lot.",
+    "errori": [ { "originale": "goed", "deve": ["went"] }, { "originale": "swimmed", "deve": ["swam"] } ] },
+  { "id": 26, "livello": "A1", "testo": "How old is your sister? She have 12 years. She is very clever and she like the school.",
+    "errori": [ { "originale": "She have 12 years", "deve": ["she is 12", "she's 12"] }, { "originale": "she like", "deve": ["likes"] } ],
+    "facoltativi": ["the school"] },
+  { "id": 27, "livello": "A2", "testo": "I can't to come to the party because I must to work on Saturday.",
+    "errori": [ { "originale": "can't to come", "deve": ["can't come", "cannot come"] }, { "originale": "must to work", "deve": ["must work", "have to work"] } ] },
+  { "id": 28, "livello": "A2", "testo": "My brother is taller than me, but I am older than him. We both like football and music.", "errori": [] },
+  { "id": 29, "livello": "A1", "testo": "Is this your bag? No, is not my bag. My bag is more big and it's colour is red.",
+    "errori": [ { "originale": "No, is not", "deve": ["it is not", "it isn't", "it's not"] }, { "originale": "more big", "deve": ["bigger"] }, { "originale": "it's colour", "deve": ["its colour", "its color"] } ] },
+  { "id": 30, "livello": "A2", "testo": "In Monday I go at the gym with my friend Paolo. He is very strong and he can lifts heavy things.",
+    "errori": [ { "originale": "In Monday", "deve": ["on monday"] }, { "originale": "go at the gym", "deve": ["go to the gym"] }, { "originale": "can lifts", "deve": ["can lift"] } ] }
+]

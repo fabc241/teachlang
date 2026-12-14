@@ -1,0 +1,97 @@
+// A1 writing prompts: short texts (5-10 sentences) with the words and grammar of units 1 and 2.
+
+import type { Traccia } from '../tipi';
+
+export const TRACCE_A1: Traccia[] = [
+  {
+    id: 'a1-s-presentati',
+    livello: 'A1',
+    unitaId: 'a1-u1',
+    titolo: 'Mi presento',
+    consegna: 'Scrivi una breve presentazione per un nuovo corso di inglese.',
+    spunti: ['Come ti chiami?', 'Quanti anni hai?', 'Di dove sei?', 'Come stai oggi?'],
+    parole: [
+      { en: 'My name is…', it: 'Mi chiamo…' },
+      { en: "I'm … years old.", it: 'Ho … anni.' },
+      { en: "I'm from…", it: 'Sono di…' },
+      { en: "I'm Italian.", it: 'Sono italiano / italiana.' },
+      { en: 'Nice to meet you!', it: 'Piacere di conoscerti!' },
+    ],
+    esempio: "Hello! My name is Giulia and I'm 25 years old. I'm from Bologna, in Italy. I'm Italian. I'm a student. I'm happy today. Nice to meet you!",
+  },
+  {
+    id: 'a1-s-amico',
+    livello: 'A1',
+    unitaId: 'a1-u1',
+    titolo: 'Il mio amico',
+    consegna: 'Presenta un tuo amico o una tua amica: chi è, quanti anni ha, di dove è.',
+    spunti: ['Come si chiama?', 'Quanti anni ha?', 'Di dove è? Che nazionalità ha?', 'Com\'è oggi: felice, stanco…?'],
+    parole: [
+      { en: 'This is my friend…', it: 'Questo è il mio amico… / Questa è la mia amica…' },
+      { en: 'He is / She is…', it: 'Lui è / Lei è…' },
+      { en: "He's 30 years old.", it: 'Ha 30 anni.' },
+      { en: 'He is from Spain. He is Spanish.', it: 'È della Spagna. È spagnolo.' },
+    ],
+    esempio: "This is my friend Pablo. He is 30 years old. He is from Madrid, in Spain. He is Spanish. He is a teacher. He is very nice, but today he is tired.",
+  },
+  {
+    id: 'a1-s-domande',
+    livello: 'A1',
+    unitaId: 'a1-u1',
+    titolo: 'Un messaggio a un nuovo compagno',
+    consegna: 'Scrivi un messaggio a un nuovo compagno di corso: saluta, presentati e fagli qualche domanda.',
+    spunti: ['Saluta e di\' come ti chiami.', 'Di dove sei?', 'Chiedi come si chiama, quanti anni ha e di dov\'è.', 'Saluta per chiudere.'],
+    parole: [
+      { en: "What's your name?", it: 'Come ti chiami?' },
+      { en: 'How old are you?', it: 'Quanti anni hai?' },
+      { en: 'Where are you from?', it: 'Di dove sei?' },
+      { en: 'See you tomorrow!', it: 'A domani!' },
+    ],
+    esempio: "Hi! I'm Marco. I'm from Naples. I'm 19 years old. What's your name? How old are you? Where are you from? Are you a student? See you tomorrow!",
+  },
+  {
+    id: 'a1-s-famiglia',
+    livello: 'A1',
+    unitaId: 'a1-u2',
+    titolo: 'La mia famiglia',
+    consegna: 'Descrivi la tua famiglia: chi sono, come si chiamano, quanti anni hanno.',
+    spunti: ['Hai fratelli o sorelle?', 'Come si chiamano i tuoi genitori?', 'Quanti anni hanno?', 'Che lavoro fanno?'],
+    parole: [
+      { en: 'my mother / my father', it: 'mia madre / mio padre' },
+      { en: 'my brother / my sister', it: 'mio fratello / mia sorella' },
+      { en: 'His name is… / Her name is…', it: 'Si chiama… (lui / lei)' },
+      { en: 'two brothers', it: 'due fratelli' },
+    ],
+    esempio: "I have a big family. My father is Luca and my mother is Anna. My father is a doctor. My mother is a teacher. I have two brothers and a sister. My sister is 15. Her name is Sara. My brothers are students.",
+  },
+  {
+    id: 'a1-s-stanza',
+    livello: 'A1',
+    unitaId: 'a1-u2',
+    titolo: 'Le cose nella mia stanza',
+    consegna: 'Descrivi le cose nella tua stanza o nella tua borsa.',
+    spunti: ['Che cosa c\'è nella tua stanza?', 'Le cose sono nuove o vecchie?', 'Che cosa hai nella borsa?'],
+    parole: [
+      { en: 'This is… / These are…', it: 'Questo è… / Questi sono…' },
+      { en: 'a book / two books', it: 'un libro / due libri' },
+      { en: 'an old phone', it: 'un telefono vecchio' },
+      { en: 'new / old', it: 'nuovo / vecchio' },
+    ],
+    esempio: 'This is my room. It is small but nice. This is my bed and that is my desk. These are my books. They are new. My phone is old. In my bag I have a pen, two notebooks and an apple.',
+  },
+  {
+    id: 'a1-s-foto',
+    livello: 'A1',
+    unitaId: 'a1-u2',
+    titolo: 'Una foto',
+    consegna: 'Descrivi una foto con delle persone: chi sono e che cosa c\'è.',
+    spunti: ['Chi c\'è nella foto?', 'Questo è…? Quelle sono…?', 'Sono felici?'],
+    parole: [
+      { en: 'This is my uncle.', it: 'Questo è mio zio.' },
+      { en: 'Those are my cousins.', it: 'Quelli sono i miei cugini.' },
+      { en: 'They are happy.', it: 'Sono felici.' },
+      { en: 'children', it: 'bambini' },
+    ],
+    esempio: 'This is a photo of my family. This is my grandmother. She is 80 years old. Those are my cousins, Tom and Lisa. They are children. That is my dog. We are all very happy.',
+  },
+];

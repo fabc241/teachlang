@@ -1,0 +1,1709 @@
+[
+  {
+    "unita": "a1-u1",
+    "tipo": "misti",
+    "frasi": [
+      {
+        "en": "I'm tired.",
+        "it": "Sono stanco.",
+        "schedaId": "a1-to-be",
+        "motivo": null,
+        "ritradotta": "I'm tired."
+      },
+      {
+        "en": "You're a good friend.",
+        "it": "Sei un amico buono.",
+        "schedaId": "a1-to-be",
+        "motivo": null,
+        "ritradotta": "You're a good friend."
+      },
+      {
+        "en": "It's hot.",
+        "it": "C'è molto caldo.",
+        "schedaId": "a1-to-be",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "It's very hot."
+      },
+      {
+        "en": "We're going home.",
+        "it": "Andiamo a casa.",
+        "schedaId": "a1-to-be",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "Let's go home."
+      },
+      {
+        "en": "I'm from the United Kingdom.",
+        "it": "Sono dal Regno Unito.",
+        "schedaId": "a1-nazionalita",
+        "motivo": null,
+        "ritradotta": "I am from the United Kingdom."
+      },
+      {
+        "en": "She is French.",
+        "it": "Ela è francese.",
+        "schedaId": "a1-nazionalita",
+        "motivo": "italiano sbagliato (parole italiane nuove (ela))"
+      },
+      {
+        "en": "I'm American.",
+        "it": "Sono americano/a.",
+        "schedaId": "a1-nazionalita",
+        "motivo": "italiano sbagliato (parole italiane nuove (americano))"
+      },
+      {
+        "en": "They are German.",
+        "it": "Sono tedeschi/tedesca.",
+        "schedaId": "a1-nazionalita",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "I am German / Germana."
+      },
+      {
+        "en": "I'm not at home.",
+        "it": "Non sono a casa.",
+        "schedaId": "a1-to-be-domande",
+        "motivo": null,
+        "ritradotta": "I'm not at home."
+      },
+      {
+        "en": "She isn't right.",
+        "it": "Non è giusta.",
+        "schedaId": "a1-to-be-domande",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "That's not right."
+      },
+      {
+        "en": "It's not expensive.",
+        "it": "Non è costoso.",
+        "schedaId": "a1-to-be-domande",
+        "motivo": null,
+        "ritradotta": "It's not expensive."
+      },
+      {
+        "en": "They aren't teachers.",
+        "it": "Non sono insegnanti.",
+        "schedaId": "a1-to-be-domande",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "I'm not teachers."
+      },
+      {
+        "en": "Hi, I'm Sarah.",
+        "it": "Ciao, sono Sarah.",
+        "schedaId": "a1-saluti",
+        "motivo": null,
+        "ritradotta": "Hi, I'm Sarah."
+      },
+      {
+        "en": "Hello, where are you going?",
+        "it": "Buongiorno, dove stai andando?",
+        "schedaId": "a1-saluti",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "Good morning, where are you going?"
+      },
+      {
+        "en": "Goodbye, I'll see you soon.",
+        "it": "Buona parte, ti vedrò presto.",
+        "schedaId": "a1-saluti",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "I'll see you soon."
+      },
+      {
+        "en": "Hi, how are you?",
+        "it": "Ciao, come stai?",
+        "schedaId": "a1-saluti",
+        "motivo": "doppione"
+      }
+    ],
+    "esercizi": [
+      {
+        "id": "ia-mxhxozbi-4",
+        "tipo": "scelta",
+        "consegna": "Scegli la frase giusta.",
+        "domanda": "Come si dice: «Sono stanco.»",
+        "opzioni": [
+          "I have tired years.",
+          "I have tired years old.",
+          "I'm tired."
+        ],
+        "corretta": 2,
+        "spiegazione": "L'età si dice con il verbo essere: I am 25 (years old), non \"I have 25 years\".",
+        "schedaId": "a1-to-be",
+        "origine": {
+          "en": "I'm tired.",
+          "it": "Sono stanco."
+        }
+      },
+      {
+        "id": "ia-mxhxozbj-5",
+        "tipo": "completa",
+        "frase": "You're ___ good friend.",
+        "risposte": [
+          "a"
+        ],
+        "aiuto": "(a / an)",
+        "traduzione": "Sei un amico buono.",
+        "spiegazione": "\"An\" si usa davanti a un suono vocalico (an apple, an hour), \"a\" davanti a un suono consonantico (a car, a university).",
+        "schedaId": "a1-to-be",
+        "origine": {
+          "en": "You're a good friend.",
+          "it": "Sei un amico buono."
+        }
+      },
+      {
+        "id": "ia-mxhxozbj-6",
+        "tipo": "traduci",
+        "testo": "Sono dal Regno Unito.",
+        "risposte": [
+          "I'm from the United Kingdom."
+        ],
+        "schedaId": "a1-nazionalita",
+        "origine": {
+          "en": "I'm from the United Kingdom.",
+          "it": "Sono dal Regno Unito."
+        }
+      },
+      {
+        "id": "ia-mxhxozbj-7",
+        "tipo": "riordina",
+        "soluzione": "I'm not at home.",
+        "traduzione": "Non sono a casa.",
+        "schedaId": "a1-to-be-domande",
+        "origine": {
+          "en": "I'm not at home.",
+          "it": "Non sono a casa."
+        }
+      }
+    ],
+    "riserva": 2,
+    "ms": 28940,
+    "token": 623,
+    "jsonValidi": 8,
+    "jsonTotali": 8
+  },
+  {
+    "unita": "a1-u1",
+    "tipo": "scelta",
+    "frasi": [
+      {
+        "en": "Hi, how are you?",
+        "it": "Ciao, come stai?",
+        "schedaId": "a1-saluti",
+        "motivo": "doppione"
+      },
+      {
+        "en": "Goodbye, see you soon.",
+        "it": "Buona parte, vedrò presto.",
+        "schedaId": "a1-saluti",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "Most of it, I'll see you soon."
+      },
+      {
+        "en": "Thanks for your help.",
+        "it": "Grazie per il tuo aiuto.",
+        "schedaId": "a1-saluti",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "Thank you for your help."
+      },
+      {
+        "en": "Bye, it's getting late.",
+        "it": "Buona sera, è tardi.",
+        "schedaId": "a1-saluti",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "Good evening, it's late."
+      },
+      {
+        "en": "How are you?",
+        "it": "Come stai?",
+        "schedaId": "a1-presentarsi",
+        "motivo": "doppione"
+      },
+      {
+        "en": "I'm twenty years old.",
+        "it": "Sono ventenne.",
+        "schedaId": "a1-presentarsi",
+        "motivo": "italiano sbagliato (parole italiane nuove (ventenne))"
+      },
+      {
+        "en": "Can you tell me your age?",
+        "it": "Puoi dirmi la tua età?",
+        "schedaId": "a1-presentarsi",
+        "motivo": "italiano sbagliato (parole italiane nuove (dirmi))"
+      },
+      {
+        "en": "I am twenty-two.",
+        "it": "Sono ventuno.",
+        "schedaId": "a1-presentarsi",
+        "motivo": "italiano sbagliato (età con essere (si dice ho … anni))"
+      },
+      {
+        "en": "It is expensive.",
+        "it": "È costoso.",
+        "schedaId": "a1-to-be-domande",
+        "motivo": null,
+        "ritradotta": "It's expensive."
+      },
+      {
+        "en": "It is wrong.",
+        "it": "È sbagliato.",
+        "schedaId": "a1-to-be-domande",
+        "motivo": null,
+        "ritradotta": "It's wrong."
+      },
+      {
+        "en": "It is right.",
+        "it": "È corretto.",
+        "schedaId": "a1-to-be-domande",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "It's correct."
+      },
+      {
+        "en": "It is no teacher.",
+        "it": "Non è un insegnante.",
+        "schedaId": "a1-to-be-domande",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "It's not a teacher."
+      },
+      {
+        "en": "I'm a student.",
+        "it": "Sono uno studente.",
+        "schedaId": "a1-to-be",
+        "motivo": "doppione"
+      },
+      {
+        "en": "You're my friend.",
+        "it": "Sei mio amico.",
+        "schedaId": "a1-to-be",
+        "motivo": "doppione"
+      },
+      {
+        "en": "Sara is happy.",
+        "it": "Sara è felice.",
+        "schedaId": "a1-to-be",
+        "motivo": "doppione"
+      },
+      {
+        "en": "It is hot outside.",
+        "it": "Fuori è molto caldo.",
+        "schedaId": "a1-to-be",
+        "motivo": "italiano sbagliato (essere caldo/freddo (si dice avere caldo/freddo))"
+      }
+    ],
+    "esercizi": [],
+    "riserva": 6,
+    "ms": 26973,
+    "token": 569,
+    "jsonValidi": 6,
+    "jsonTotali": 6
+  },
+  {
+    "unita": "a1-u1",
+    "tipo": "completa",
+    "frasi": [
+      {
+        "en": "I am from Germany.",
+        "it": "Vengo da Germania.",
+        "schedaId": "a1-nazionalita",
+        "motivo": "italiano sbagliato (di/da + paese senza articolo)"
+      },
+      {
+        "en": "I am French.",
+        "it": "Sono francese.",
+        "schedaId": "a1-nazionalita",
+        "motivo": null,
+        "ritradotta": "I am French."
+      },
+      {
+        "en": "I am Spanish.",
+        "it": "Sono spagnolo.",
+        "schedaId": "a1-nazionalita",
+        "motivo": null,
+        "ritradotta": "I am Spanish."
+      },
+      {
+        "en": "I am from Italy.",
+        "it": "Sono di Italia.",
+        "schedaId": "a1-nazionalita",
+        "motivo": "italiano sbagliato (di/da + paese senza articolo)"
+      },
+      {
+        "en": "I'm not at home.",
+        "it": "Non sono a casa.",
+        "schedaId": "a1-to-be-domande",
+        "motivo": null,
+        "ritradotta": "I'm not at home."
+      },
+      {
+        "en": "She isn't right.",
+        "it": "Non è giusta.",
+        "schedaId": "a1-to-be-domande",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "That's not right."
+      },
+      {
+        "en": "He isn't a teacher.",
+        "it": "Non è un insegnante.",
+        "schedaId": "a1-to-be-domande",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "That's not a teacher."
+      },
+      {
+        "en": "Is it wrong?",
+        "it": "È sbagliato?",
+        "schedaId": "a1-to-be-domande",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "Is that wrong?"
+      },
+      {
+        "en": "Hello, I am very happy to see you.",
+        "it": "Buongiorno, sono molto felice di vederti.",
+        "schedaId": "a1-saluti",
+        "motivo": "italiano sbagliato (parole italiane nuove (vederti))"
+      },
+      {
+        "en": "Hi, I need some water.",
+        "it": "Ciao, ho bisogno di acqua.",
+        "schedaId": "a1-saluti",
+        "motivo": "parole nuove (need, water)"
+      },
+      {
+        "en": "Goodbye, please take care of yourself.",
+        "it": "Buona sera, prenditi cura di te.",
+        "schedaId": "a1-saluti",
+        "motivo": "italiano sbagliato (parole italiane nuove (prenditi, cura))"
+      },
+      {
+        "en": "Bye, I love you very much.",
+        "it": "Addio, ti amo molto.",
+        "schedaId": "a1-saluti",
+        "motivo": "italiano sbagliato (parole italiane nuove (addio))"
+      },
+      {
+        "en": "I'm tired from running.",
+        "it": "Mi sento stanco dopo correre.",
+        "schedaId": "a1-to-be",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "I feel tired after running."
+      },
+      {
+        "en": "My friend is happy.",
+        "it": "La mia amica è felice.",
+        "schedaId": "a1-to-be",
+        "motivo": null,
+        "ritradotta": "My friend is happy."
+      },
+      {
+        "en": "She is hot today.",
+        "it": "Stasera è caldo.",
+        "schedaId": "a1-to-be",
+        "motivo": "italiano sbagliato (essere caldo/freddo (si dice avere caldo/freddo))"
+      },
+      {
+        "en": "I'm a student.",
+        "it": "Io sono uno studente.",
+        "schedaId": "a1-to-be",
+        "motivo": "doppione"
+      }
+    ],
+    "esercizi": [
+      {
+        "id": "ia-mxhxq3xe-30",
+        "tipo": "completa",
+        "frase": "I ___ French.",
+        "risposte": [
+          "am"
+        ],
+        "aiuto": "(to be)",
+        "traduzione": "Sono francese.",
+        "spiegazione": "Il verbo essere cambia con la persona: I am, you are, he/she/it is, we/they are.",
+        "schedaId": "a1-nazionalita",
+        "origine": {
+          "en": "I am French.",
+          "it": "Sono francese."
+        }
+      },
+      {
+        "id": "ia-mxhxq3xe-31",
+        "tipo": "completa",
+        "frase": "I ___ Spanish.",
+        "risposte": [
+          "am"
+        ],
+        "aiuto": "(to be)",
+        "traduzione": "Sono spagnolo.",
+        "spiegazione": "Il verbo essere cambia con la persona: I am, you are, he/she/it is, we/they are.",
+        "schedaId": "a1-nazionalita",
+        "origine": {
+          "en": "I am Spanish.",
+          "it": "Sono spagnolo."
+        }
+      },
+      {
+        "id": "ia-mxhxq3xe-33",
+        "tipo": "completa",
+        "frase": "My friend ___ happy.",
+        "risposte": [
+          "is"
+        ],
+        "aiuto": "(to be)",
+        "traduzione": "La mia amica è felice.",
+        "spiegazione": "Il verbo essere cambia con la persona: I am, you are, he/she/it is, we/they are.",
+        "schedaId": "a1-to-be",
+        "origine": {
+          "en": "My friend is happy.",
+          "it": "La mia amica è felice."
+        }
+      }
+    ],
+    "riserva": 3,
+    "ms": 25639,
+    "token": 594,
+    "jsonValidi": 7,
+    "jsonTotali": 7
+  },
+  {
+    "unita": "a1-u1",
+    "tipo": "traduci",
+    "frasi": [
+      {
+        "en": "My friend is very hot today.",
+        "it": "Il mio amico è molto caldo oggi.",
+        "schedaId": "a1-to-be",
+        "motivo": "italiano sbagliato (essere caldo/freddo (si dice avere caldo/freddo))"
+      },
+      {
+        "en": "I am tired of my homework.",
+        "it": "Sono stanco dei miei compiti.",
+        "schedaId": "a1-to-be",
+        "motivo": null,
+        "ritradotta": "I'm tired of my homework."
+      },
+      {
+        "en": "She is happy to see her new teacher.",
+        "it": "Lei è felice di vedere il suo nuovo maestro.",
+        "schedaId": "a1-to-be",
+        "motivo": "italiano sbagliato (parole italiane nuove (maestro))"
+      },
+      {
+        "en": "I am cold and I like my coat.",
+        "it": "Sono freddo e mi piace la mia sciarpa.",
+        "schedaId": "a1-to-be",
+        "motivo": "italiano sbagliato (essere caldo/freddo (si dice avere caldo/freddo))"
+      },
+      {
+        "en": "I'm from France.",
+        "it": "Sono di Francia.",
+        "schedaId": "a1-nazionalita",
+        "motivo": "italiano sbagliato (di/da + paese senza articolo)"
+      },
+      {
+        "en": "I am French.",
+        "it": "Sono francese.",
+        "schedaId": "a1-nazionalita",
+        "motivo": null,
+        "ritradotta": "I am French."
+      },
+      {
+        "en": "I speak Spanish.",
+        "it": "Parlo spagnolo.",
+        "schedaId": "a1-nazionalita",
+        "motivo": null,
+        "ritradotta": "I speak Spanish."
+      },
+      {
+        "en": "I am English.",
+        "it": "Sono inglese.",
+        "schedaId": "a1-nazionalita",
+        "motivo": null,
+        "ritradotta": "I am English."
+      },
+      {
+        "en": "Hello! How are you?",
+        "it": "Salve! Come stai?",
+        "schedaId": "a1-saluti",
+        "motivo": "doppione"
+      },
+      {
+        "en": "Hi, I'm fine, thanks.",
+        "it": "Ciao, sto bene, grazie.",
+        "schedaId": "a1-saluti",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "Hi, I'm doing well, thank you."
+      },
+      {
+        "en": "Goodbye! See you later.",
+        "it": "Buona parte! Ti vedo tardi.",
+        "schedaId": "a1-saluti",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "Good luck! See you later."
+      },
+      {
+        "en": "Hi, thanks for your help.",
+        "it": "Ciao, grazie per l'aiuto.",
+        "schedaId": "a1-saluti",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "Hi, thanks for the help."
+      },
+      {
+        "en": "Hello, I am Sara. I'm ten.",
+        "it": "Ciao, sono Sara. Sono dieci.",
+        "schedaId": "a1-presentarsi",
+        "motivo": "italiano sbagliato (età con essere (si dice ho … anni))"
+      },
+      {
+        "en": "I am ten years old. I'm small.",
+        "it": "Sono dieci anni. Sono piccola.",
+        "schedaId": "a1-presentarsi",
+        "motivo": "italiano sbagliato (età con essere (si dice ho … anni))"
+      },
+      {
+        "en": "My name is Leo. I'm old.",
+        "it": "Il mio nome è Leo. Sono vecchio.",
+        "schedaId": "a1-presentarsi",
+        "motivo": null,
+        "ritradotta": "My name is Leo. I am old."
+      },
+      {
+        "en": "I am a boy. I have an old hat.",
+        "it": "Sono un ragazzo. Ho un cappotto vecchio.",
+        "schedaId": "a1-presentarsi",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "I am a boy. I have an old coat."
+      }
+    ],
+    "esercizi": [
+      {
+        "id": "ia-mxhxqo52-41",
+        "tipo": "traduci",
+        "testo": "Sono stanco dei miei compiti.",
+        "risposte": [
+          "I am tired of my homework."
+        ],
+        "schedaId": "a1-to-be",
+        "origine": {
+          "en": "I am tired of my homework.",
+          "it": "Sono stanco dei miei compiti."
+        }
+      },
+      {
+        "id": "ia-mxhxqo52-42",
+        "tipo": "traduci",
+        "testo": "Sono francese.",
+        "risposte": [
+          "I am French."
+        ],
+        "schedaId": "a1-nazionalita",
+        "origine": {
+          "en": "I am French.",
+          "it": "Sono francese."
+        }
+      },
+      {
+        "id": "ia-mxhxqo52-43",
+        "tipo": "traduci",
+        "testo": "Parlo spagnolo.",
+        "risposte": [
+          "I speak Spanish."
+        ],
+        "schedaId": "a1-nazionalita",
+        "origine": {
+          "en": "I speak Spanish.",
+          "it": "Parlo spagnolo."
+        }
+      },
+      {
+        "id": "ia-mxhxqo52-44",
+        "tipo": "traduci",
+        "testo": "Sono inglese.",
+        "risposte": [
+          "I am English."
+        ],
+        "schedaId": "a1-nazionalita",
+        "origine": {
+          "en": "I am English.",
+          "it": "Sono inglese."
+        }
+      },
+      {
+        "id": "ia-mxhxqo52-45",
+        "tipo": "traduci",
+        "testo": "Il mio nome è Leo. Sono vecchio.",
+        "risposte": [
+          "My name is Leo. I'm old."
+        ],
+        "schedaId": "a1-presentarsi",
+        "origine": {
+          "en": "My name is Leo. I'm old.",
+          "it": "Il mio nome è Leo. Sono vecchio."
+        }
+      }
+    ],
+    "riserva": 1,
+    "ms": 26191,
+    "token": 665,
+    "jsonValidi": 8,
+    "jsonTotali": 8
+  },
+  {
+    "unita": "a1-u1",
+    "tipo": "riordina",
+    "frasi": [
+      {
+        "en": "I'm two.",
+        "it": "Sono due.",
+        "schedaId": "a1-presentarsi",
+        "motivo": "italiano sbagliato (età con essere (si dice ho … anni))"
+      },
+      {
+        "en": "I'm three.",
+        "it": "Sono tre.",
+        "schedaId": "a1-presentarsi",
+        "motivo": "italiano sbagliato (età con essere (si dice ho … anni))"
+      },
+      {
+        "en": "I'm ten.",
+        "it": "Sono dieci.",
+        "schedaId": "a1-presentarsi",
+        "motivo": "italiano sbagliato (età con essere (si dice ho … anni))"
+      },
+      {
+        "en": "I'm twenty.",
+        "it": "Sono ventuno.",
+        "schedaId": "a1-presentarsi",
+        "motivo": "italiano sbagliato (età con essere (si dice ho … anni))"
+      },
+      {
+        "en": "I'm tired.",
+        "it": "Sono stanco.",
+        "schedaId": "a1-to-be",
+        "motivo": null,
+        "ritradotta": "I'm tired."
+      },
+      {
+        "en": "You're happy.",
+        "it": "Sei felice.",
+        "schedaId": "a1-to-be",
+        "motivo": null,
+        "ritradotta": "You're happy."
+      },
+      {
+        "en": "It's cold.",
+        "it": "È freddo.",
+        "schedaId": "a1-to-be",
+        "motivo": "italiano sbagliato (essere caldo/freddo (si dice avere caldo/freddo))"
+      },
+      {
+        "en": "He's a student.",
+        "it": "È uno studente.",
+        "schedaId": "a1-to-be",
+        "motivo": null,
+        "ritradotta": "He's a student."
+      },
+      {
+        "en": "Hi, what are you doing today?",
+        "it": "Ciao, cosa stai facendo oggi?",
+        "schedaId": "a1-saluti",
+        "motivo": null,
+        "ritradotta": "Hi, what are you doing today?"
+      },
+      {
+        "en": "Goodbye, I will see you soon.",
+        "it": "Buona parte, ti vedrò presto.",
+        "schedaId": "a1-saluti",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "Most of you, I'll see you soon."
+      },
+      {
+        "en": "Thank you for your help.",
+        "it": "Grazie per la tua aiuto.",
+        "schedaId": "a1-saluti",
+        "motivo": null,
+        "ritradotta": "Thank you for your help."
+      },
+      {
+        "en": "Bye, have a nice day!",
+        "it": "Buona parte, un bel giorno!",
+        "schedaId": "a1-saluti",
+        "motivo": "italiano sbagliato (parole italiane nuove (bel))"
+      },
+      {
+        "en": "I'm from France.",
+        "it": "Sono dalla Francia.",
+        "schedaId": "a1-nazionalita",
+        "motivo": null,
+        "ritradotta": "I am from France."
+      },
+      {
+        "en": "I am Spanish.",
+        "it": "Sono spagnolo.",
+        "schedaId": "a1-nazionalita",
+        "motivo": null,
+        "ritradotta": "I am Spanish."
+      },
+      {
+        "en": "I'm German.",
+        "it": "Sono tedesco.",
+        "schedaId": "a1-nazionalita",
+        "motivo": null,
+        "ritradotta": "I am German."
+      },
+      {
+        "en": "I'm Italian.",
+        "it": "Sono italiano.",
+        "schedaId": "a1-nazionalita",
+        "motivo": "doppione"
+      }
+    ],
+    "esercizi": [
+      {
+        "id": "ia-mxhxr8ua-49",
+        "tipo": "riordina",
+        "soluzione": "I'm tired.",
+        "traduzione": "Sono stanco.",
+        "schedaId": "a1-to-be",
+        "origine": {
+          "en": "I'm tired.",
+          "it": "Sono stanco."
+        }
+      },
+      {
+        "id": "ia-mxhxr8ua-50",
+        "tipo": "riordina",
+        "soluzione": "You're happy.",
+        "traduzione": "Sei felice.",
+        "schedaId": "a1-to-be",
+        "origine": {
+          "en": "You're happy.",
+          "it": "Sei felice."
+        }
+      },
+      {
+        "id": "ia-mxhxr8ua-51",
+        "tipo": "riordina",
+        "soluzione": "He's a student.",
+        "traduzione": "È uno studente.",
+        "extra": [
+          "an"
+        ],
+        "schedaId": "a1-to-be",
+        "origine": {
+          "en": "He's a student.",
+          "it": "È uno studente."
+        }
+      },
+      {
+        "id": "ia-mxhxr8ua-52",
+        "tipo": "riordina",
+        "soluzione": "Hi, what are you doing today?",
+        "traduzione": "Ciao, cosa stai facendo oggi?",
+        "extra": [
+          "is"
+        ],
+        "schedaId": "a1-saluti",
+        "origine": {
+          "en": "Hi, what are you doing today?",
+          "it": "Ciao, cosa stai facendo oggi?"
+        }
+      },
+      {
+        "id": "ia-mxhxr8ua-53",
+        "tipo": "riordina",
+        "soluzione": "Thank you for your help.",
+        "traduzione": "Grazie per la tua aiuto.",
+        "schedaId": "a1-saluti",
+        "origine": {
+          "en": "Thank you for your help.",
+          "it": "Grazie per la tua aiuto."
+        }
+      },
+      {
+        "id": "ia-mxhxr8ua-54",
+        "tipo": "riordina",
+        "soluzione": "I'm from France.",
+        "traduzione": "Sono dalla Francia.",
+        "schedaId": "a1-nazionalita",
+        "origine": {
+          "en": "I'm from France.",
+          "it": "Sono dalla Francia."
+        }
+      }
+    ],
+    "riserva": 0,
+    "ms": 26820,
+    "token": 570,
+    "jsonValidi": 7,
+    "jsonTotali": 7
+  },
+  {
+    "unita": "a1-u2",
+    "tipo": "misti",
+    "frasi": [
+      {
+        "en": "My mother is my father's wife.",
+        "it": "Mia madre è la moglie del mio padre.",
+        "schedaId": "a1-possessivi",
+        "motivo": "italiano sbagliato (del mio padre)"
+      },
+      {
+        "en": "My brother and my sister are my parents' children.",
+        "it": "Il mio fratello e la mia sorella sono i figli dei miei genitori.",
+        "schedaId": "a1-possessivi",
+        "motivo": "italiano sbagliato (il mio fratello)"
+      },
+      {
+        "en": "My parents are my brother and my sister's parents.",
+        "it": "I miei genitori sono i genitori del mio fratello e della mia sorella.",
+        "schedaId": "a1-possessivi",
+        "motivo": "italiano sbagliato (del mio fratello)"
+      },
+      {
+        "en": "My parents and my brother are my parents' children.",
+        "it": "I miei genitori e il mio fratello sono i figli dei miei genitori.",
+        "schedaId": "a1-possessivi",
+        "motivo": "italiano sbagliato (il mio fratello)"
+      },
+      {
+        "en": "I have a nurse who can help me with my homework.",
+        "it": "Ho una infermiera che può aiutarmi con le mie compiti.",
+        "schedaId": "a1-articoli",
+        "motivo": "lunghezza"
+      },
+      {
+        "en": "The doctor gave me an apple for breakfast.",
+        "it": "Il dottore mi ha dato una mela per colazione.",
+        "schedaId": "a1-articoli",
+        "motivo": "parole nuove (gave, breakfast)"
+      },
+      {
+        "en": "It is an hour of the day when we will leave.",
+        "it": "È un'ora del giorno in cui andremo via.",
+        "schedaId": "a1-articoli",
+        "motivo": "lunghezza"
+      },
+      {
+        "en": "I have a key to my house.",
+        "it": "Ho una chiave alla mia casa.",
+        "schedaId": "a1-articoli",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "I have a key at my house."
+      },
+      {
+        "en": "This pen is mine.",
+        "it": "Questo penna è mia.",
+        "schedaId": "a1-this-that",
+        "motivo": "italiano sbagliato (questo penna)"
+      },
+      {
+        "en": "These shoes are nice.",
+        "it": "Queste scarpe sono belle.",
+        "schedaId": "a1-this-that",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "These shoes are beautiful."
+      },
+      {
+        "en": "That phone is old.",
+        "it": "Quello telefono è vecchio.",
+        "schedaId": "a1-this-that",
+        "motivo": null,
+        "ritradotta": "That phone is old."
+      },
+      {
+        "en": "Those hats are new.",
+        "it": "Quelli cappelli sono nuovi.",
+        "schedaId": "a1-this-that",
+        "motivo": null,
+        "ritradotta": "Those hats are new."
+      },
+      {
+        "en": "There are many people in the park.",
+        "it": "C'è molta gente nel parco.",
+        "schedaId": "a1-plurale",
+        "motivo": "italiano sbagliato (parole italiane nuove (gente))"
+      },
+      {
+        "en": "The children read books in the library.",
+        "it": "I bambini leggono libri nella biblioteca.",
+        "schedaId": "a1-plurale",
+        "motivo": "parole nuove (read, library)"
+      },
+      {
+        "en": "There is a box on the table.",
+        "it": "C'è una scatola sul tavolo.",
+        "schedaId": "a1-plurale",
+        "motivo": null,
+        "ritradotta": "There is a box on the table."
+      },
+      {
+        "en": "The person needs a book to read.",
+        "it": "La persona ha bisogno di un libro da leggere.",
+        "schedaId": "a1-plurale",
+        "motivo": "parole nuove (needs, read)"
+      }
+    ],
+    "esercizi": [
+      {
+        "id": "ia-mxhxrtms-55",
+        "tipo": "scelta",
+        "consegna": "Scegli la frase giusta.",
+        "domanda": "Come si dice: «Quello telefono è vecchio.»",
+        "opzioni": [
+          "That phone are old.",
+          "Those phone is old.",
+          "That phone is old."
+        ],
+        "corretta": 2,
+        "spiegazione": "\"This\" (questo) è singolare, \"these\" (questi) è plurale: this is my house, these are my books.",
+        "schedaId": "a1-this-that",
+        "origine": {
+          "en": "That phone is old.",
+          "it": "Quello telefono è vecchio."
+        }
+      },
+      {
+        "id": "ia-mxhxrtmt-56",
+        "tipo": "completa",
+        "frase": "Those hats ___ new.",
+        "risposte": [
+          "are"
+        ],
+        "aiuto": "(to be)",
+        "traduzione": "Quelli cappelli sono nuovi.",
+        "spiegazione": "Il verbo essere cambia con la persona: I am, you are, he/she/it is, we/they are.",
+        "schedaId": "a1-this-that",
+        "origine": {
+          "en": "Those hats are new.",
+          "it": "Quelli cappelli sono nuovi."
+        }
+      },
+      {
+        "id": "ia-mxhxrtmt-57",
+        "tipo": "traduci",
+        "testo": "C'è una scatola sul tavolo.",
+        "risposte": [
+          "There is a box on the table."
+        ],
+        "schedaId": "a1-plurale",
+        "origine": {
+          "en": "There is a box on the table.",
+          "it": "C'è una scatola sul tavolo."
+        }
+      }
+    ],
+    "riserva": 3,
+    "ms": 26940,
+    "token": 681,
+    "jsonValidi": 7,
+    "jsonTotali": 7
+  },
+  {
+    "unita": "a1-u2",
+    "tipo": "scelta",
+    "frasi": [
+      {
+        "en": "I have a doctor's appointment tomorrow.",
+        "it": "Ho un appuntamento con il medico domani.",
+        "schedaId": "a1-articoli",
+        "motivo": null,
+        "ritradotta": "I have a doctor's appointment tomorrow."
+      },
+      {
+        "en": "The nurse brought some food for the children.",
+        "it": "La infermiera ha portato del cibo per i bambini.",
+        "schedaId": "a1-articoli",
+        "motivo": "italiano sbagliato (la infermiera)"
+      },
+      {
+        "en": "I need an hour to finish my homework.",
+        "it": "Ho un'ora per finire i compiti.",
+        "schedaId": "a1-articoli",
+        "motivo": "parole nuove (need, finish, homework)"
+      },
+      {
+        "en": "Look, that apple is an orange.",
+        "it": "Guarda, quella mela è un'arancia.",
+        "schedaId": "a1-articoli",
+        "motivo": null,
+        "ritradotta": "Look, that apple is an orange."
+      },
+      {
+        "en": "I love my wife.",
+        "it": "Amo mia moglie.",
+        "schedaId": "a1-possessivi",
+        "motivo": null,
+        "ritradotta": "I love my wife."
+      },
+      {
+        "en": "My parents love me.",
+        "it": "I miei genitori mi amano.",
+        "schedaId": "a1-possessivi",
+        "motivo": null,
+        "ritradotta": "My parents love me."
+      },
+      {
+        "en": "She is my daughter.",
+        "it": "Ella è mia figlia.",
+        "schedaId": "a1-possessivi",
+        "motivo": "italiano sbagliato (parole italiane nuove (ella))"
+      },
+      {
+        "en": "They are my parents.",
+        "it": "Loro sono i miei genitori.",
+        "schedaId": "a1-possessivi",
+        "motivo": null,
+        "ritradotta": "They are my parents."
+      },
+      {
+        "en": "I see many children at the park.",
+        "it": "Vedo molti bambini nel parco.",
+        "schedaId": "a1-plurale",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "I see many children in the park."
+      },
+      {
+        "en": "There are many people in the city.",
+        "it": "Ci sono molte persone nella città.",
+        "schedaId": "a1-plurale",
+        "motivo": null,
+        "ritradotta": "There are many people in the city."
+      },
+      {
+        "en": "She is a woman who loves reading.",
+        "it": "Lei è una donna che ama leggere.",
+        "schedaId": "a1-plurale",
+        "motivo": "parole nuove (loves, reading)"
+      },
+      {
+        "en": "He is a man who drives fast.",
+        "it": "Egli è un uomo che guida velocemente.",
+        "schedaId": "a1-plurale",
+        "motivo": "italiano sbagliato (parole italiane nuove (egli, velocemente))"
+      },
+      {
+        "en": "This pen is very old.",
+        "it": "Questo penna è molto vecchia.",
+        "schedaId": "a1-this-that",
+        "motivo": "italiano sbagliato (questo penna)"
+      },
+      {
+        "en": "These shoes are beautiful.",
+        "it": "Queste scarpe sono bellissime.",
+        "schedaId": "a1-this-that",
+        "motivo": null,
+        "ritradotta": "These shoes are beautiful."
+      },
+      {
+        "en": "I have two old books.",
+        "it": "Ho due vecchi libri.",
+        "schedaId": "a1-this-that",
+        "motivo": null,
+        "ritradotta": "I have two old books."
+      },
+      {
+        "en": "That house is new.",
+        "it": "Quella casa è nuova.",
+        "schedaId": "a1-this-that",
+        "motivo": null,
+        "ritradotta": "That house is new."
+      }
+    ],
+    "esercizi": [
+      {
+        "id": "ia-mxhxsd5u-81",
+        "tipo": "scelta",
+        "consegna": "Scegli la frase giusta.",
+        "domanda": "Come si dice: «Guarda, quella mela è un'arancia.»",
+        "opzioni": [
+          "Look, that apple is an orange.",
+          "Look, those apple is an orange.",
+          "Look, that apple is a orange."
+        ],
+        "corretta": 0,
+        "spiegazione": "\"This\" (questo) è singolare, \"these\" (questi) è plurale: this is my house, these are my books.",
+        "schedaId": "a1-articoli",
+        "origine": {
+          "en": "Look, that apple is an orange.",
+          "it": "Guarda, quella mela è un'arancia."
+        }
+      },
+      {
+        "id": "ia-mxhxsd5u-86",
+        "tipo": "scelta",
+        "consegna": "Scegli la frase giusta.",
+        "domanda": "Come si dice: «Ci sono molte persone nella città.»",
+        "opzioni": [
+          "There are many person in the city.",
+          "There are many persons in the city.",
+          "There are many people in the city."
+        ],
+        "corretta": 2,
+        "spiegazione": "Qui il nome va al plurale: two books, three brothers, many friends.",
+        "schedaId": "a1-plurale",
+        "origine": {
+          "en": "There are many people in the city.",
+          "it": "Ci sono molte persone nella città."
+        }
+      },
+      {
+        "id": "ia-mxhxsd5u-91",
+        "tipo": "scelta",
+        "consegna": "Scegli la frase giusta.",
+        "domanda": "Come si dice: «Queste scarpe sono bellissime.»",
+        "opzioni": [
+          "These shoes are beautiful.",
+          "This shoes are beautiful.",
+          "These shoes is beautiful."
+        ],
+        "corretta": 0,
+        "spiegazione": "\"This\" (questo) è singolare, \"these\" (questi) è plurale: this is my house, these are my books.",
+        "schedaId": "a1-this-that",
+        "origine": {
+          "en": "These shoes are beautiful.",
+          "it": "Queste scarpe sono bellissime."
+        }
+      },
+      {
+        "id": "ia-mxhxsd5v-96",
+        "tipo": "scelta",
+        "consegna": "Scegli la frase giusta.",
+        "domanda": "Come si dice: «Ho due vecchi libri.»",
+        "opzioni": [
+          "I have two old bookes.",
+          "I have two old book.",
+          "I have two old books."
+        ],
+        "corretta": 2,
+        "spiegazione": "Qui il nome va al plurale: two books, three brothers, many friends.",
+        "schedaId": "a1-this-that",
+        "origine": {
+          "en": "I have two old books.",
+          "it": "Ho due vecchi libri."
+        }
+      },
+      {
+        "id": "ia-mxhxsd5v-101",
+        "tipo": "scelta",
+        "consegna": "Scegli la frase giusta.",
+        "domanda": "Come si dice: «Quella casa è nuova.»",
+        "opzioni": [
+          "That house are new.",
+          "Those house is new.",
+          "That house is new."
+        ],
+        "corretta": 2,
+        "spiegazione": "\"This\" (questo) è singolare, \"these\" (questi) è plurale: this is my house, these are my books.",
+        "schedaId": "a1-this-that",
+        "origine": {
+          "en": "That house is new.",
+          "it": "Quella casa è nuova."
+        }
+      }
+    ],
+    "riserva": 1,
+    "ms": 25303,
+    "token": 662,
+    "jsonValidi": 8,
+    "jsonTotali": 8
+  },
+  {
+    "unita": "a1-u2",
+    "tipo": "completa",
+    "frasi": [
+      {
+        "en": "My parents are married.",
+        "it": "I miei genitori sono sposi.",
+        "schedaId": "a1-possessivi",
+        "motivo": "italiano sbagliato (parole italiane nuove (sposi))"
+      },
+      {
+        "en": "My brother is a doctor.",
+        "it": "Il mio fratello è medico.",
+        "schedaId": "a1-possessivi",
+        "motivo": "italiano sbagliato (il mio fratello)"
+      },
+      {
+        "en": "Her mother is a teacher.",
+        "it": "La mia madre è insegnante.",
+        "schedaId": "a1-possessivi",
+        "motivo": "italiano sbagliato (la mia madre)"
+      },
+      {
+        "en": "They are my parents.",
+        "it": "Sono i miei genitori.",
+        "schedaId": "a1-possessivi",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "I am my parents."
+      },
+      {
+        "en": "I have three boxes in my room.",
+        "it": "Ho tre scatole in mia camera.",
+        "schedaId": "a1-plurale",
+        "motivo": null,
+        "ritradotta": "I have three boxes in my room."
+      },
+      {
+        "en": "We are going to Rome and Milan.",
+        "it": "Andiamo a Roma e a Milano.",
+        "schedaId": "a1-plurale",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "Let's go to Rome and Milan."
+      },
+      {
+        "en": "She is a person who loves books.",
+        "it": "È una persona che ama i libri.",
+        "schedaId": "a1-plurale",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "It's a person who loves books."
+      },
+      {
+        "en": "There are many children at the park.",
+        "it": "Ci sono molti bambini al parco.",
+        "schedaId": "a1-plurale",
+        "motivo": null,
+        "ritradotta": "There are many children at the park."
+      },
+      {
+        "en": "This is my new pen.",
+        "it": "Questo è la mia nuova penna.",
+        "schedaId": "a1-this-that",
+        "motivo": null,
+        "ritradotta": "This is my new pen."
+      },
+      {
+        "en": "That is my old phone.",
+        "it": "Quello è il mio vecchio telefono.",
+        "schedaId": "a1-this-that",
+        "motivo": null,
+        "ritradotta": "That is my old phone."
+      },
+      {
+        "en": "These are my beautiful shoes.",
+        "it": "Questi sono le mie belle scarpe.",
+        "schedaId": "a1-this-that",
+        "motivo": null,
+        "ritradotta": "These are my beautiful shoes."
+      },
+      {
+        "en": "Those are my old pens.",
+        "it": "Quelli sono le mie vecchie pennarecchie.",
+        "schedaId": "a1-this-that",
+        "motivo": "italiano sbagliato (parole italiane nuove (pennarecchie))"
+      },
+      {
+        "en": "I have a key to open the door.",
+        "it": "Ho una chiaviere per aprire la porta.",
+        "schedaId": "a1-articoli",
+        "motivo": "italiano sbagliato (parole italiane nuove (chiaviere))"
+      },
+      {
+        "en": "I need an hour to finish the work.",
+        "it": "Ho un'ora per finire il lavoro.",
+        "schedaId": "a1-articoli",
+        "motivo": "parole nuove (need, finish, work)"
+      },
+      {
+        "en": "The doctor is visiting the sick patient.",
+        "it": "L'ospedale sta visitando il paziente malato.",
+        "schedaId": "a1-articoli",
+        "motivo": "italiano sbagliato (parole italiane nuove (visitando))"
+      },
+      {
+        "en": "The nurse gave me a new medicine.",
+        "it": "La infermiera mi ha dato un nuovo farmaco.",
+        "schedaId": "a1-articoli",
+        "motivo": "italiano sbagliato (la infermiera)"
+      }
+    ],
+    "esercizi": [
+      {
+        "id": "ia-mxhxsxeh-108",
+        "tipo": "completa",
+        "frase": "I have three ___ in my room.",
+        "risposte": [
+          "boxes"
+        ],
+        "aiuto": "(box)",
+        "traduzione": "Ho tre scatole in mia camera.",
+        "spiegazione": "Qui il nome va al plurale: two books, three brothers, many friends.",
+        "schedaId": "a1-plurale",
+        "origine": {
+          "en": "I have three boxes in my room.",
+          "it": "Ho tre scatole in mia camera."
+        }
+      },
+      {
+        "id": "ia-mxhxsxeh-109",
+        "tipo": "completa",
+        "frase": "There ___ many children at the park.",
+        "risposte": [
+          "are"
+        ],
+        "aiuto": "(to be)",
+        "traduzione": "Ci sono molti bambini al parco.",
+        "spiegazione": "Il verbo essere cambia con la persona: I am, you are, he/she/it is, we/they are.",
+        "schedaId": "a1-plurale",
+        "origine": {
+          "en": "There are many children at the park.",
+          "it": "Ci sono molti bambini al parco."
+        }
+      },
+      {
+        "id": "ia-mxhxsxeh-110",
+        "tipo": "completa",
+        "frase": "This ___ my new pen.",
+        "risposte": [
+          "is"
+        ],
+        "aiuto": "(to be)",
+        "traduzione": "Questo è la mia nuova penna.",
+        "spiegazione": "Il verbo essere cambia con la persona: I am, you are, he/she/it is, we/they are.",
+        "schedaId": "a1-this-that",
+        "origine": {
+          "en": "This is my new pen.",
+          "it": "Questo è la mia nuova penna."
+        }
+      },
+      {
+        "id": "ia-mxhxsxeh-111",
+        "tipo": "completa",
+        "frase": "That ___ my old phone.",
+        "risposte": [
+          "is"
+        ],
+        "aiuto": "(to be)",
+        "traduzione": "Quello è il mio vecchio telefono.",
+        "spiegazione": "Il verbo essere cambia con la persona: I am, you are, he/she/it is, we/they are.",
+        "schedaId": "a1-this-that",
+        "origine": {
+          "en": "That is my old phone.",
+          "it": "Quello è il mio vecchio telefono."
+        }
+      },
+      {
+        "id": "ia-mxhxsxeh-112",
+        "tipo": "completa",
+        "frase": "These ___ my beautiful shoes.",
+        "risposte": [
+          "are"
+        ],
+        "aiuto": "(to be)",
+        "traduzione": "Questi sono le mie belle scarpe.",
+        "spiegazione": "Il verbo essere cambia con la persona: I am, you are, he/she/it is, we/they are.",
+        "schedaId": "a1-this-that",
+        "origine": {
+          "en": "These are my beautiful shoes.",
+          "it": "Questi sono le mie belle scarpe."
+        }
+      }
+    ],
+    "riserva": 1,
+    "ms": 26223,
+    "token": 661,
+    "jsonValidi": 7,
+    "jsonTotali": 7
+  },
+  {
+    "unita": "a1-u2",
+    "tipo": "traduci",
+    "frasi": [
+      {
+        "en": "This pen is mine.",
+        "it": "Questo penna è mia.",
+        "schedaId": "a1-this-that",
+        "motivo": "italiano sbagliato (questo penna)"
+      },
+      {
+        "en": "These shoes are old.",
+        "it": "Queste scarpe sono vecchie.",
+        "schedaId": "a1-this-that",
+        "motivo": null,
+        "ritradotta": "These shoes are old."
+      },
+      {
+        "en": "That house is beautiful.",
+        "it": "Quella casa è bella.",
+        "schedaId": "a1-this-that",
+        "motivo": "doppione"
+      },
+      {
+        "en": "I have this book.",
+        "it": "Ho questo libro.",
+        "schedaId": "a1-this-that",
+        "motivo": null,
+        "ritradotta": "I have this book."
+      },
+      {
+        "en": "The doctor is a bit old for me.",
+        "it": "Il medico è un po' vecchio per me.",
+        "schedaId": "a1-articoli",
+        "motivo": null,
+        "ritradotta": "The doctor is a bit old for me."
+      },
+      {
+        "en": "I want to buy an hour with the nurse.",
+        "it": "Voglio comprare un'ora con la infermiera.",
+        "schedaId": "a1-articoli",
+        "motivo": "italiano sbagliato (la infermiera)"
+      },
+      {
+        "en": "The key is a bit heavy for me.",
+        "it": "La chiave è un po' pesante per me.",
+        "schedaId": "a1-articoli",
+        "motivo": "parole nuove (bit, heavy)"
+      },
+      {
+        "en": "I want to eat an apple with my friend.",
+        "it": "Voglio mangiare una mela con il mio amico.",
+        "schedaId": "a1-articoli",
+        "motivo": "parole nuove (want, eat)"
+      },
+      {
+        "en": "My father is my father.",
+        "it": "Il mio padre è il mio padre.",
+        "schedaId": "a1-possessivi",
+        "motivo": "italiano sbagliato (il mio padre)"
+      },
+      {
+        "en": "My brother is my brother.",
+        "it": "Il mio fratello è il mio fratello.",
+        "schedaId": "a1-possessivi",
+        "motivo": "italiano sbagliato (il mio fratello)"
+      },
+      {
+        "en": "My husband is my husband.",
+        "it": "Il mio marito è il mio marito.",
+        "schedaId": "a1-possessivi",
+        "motivo": "italiano sbagliato (il mio marito)"
+      },
+      {
+        "en": "My son is my son.",
+        "it": "Il mio figlio è il mio figlio.",
+        "schedaId": "a1-possessivi",
+        "motivo": "italiano sbagliato (il mio figlio)"
+      },
+      {
+        "en": "My sister has two boxes in her room.",
+        "it": "La mia sorella ha due scatole nella sua camera.",
+        "schedaId": "a1-plurale",
+        "motivo": "italiano sbagliato (la mia sorella)"
+      },
+      {
+        "en": "The children are playing with the old box.",
+        "it": "I bambini stanno giocando con l'antica scatola.",
+        "schedaId": "a1-plurale",
+        "motivo": "italiano sbagliato (parole italiane nuove (antica))"
+      },
+      {
+        "en": "There is a city near the river.",
+        "it": "C'è una città vicino al fiume.",
+        "schedaId": "a1-plurale",
+        "motivo": "parole nuove (near, river)"
+      },
+      {
+        "en": "Man, woman and child are three kinds of people.",
+        "it": "Il uomo, la donna e l'infante sono tre tipi di persone.",
+        "schedaId": "a1-plurale",
+        "motivo": "italiano sbagliato (età con essere (si dice ho … anni))"
+      }
+    ],
+    "esercizi": [
+      {
+        "id": "ia-mxhxth8y-116",
+        "tipo": "traduci",
+        "testo": "Queste scarpe sono vecchie.",
+        "risposte": [
+          "These shoes are old."
+        ],
+        "schedaId": "a1-this-that",
+        "origine": {
+          "en": "These shoes are old.",
+          "it": "Queste scarpe sono vecchie."
+        }
+      },
+      {
+        "id": "ia-mxhxth8y-117",
+        "tipo": "traduci",
+        "testo": "Ho questo libro.",
+        "risposte": [
+          "I have this book."
+        ],
+        "schedaId": "a1-this-that",
+        "origine": {
+          "en": "I have this book.",
+          "it": "Ho questo libro."
+        }
+      },
+      {
+        "id": "ia-mxhxth8y-118",
+        "tipo": "traduci",
+        "testo": "Il medico è un po' vecchio per me.",
+        "risposte": [
+          "The doctor is a bit old for me."
+        ],
+        "schedaId": "a1-articoli",
+        "origine": {
+          "en": "The doctor is a bit old for me.",
+          "it": "Il medico è un po' vecchio per me."
+        }
+      }
+    ],
+    "riserva": 3,
+    "ms": 25714,
+    "token": 637,
+    "jsonValidi": 6,
+    "jsonTotali": 6
+  },
+  {
+    "unita": "a1-u2",
+    "tipo": "riordina",
+    "frasi": [
+      {
+        "en": "This is a new pen. (Questo è una matita nuova.)",
+        "it": "Questa è una matita nuova.",
+        "schedaId": "a1-this-that",
+        "motivo": "maiuscola o punto"
+      },
+      {
+        "en": "Those shoes are old. (Quelli sono scarpe vecchie.)",
+        "it": "Quelli sono scarpe vecchie.",
+        "schedaId": "a1-this-that",
+        "motivo": "maiuscola o punto"
+      },
+      {
+        "en": "I have a beautiful phone. (Ho un telefono bellissimo.)",
+        "it": "Ho un telefono bellissimo.",
+        "schedaId": "a1-this-that",
+        "motivo": "maiuscola o punto"
+      },
+      {
+        "en": "These are my shoes. (Queste sono le mie scarpe.)",
+        "it": "Queste sono le mie scarpe.",
+        "schedaId": "a1-this-that",
+        "motivo": "maiuscola o punto"
+      },
+      {
+        "en": "I have a doctor to see.",
+        "it": "Ho un medico da vedere.",
+        "schedaId": "a1-articoli",
+        "motivo": null,
+        "ritradotta": "I have a doctor to see."
+      },
+      {
+        "en": "I need an egg for breakfast.",
+        "it": "Ho bisogno di un uovo per la colazione.",
+        "schedaId": "a1-articoli",
+        "motivo": "parole nuove (need, breakfast)"
+      },
+      {
+        "en": "She bought a key today.",
+        "it": "Ha comprato una chiave oggi.",
+        "schedaId": "a1-articoli",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "He bought a key today."
+      },
+      {
+        "en": "It's an hour to the station.",
+        "it": "È un'ora alla stazione.",
+        "schedaId": "a1-articoli",
+        "motivo": "la ritraduzione non torna",
+        "ritradotta": "It's one hour to the station."
+      },
+      {
+        "en": "My father and I are very old. We are eighty years old.",
+        "it": "Il mio padre e io sono molto vecchi. Siamo ottant'anni.",
+        "schedaId": "a1-possessivi",
+        "motivo": "lunghezza"
+      },
+      {
+        "en": "My mother is a doctor.",
+        "it": "La mia madre è un medico.",
+        "schedaId": "a1-possessivi",
+        "motivo": "italiano sbagliato (la mia madre)"
+      },
+      {
+        "en": "She is my daughter.",
+        "it": "Lui è il mio figlio.",
+        "schedaId": "a1-possessivi",
+        "motivo": "italiano sbagliato (il mio figlio)"
+      },
+      {
+        "en": "Her father is a teacher.",
+        "it": "Il suo padre è un insegnante.",
+        "schedaId": "a1-possessivi",
+        "motivo": "italiano sbagliato (il suo padre)"
+      },
+      {
+        "en": "There are four boxes on the table.",
+        "it": "Ci sono quattro scatole sul tavolo.",
+        "schedaId": "a1-plurale",
+        "motivo": null,
+        "ritradotta": "There are four boxes on the table."
+      },
+      {
+        "en": "Children play games in the park.",
+        "it": "I bambini giocano nei parchi.",
+        "schedaId": "a1-plurale",
+        "motivo": "parole nuove (play, games, park)"
+      },
+      {
+        "en": "People love big cities.",
+        "it": "I persone amano le grandi città.",
+        "schedaId": "a1-plurale",
+        "motivo": "italiano sbagliato (i persone)"
+      },
+      {
+        "en": "There are three books in my bag.",
+        "it": "Ci sono tre libri nella mia borsa.",
+        "schedaId": "a1-plurale",
+        "motivo": null,
+        "ritradotta": "There are three books in my bag."
+      }
+    ],
+    "esercizi": [
+      {
+        "id": "ia-mxhxu0ux-120",
+        "tipo": "riordina",
+        "soluzione": "I have a doctor to see.",
+        "traduzione": "Ho un medico da vedere.",
+        "extra": [
+          "an"
+        ],
+        "schedaId": "a1-articoli",
+        "origine": {
+          "en": "I have a doctor to see.",
+          "it": "Ho un medico da vedere."
+        }
+      },
+      {
+        "id": "ia-mxhxu0ux-121",
+        "tipo": "riordina",
+        "soluzione": "There are four boxes on the table.",
+        "traduzione": "Ci sono quattro scatole sul tavolo.",
+        "extra": [
+          "is"
+        ],
+        "schedaId": "a1-plurale",
+        "origine": {
+          "en": "There are four boxes on the table.",
+          "it": "Ci sono quattro scatole sul tavolo."
+        }
+      },
+      {
+        "id": "ia-mxhxu0ux-122",
+        "tipo": "riordina",
+        "soluzione": "There are three books in my bag.",
+        "traduzione": "Ci sono tre libri nella mia borsa.",
+        "extra": [
+          "is"
+        ],
+        "schedaId": "a1-plurale",
+        "origine": {
+          "en": "There are three books in my bag.",
+          "it": "Ci sono tre libri nella mia borsa."
+        }
+      }
+    ],
+    "riserva": 3,
+    "ms": 25409,
+    "token": 661,
+    "jsonValidi": 6,
+    "jsonTotali": 6
+  }
+]

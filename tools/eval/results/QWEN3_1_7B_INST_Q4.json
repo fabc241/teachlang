@@ -1,0 +1,226 @@
+{
+  "model": "QWEN3_1_7B_INST_Q4",
+  "loadMs": 54005,
+  "rows": [
+    {
+      "id": 1,
+      "livello": "A1",
+      "domanda": "Quando si usa \"a\" e quando \"an\"?",
+      "risposta": "**Regola:**  \nUsa \"a\" quando il suono è /æ/ (come in \"pasta\"), e \"an\" quando il suono è /æn/ (come in \"piano\").\n\n**Esempi:**  \n1. **A** - \"Io uso il penna\" (penna = /pɛnə/).  \n2. **An** - \"Io uso il pannello\" (pannello = /ˈpænɛləʊ/).  \n3. **A** - \"Io uso il pacco\" (pacco = /pækə/).  \n\n**Errore comune:**  \nGli italiani spesso usano \"an\" anche quando dovrebbero usare \"a\", come in \"piano\" (deve essere \"pannello\").",
+      "parole": 70,
+      "paroleChiave": "1/4",
+      "ms": 6129,
+      "ttftMs": 878.212417,
+      "tokS": 33.07300424018033
+    },
+    {
+      "id": 2,
+      "livello": "A1",
+      "domanda": "Perché si dice \"she works\" con la s?",
+      "risposta": "La \"s\" in \"she works\" è una **scongiurazione** (s-congiurazione). È una **s** che **non è pronunciata**.  \nEsempi:  \n1. She **works** (scongiurata) → Lei lavora.  \n2. She **works** at the shop → Lei lavora nel negozio.  \n3. She **works** hard → Lei lavora duro.  \n\nErrore comune: Si dice \"she works\" con **s** che **è pronunciata**, ma in realtà **non è pronunciata**.",
+      "parole": 60,
+      "paroleChiave": "0/3",
+      "ms": 4238,
+      "ttftMs": 628.821334,
+      "tokS": 36.097326023600374
+    },
+    {
+      "id": 3,
+      "livello": "A1",
+      "domanda": "Che differenza c'è tra \"this\" e \"that\"?",
+      "risposta": "**Differenza tra \"this\" e \"that\":**  \n\"this\" si usa quando si parla di qualcosa che si sta cercando o che si è appena visto.  \n\"that\" si usa quando si parla di qualcosa che è già noto o che si è già visto.  \n\n**Esempi:**  \n1. \"This is my pen.\" (questo è il mio penna)  \n2. \"That is my book.\" (questo è il mio libro)  \n\n**Errore comune:**  \nGli italiani spesso confondono \"this\" e \"that\" quando parlano di qualcosa che è già stato menzionato.",
+      "parole": 80,
+      "paroleChiave": "0/2",
+      "ms": 4514,
+      "ttftMs": 656.871083,
+      "tokS": 36.902534651787995
+    },
+    {
+      "id": 4,
+      "livello": "A2",
+      "domanda": "Come faccio le domande al passato? \"Did you went\" è giusto?",
+      "risposta": "La frase \"Did you went\" è errata. La forma corretta è \"Did you go\".  \nEsempi:  \n1. Did you go to school? (Sì, io sono andato a scuola.)  \n2. Did you go swimming? (Sì, io sono andato a nuotare.)  \n3. Did you go to the park? (Sì, io sono andato al parco.)  \n\nErrore comune: gli italiani spesso confondono \"go\" e \"went\" in passato.",
+      "parole": 62,
+      "paroleChiave": "2/3",
+      "ms": 3569,
+      "ttftMs": 564.0345,
+      "tokS": 38.69377111161756
+    },
+    {
+      "id": 5,
+      "livello": "A2",
+      "domanda": "Qual è la differenza tra \"much\" e \"many\"?",
+      "risposta": "**Regola:** \"Much\" è un adverbio che indica quantità (solo un po'), mentre \"many\" è un determinante che indica quantità di cose.  \n\n**Esempi:**  \n1. *She ate **much** pizza.*(She ate **many** pizza.)  \n   (She ate **più** pizza. *(She ate **molte** pizza.))  \n\n2. *He has **much** time.*(He has **many** time.)  \n   (He has **più** tempo. *(He has **molte** tempo.))  \n\n3. *We need **much** water.*(We need **many** water.)  \n   (We need **più** acqua. *(We need **molte** acqua.))  \n\n**Errore comune:** Gli italiani confondono \"much\" e \"many\" quando parlano di quantità di cose, ma \"much\" è un adverbio.",
+      "parole": 89,
+      "paroleChiave": "0/2",
+      "ms": 6011,
+      "ttftMs": 574.819167,
+      "tokS": 37.57614753802492
+    },
+    {
+      "id": 6,
+      "livello": "A2",
+      "domanda": "Quando uso \"some\" e quando \"any\"?",
+      "risposta": "**Regola:**  \n\"Some\" si usa quando si parla di **cosa** (esiste, è presente), e \"any\" quando si parla di **qualcosa** (non esiste, è possibile).  \n\n**Esempi:**  \n1. *Do you have some water?* (Si ha acqua?)  \n   (Italiano: *Ti hai acqua?*)  \n\n2. *Do you have any water?* (Si ha qualcosa di acqua?)  \n   (Italiano: *Ti hai qualcosa di acqua?*)  \n\n3. *Do you have some time?* (Si ha tempo?)  \n   (Italiano: *Ti hai tempo?*)  \n\n**Errore comune:**  \nGli italiani spesso confondono \"some\" e \"any\" quando parlano di **quantità** (es. \"some water\" vs. \"any water\"), ma in realtà \"some\" è per **esistenza**, e \"any\" per **quantità**.",
+      "parole": 97,
+      "paroleChiave": "0/3",
+      "ms": 5825,
+      "ttftMs": 491.397208,
+      "tokS": 39.984268469272926
+    },
+    {
+      "id": 7,
+      "livello": "A2",
+      "domanda": "Si dice \"I have 20 years\"?",
+      "risposta": "La frase \"I have 20 years\" è corretta, ma è più naturale dire \"I am 20 years old\".  \nEsempi:  \n1. \"I have 20 years\" (non è comune, ma può usare in contesti specifici).  \n2. \"I am 20 years old\" (è comune e corretto).  \n3. \"I have 20 years\" (è meno usata, ma può usare in contesti specifici).  \nErrore comune: gli italiani spesso dicono \"I have 20 years\" invece di \"I am 20 years old\".",
+      "parole": 74,
+      "paroleChiave": "1/2",
+      "ms": 3977,
+      "ttftMs": 481.45575,
+      "tokS": 40.94934811820677
+    },
+    {
+      "id": 8,
+      "livello": "B1",
+      "domanda": "Qual è la differenza tra \"since\" e \"for\"?",
+      "risposta": "**Differenza tra \"since\" e \"for\":**  \n\"Since\" indica un periodo di tempo che inizia in un momento precedente (es. \"since 2010\")  \n\"for\" indica un periodo di tempo che inizia in un momento successivo (es. \"for 5 years\")  \n\n**Esempi:**  \n1. *I am married since 2010.* (Da 2010)  \n2. *She has lived in Paris for 5 years.* (Da 5 anni)  \n\n**Errore comune:**  \nGli italiani spesso confondono \"since\" e \"for\" quando indicano un periodo di tempo, ma \"since\" è usato per periodi che iniziano in un momento precedente.",
+      "parole": 84,
+      "paroleChiave": "1/3",
+      "ms": 4594,
+      "ttftMs": 486.116959,
+      "tokS": 40.45230797779826
+    },
+    {
+      "id": 9,
+      "livello": "B1",
+      "domanda": "Quando si usa il present perfect invece del past simple?",
+      "risposta": "Il **present perfect** si usa quando si parla di un'azione che è accaduta **più di un'ora** o **da un certo momento** (es. \"Have you eaten yet?\"), o quando si parla di un'azione che **è stata fatta** ma non è ancora finita (es. \"She has finished her homework\").\n\n**Esempi:**  \n1. *I have lived in Paris for 10 years.* (present perfect, indica un periodo di tempo che è passato)  \n2. *She has already left for Italy.* (present perfect, indica un'azione che è stata fatta ma non è ancora finita)  \n3. *They have eaten the cake.* (present perfect, indica un'azione che è stata fatta ma non è ancora finita)\n\n**Errore comune:**  \nGli italiani spesso usano il **past simple** quando devono usare il **present perfect** (es. \"I have eaten\" invece di \"I ate\").",
+      "parole": 129,
+      "paroleChiave": "0/3",
+      "ms": 6026,
+      "ttftMs": 486.49425,
+      "tokS": 39.02242795511067
+    },
+    {
+      "id": 10,
+      "livello": "B1",
+      "domanda": "Che differenza c'è tra \"make\" e \"do\"?",
+      "risposta": "La differenza tra \"make\" e \"do\" è che \"make\" è un verbo che indica l'azione di creare o modificare, mentre \"do\" è un verbo che indica l'azione di fare o agire. \n\nEsempi:\n1. I ragazzi **make** un film. (I ragazzi creano un film.)  \n2. Lei **do** la spesa. (Lei fa la spesa.)  \n3. L'uomo **makes** un sogno. (L'uomo crea un sogno.)  \n\nErrore comune: Gli italiani confondono \"make\" e \"do\" quando parlano di azioni quotidiane, ma \"make\" è sempre un verbo di creazione.",
+      "parole": 82,
+      "paroleChiave": "0/2",
+      "ms": 4427,
+      "ttftMs": 486.972166,
+      "tokS": 40.14068675570426
+    },
+    {
+      "id": 11,
+      "livello": "B1",
+      "domanda": "Come funziona il secondo condizionale?",
+      "risposta": "Il **secondo condizionale** (second conditional) è usato per descrivere un evento che potrebbe accadere se qualcosa fosse veramente vero.  \n*(Example 1)*  \nIf I had studied harder, I would have passed the exam.  \n*(Se avessi studiato più, avrei passato l'esame.)*  \n\n*(Example 2)*  \nIf you had eaten more vegetables, you would be healthier.  \n*(Se ti avessi mangiato più verdure, ti saresti sentito più sano.)*  \n\n*(Example 3)*  \nIf he had gone to the party, he would have met his friend.  \n*(Se lui avesse andato alla festa, lo avrebbe conosciuto.)*  \n\n**Errore comune:** Gli italiani spesso usano il **primo condizionale** invece del **secondo condizionale** quando intendono esprimere un \"se\" che è **possibile** o **potrebbe** accadere.",
+      "parole": 110,
+      "paroleChiave": "2/3",
+      "ms": 5873,
+      "ttftMs": 487.840542,
+      "tokS": 40.507218825749426
+    },
+    {
+      "id": 12,
+      "livello": "B1",
+      "domanda": "\"Actually\" vuol dire \"attualmente\"?",
+      "risposta": "**Regola:** \"Actually\" non significa \"attualmente\" in italiano. In inglese, \"actually\" è un interlocutorio che indica un'azione o un fatto che è veramente accaduto, spesso con un tono di sorpresa o di conferma.  \n\n**Esempi:**  \n1. \"I didn't know he was coming. Actually, he arrived late.\"  \n   (Non sapevo che fosse arrivato. In realtà, è arrivato tardi.)  \n\n2. \"It's raining. Actually, it's been raining all day.\"  \n   (Sta piovendo. In realtà, è piovuto tutto il giorno.)  \n\n3. \"You're not going to believe this. Actually, I found it in the trash.\"  \n   (Non crederesti questa cosa. In realtà, l'ho trovato nella spazzatura.)  \n\n**Errore comune:** Gli italiani spesso confondono \"actually\" con \"attualmente\", ma in inglese \"actually\" è un interlocutorio, non un termine di tempo.",
+      "parole": 117,
+      "paroleChiave": "1/3",
+      "ms": 6347,
+      "ttftMs": 483.3175,
+      "tokS": 40.26674701097522
+    },
+    {
+      "id": 13,
+      "livello": "B2",
+      "domanda": "Qual è la differenza tra \"used to\" e \"be used to\"?",
+      "risposta": "**Differenza tra \"used to\" e \"be used to\":**  \n\"Used to\" indica un abitudine passata, mentre \"be used to\" indica che something is familiar or comfortable.  \n\n**Esempi:**  \n1. I used to wake up at 7 AM. (I used to wake up at 7 AM.)  \n( Io usavo svegliarmi alle 7. )  \n2. She is used to working late. (She is used to working late.)  \n( Lei è abituata a lavorare tardi.)  \n3. He used to smoke, but he is not used to it.  \n( Egli usava fumare, ma non è abituato a farlo.)  \n\n**Errore comune:**  \nGli italiani spesso confondono \"used to\" con \"to be used to\", ma \"used to\" indica un passato abitudine, mentre \"be used to\" indica una condizione attuale.",
+      "parole": 120,
+      "paroleChiave": "2/2",
+      "ms": 5594,
+      "ttftMs": 485.561083,
+      "tokS": 40.55219751035954
+    },
+    {
+      "id": 14,
+      "livello": "B2",
+      "domanda": "Quando si usa \"the\" con i nomi generici, ad esempio \"life\" o \"the life\"?",
+      "risposta": "**Regola:**  \nIl \"the\" si usa con i nomi generici quando si riferisce a un'entità complessa, come \"the life\" (la vita).  \n\n**Esempi:**  \n1. \"The life we lead is important.\" (La vita che viviamo è importante.)  \n2. \"She is the life of the party.\" (She is the life of the party.)  \n3. \"The life of the mind is what we seek.\" (La vita della mente è ciò che cerchiamo.)  \n\n**Errore comune:**  \nGli italiani spesso usano \"the life\" senza il \"the\" quando intendono \"la vita\", ma in contesti specifici, come \"the life of the party\", il \"the\" è necessario.",
+      "parole": 96,
+      "paroleChiave": "0/2",
+      "ms": 4635,
+      "ttftMs": 546.90275,
+      "tokS": 40.89226055507754
+    },
+    {
+      "id": 15,
+      "livello": "B2",
+      "domanda": "Come si forma la forma passiva con i modali, tipo \"deve essere fatto\"?",
+      "risposta": "La forma passiva con i modali si forma aggiungendo **\"to be\"** + **\"done\"**. Esempi:  \n1. **Deve essere fatto** (deve essere fatto) → **must be done**  \n2. **Deve essere fatta** (deve essere fatta) → **must be done**  \n3. **Deve essere fatta** (deve essere fatta) → **must be done**  \n\n**Errore comune:** Gli italiani spesso confondono **\"deve\"** con **\"do\"** o **\"dove\"**, ma in questo caso **\"deve\"** è il modale.",
+      "parole": 66,
+      "paroleChiave": "1/2",
+      "ms": 4237,
+      "ttftMs": 486.090708,
+      "tokS": 38.95226327113968
+    },
+    {
+      "id": 16,
+      "livello": "B2",
+      "domanda": "Che differenza c'è tra \"wish\" + past simple e \"wish\" + past perfect?",
+      "risposta": "La differenza principale è che:  \n**\"Wish + past simple\"** = desiderio di un fatto che è accaduto (es. I wish I had studied).  \n**\"Wish + past perfect\"** = desiderio di un fatto che è accaduto ma non era possibile (es. I wish I had studied earlier).  \n\nEsempi:  \n1. **I wish I had studied** (past perfect) – I have studied (present).  \n2. **I wish I had studied earlier** (past perfect) – I studied (past).  \n3. **I wish I had studied, but I didn't** (past perfect) – I studied (past).  \n\nErrore comune: gli italiani confondono i due modi, ma il **past perfect** è più raro e richiede un passato più preciso.",
+      "parole": 109,
+      "paroleChiave": "1/3",
+      "ms": 5053,
+      "ttftMs": 500.561125,
+      "tokS": 40.452052789159424
+    },
+    {
+      "id": 17,
+      "livello": "C1",
+      "domanda": "Cos'è l'inversione dopo \"Never\" o \"Rarely\" all'inizio della frase?",
+      "risposta": "L'inversione dopo \"Never\" o \"Rarely\" all'inizio della frase è una struttura linguistica in cui la frase si inverte, mantenendo il significato originale. Esempi:\n\n1. **Never have I seen such a thing** → *mai ho visto un simile fatto*  \n   (Errore comune: gli italiani spesso mantengono la struttura originale, ma la frase è inverta.)\n\n2. **Rarely do I go out at night** → *raramente escendo di notte*  \n   (Errore comune: gli italiani spesso mantengono la struttura originale, ma la frase è inverta.)\n\n3. **Never have I been so tired** → *mai ho fatto così stanco*  \n   (Errore comune: gli italiani spesso mantengono la struttura originale, ma la frase è inverta.)\n\nRegola: L'inversione dopo \"Never\" o \"Rarely\" è una struttura standard in inglese, ma gli italiani spesso mantengono la struttura originale.",
+      "parole": 126,
+      "paroleChiave": "1/3",
+      "ms": 6473,
+      "ttftMs": 493.855625,
+      "tokS": 40.16313652900866
+    },
+    {
+      "id": 18,
+      "livello": "C1",
+      "domanda": "Qual è la differenza tra \"I'd rather you didn't\" e \"I'd prefer you not to\"?",
+      "risposta": "**Regola:**  \n\"I'd rather you didn't\" e \"I'd prefer you not to\" sono equivalenti, ma \"I'd rather you didn't\" è più colloquiale e \"I'd prefer you not to\" è più formale.\n\n**Esempi:**  \n1. *I'd rather you didn't tell him the secret.* (Io preferirei che tu non lo dicesse.)  \n2. *I'd prefer you not to leave the room.* (Io preferirei che tu non lasciasse la stanza.)  \n3. *I'd rather you didn't interrupt me.* (Io preferirei che tu non interrompesse.)  \n\n**Errore comune:**  \nGli italiani spesso confondono le due frasi, ma \"I'd rather you didn't\" è più naturale in contesti colloquiali.",
+      "parole": 97,
+      "paroleChiave": "0/2",
+      "ms": 5063,
+      "ttftMs": 603.23875,
+      "tokS": 40.61124409797743
+    },
+    {
+      "id": 19,
+      "livello": "C2",
+      "domanda": "Quando è corretto usare il congiuntivo inglese, come in \"I insist that he be present\"?",
+      "risposta": "Il congiuntivo inglese è corretto quando si usa per esprimere un'ordinanza o un'ordine. In \"I insist that he be present\" è corretto, poiché \"be present\" è un congiuntivo imperativo.\n\nEsempi:\n1. I insist that he be present (I insist that he is present) – corretto.  \n2. I demand that he be present (I demand that he is present) – corretto.  \n3. I suggest that he be present (I suggest that he is present) – corretto.\n\nErrore comune: gli italiani spesso usano il congiuntivo indicativo invece del congiuntivo imperativo, ma in contesti formali o formali, il congiuntivo imperativo è corretto.",
+      "parole": 99,
+      "paroleChiave": "0/3",
+      "ms": 4931,
+      "ttftMs": 548.378125,
+      "tokS": 40.652547224421454
+    },
+    {
+      "id": 20,
+      "livello": "B1",
+      "domanda": "Puoi consigliarmi un buon ristorante a Roma?",
+      "risposta": "Sì, certo. Un buon ristorante a Roma può essere il **Trattoria di Via del Corso** (piatto di risotto).  \n(Un buon ristorante a Roma può essere il *Trattoria di Via del Corso* (piatto di risotto).)  \nUn altro esempio: **Osteria di San Lorenzo** (cucina italiana).  \n(Un altro esempio: *Osteria di San Lorenzo* (cucina italiana).)  \n\n**Errore comune:** Gli italiani spesso confondono il nome del ristorante con il piatto.",
+      "parole": 65,
+      "paroleChiave": "0/2",
+      "ms": 3784,
+      "ttftMs": 494.572292,
+      "tokS": 40.77440534976947
+    }
+  ]
+}

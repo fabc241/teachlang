@@ -1,0 +1,49 @@
+[
+  { "id": 301, "livello": "C2", "testo": "Would you mind to wait a moment? My sister loves jazz and so does I. We would like to enquiry about your summer courses.",
+    "errori": [
+      { "originale": "Would you mind to wait a moment", "deve": ["mind waiting"] },
+      { "originale": "My sister loves jazz and so does I", "deve": ["so do I"] },
+      { "originale": "We would like to enquiry about your summer courses", "deve": ["enquire", "inquire"] } ] },
+  { "id": 302, "livello": "C2", "testo": "The more I work, the more tired am I. However hard is the exam, I will pass it. The man whom car was stolen called the police. It is no use to cry about it.",
+    "errori": [
+      { "originale": "the more tired am I", "deve": ["tired I am"] },
+      { "originale": "However hard is the exam", "deve": ["the exam is"] },
+      { "originale": "The man whom car was stolen", "deve": ["whose car"] },
+      { "originale": "It is no use to cry about it", "deve": ["no use crying"] } ] },
+  { "id": 303, "livello": "C2", "testo": "She can't swim and neither I can. There is no point to wait here. This book is worth to read. I couldn't help to laugh.",
+    "errori": [
+      { "originale": "neither I can", "deve": ["neither can I"] },
+      { "originale": "no point to wait", "deve": ["point in waiting", "point waiting"] },
+      { "originale": "worth to read", "deve": ["worth reading"] },
+      { "originale": "help to laugh", "deve": ["help laughing"] } ] },
+  { "id": 304, "livello": "C2", "testo": "We took a two-days trip to the mountains. She is a very kind-hearts woman. The children giggled quiet in the back. He barely didn't see the sign.",
+    "errori": [
+      { "originale": "two-days trip", "deve": ["two-day trip"] },
+      { "originale": "kind-hearts woman", "deve": ["kind-hearted"] },
+      { "originale": "giggled quiet", "deve": ["giggled quietly"] },
+      { "originale": "barely didn't see", "deve": ["barely saw", "didn't see"] } ] },
+  { "id": 305, "livello": "C2", "testo": "The new law will effect many families. It was an historical victory for the team. Two thieves stole the bank last night. All employees must comply with to the rules.",
+    "errori": [
+      { "originale": "will effect many", "deve": ["will affect"] },
+      { "originale": "an historical victory", "deve": ["a historic victory", "historic victory"] },
+      { "originale": "stole the bank", "deve": ["robbed the bank"] },
+      { "originale": "comply with to the rules", "deve": ["comply with the rules"] } ] },
+  { "id": 306, "livello": "C2", "testo": "There was a big increase of the unemployment. I never dwell about it. The lack of money are a problem. He abides to the rules.",
+    "errori": [
+      { "originale": "increase of the unemployment", "deve": ["increase in unemployment"] },
+      { "originale": "dwell about it", "deve": ["dwell on it"] },
+      { "originale": "The lack of money are a problem", "deve": ["money is a problem"] },
+      { "originale": "abides to the rules", "deve": ["abides by the rules"] } ] },
+  { "id": 307, "livello": "C2", "testo": "Dear Mr Brown, I am writing for to ask about my order. I look forward to hear from you. The parcel is late, however I will wait until Friday. Yours faithfully, Anna Rossi.",
+    "errori": [
+      { "originale": "writing for to ask", "deve": ["writing to ask"] },
+      { "originale": "look forward to hear", "deve": ["forward to hearing"] },
+      { "originale": "late, however I will wait", "deve": ["late, but I will wait", "late; however, I will wait"] },
+      { "originale": "Yours faithfully", "deve": ["Yours sincerely"] } ] },
+  { "id": 308, "livello": "C2", "testo": "I am not agree with this idea. Much I like her, I don't trust her. The more cars there are, more pollution we have. In the final analysis, I think the benefits outweights the risks.",
+    "errori": [
+      { "originale": "I am not agree", "deve": ["I do not agree", "I don't agree"] },
+      { "originale": "Much I like her", "deve": ["Much as I like her"] },
+      { "originale": "more pollution we have", "deve": ["the more pollution"] },
+      { "originale": "benefits outweights", "deve": ["outweigh"] } ] }
+]

@@ -1,0 +1,226 @@
+{
+  "model": "LLAMA_3_2_1B_INST_Q4_0",
+  "loadMs": 49159,
+  "rows": [
+    {
+      "id": 1,
+      "livello": "A1",
+      "domanda": "Quando si usa \"a\" e quando \"an\"?",
+      "risposta": "\"An\" è usato quando si parla di una cosa o un oggetto, mentre \"a\" è usato quando si parla di un'azione o un verbo. Esempi:\n\n* Anche (ad esempio: \"Anche io amo il cinema.\")\n* An (ad esempio: \"Anch'io amo il cinema.\")\n\nNota: \"An\" è un pronome, che significa \"io\" o \"me\". Esempio: \"Anch'io amo il cinema.\"",
+      "parole": 57,
+      "paroleChiave": "0/4",
+      "ms": 2451,
+      "ttftMs": 514.616459,
+      "tokS": 57.03817252537718
+    },
+    {
+      "id": 2,
+      "livello": "A1",
+      "domanda": "Perché si dice \"she works\" con la s?",
+      "risposta": "La s è usata per indicare il tempo. \"She works\" è un'espressione inglese che significa \"la donna lavora\". \n\nEsempi in inglese con la traduzione italiana:\n\n1. She works at a factory. (La donna lavora in una fabbrica.)\n2. He works in the office. (Lui lavora in un ufficio.)\n3. They work together. (Loro lavorano insieme.)\n\nLa s è un segno di tempo, come \"the\" (il), \"the\" (la), \"the\" (un), \"the\" (un'...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"the\" (un...), \"",
+      "parole": 148,
+      "paroleChiave": "0/3",
+      "ms": 7620,
+      "ttftMs": 392.480292,
+      "tokS": 55.50842928456816
+    },
+    {
+      "id": 3,
+      "livello": "A1",
+      "domanda": "Che differenza c'è tra \"this\" e \"that\"?",
+      "risposta": "\"this\" e \"that\" sono due parole che possono essere utilizzate per descrivere oggetti o luoghi, ma hanno alcune differenze importanti.\n\n*   \"That\" è una parola che indica un oggetto o un luogo specifico. Ad esempio: \"That book is my favorite\" (il libro che ho scritto è il mio preferito). In questo caso, \"that\" indica l'oggetto \"il libro\".\n*   \"This\" è una parola che indica un oggetto o un luogo generico. Ad esempio: \"This is my favorite book\" (questo è il mio libro preferito). In questo caso, \"this\" indica l'oggetto \"il libro\".\n\nIn generale, se vuoi descrivere un oggetto o un luogo specifico, usare \"that\". Se vuoi descrivere un oggetto o un luogo generico, usare \"this\".\n\nEsempi in inglese con la traduzione italiana:\n\n*   \"That book is my favorite\" (il libro che ho scritto è il mio preferito)\n*   \"This is my favorite book\" (questo è il mio libro preferito)\n*   \"This is a book\" (questo è un libro)\n*   \"That is a book\" (quello è un libro)\n*   \"This is a book and that is a book\" (questo è un libro e quello è un libro)\n*   \"This is a book and that is a car\" (questo è un libro e quello è un'auto)\n\nNota che \"that\" è più comune in italiano, mentre \"this\" è più comune in inglese.",
+      "parole": 219,
+      "paroleChiave": "0/2",
+      "ms": 7046,
+      "ttftMs": 384.454833,
+      "tokS": 55.13245713662711
+    },
+    {
+      "id": 4,
+      "livello": "A2",
+      "domanda": "Come faccio le domande al passato? \"Did you went\" è giusto?",
+      "risposta": "Sì, \"Did you go\" è un esempio corretto di domanda al passato per un italiano che sta studiando inglese.\n\nEcco alcuni esempi in inglese con la traduzione italiana:\n\n*   \"Did you go to the movies?\" (Vai a vedere i film?)\n*   \"Did you go to the store?\" (Vai al supermercato?)\n*   \"Did you go to the park?\" (Vai al parco?)\n\nNota che in inglese, \"go\" è un verbo che significa \"andare\" o \"venire\", quindi \"did you go\" è un'espressione più precisa per indicare che qualcuno è andato o è venuto.\n\nE se vuoi fare una domanda al passato per un italiano che sta studiando inglese, potresti chiedere:\n\n*   \"Did you go to the movies last night?\" (Vai a vedere i film di notte?)\n*   \"Did you go to the store yesterday?\" (Vai al supermercato ieri?)\n\nEcco un errore tipico degli italiani: \"Did you go\" è un verbo presente, mentre \"did you go\" è un verbo passato prossimo.",
+      "parole": 157,
+      "paroleChiave": "2/3",
+      "ms": 5074,
+      "ttftMs": 402.021375,
+      "tokS": 56.76708606099878
+    },
+    {
+      "id": 5,
+      "livello": "A2",
+      "domanda": "Qual è la differenza tra \"much\" e \"many\"?",
+      "risposta": "\"Much\" e \"many\" sono due parole che hanno differenze significative.\n\n\"Much\" è un espressione inglese che significa \"molta\" o \"grande quantità\". Ad esempio:\n\n* \"The much-needed rain helped the crops grow.\" (la necessità di molta acqua aiutò a crescere le colture.)\n\n\"Many\" è un espressione inglese che significa \"molto\" o \"tante\". Ad esempio:\n\n* \"The many students in the class were all very smart.\" (le molte studenti in classe erano tutte molto intelligenti.)\n\nIn inglese, \"much\" è spesso utilizzato per descrivere quantità grandi, mentre \"many\" è spesso utilizzato per descrivere quantità tante.",
+      "parole": 92,
+      "paroleChiave": "0/2",
+      "ms": 3367,
+      "ttftMs": 388.789375,
+      "tokS": 57.15064611316698
+    },
+    {
+      "id": 6,
+      "livello": "A2",
+      "domanda": "Quando uso \"some\" e quando \"any\"?",
+      "risposta": "**Traduzione italiana:** \"Quando usi 'some' e 'any', è importante capire quando usare ciascun verbo in base alla sua natura. 'Some' è un adverbio che indica una quantità o un numero, mentre 'any' è un adverbio che indica una qualità o un caratteristica.**\n\n**Esempi in inglese:**\n\n*   \"Some people like to eat pizza.\" (La maggior parte delle persone ama mangiare pizza.)\n*   \"I have some books to read.\" (Ho alcuni libri da leggere.)\n*   \"She has some experience in marketing.\" (Ha esperienza in marketing.)\n*   \"He is an expert in his field.\" (È un esperto nel suo campo.)\n*   \"I have some money to spend.\" (Ho alcuni soldi per spendere.)\n*   \"He is an expert in his field.\" (È un esperto nel suo campo.)\n\n**Errore tipico:** In italiano, \"some\" è spesso usato come \"un poco\" o \"un po'\". Tuttavia, \"some\" è un adverbio che indica una quantità o un numero, mentre \"un po' o un poco\" è una parola che indica una qualità o un caratteristica.",
+      "parole": 165,
+      "paroleChiave": "0/3",
+      "ms": 5624,
+      "ttftMs": 387.625917,
+      "tokS": 52.19327127593018
+    },
+    {
+      "id": 7,
+      "livello": "A2",
+      "domanda": "Si dice \"I have 20 years\"?",
+      "risposta": "No, \"I have 20 years\" è un errore tipico degli italiani per indicare l'età. In inglese, è meglio dire \"I have 20 years of experience\" o \"I have been working for 20 years\". \n\nEsempi in inglese:\n\n1. \"I have 20 years of experience in marketing.\"\n2. \"I have been working for 20 years in this company.\"\n3. \"I have been in the industry for 20 years.\"\n\nNota: \"20 years\" è un'espressione inglese che significa \"20 anni\" in italiano.",
+      "parole": 78,
+      "paroleChiave": "1/2",
+      "ms": 2902,
+      "ttftMs": 444.68675,
+      "tokS": 51.910132803683325
+    },
+    {
+      "id": 8,
+      "livello": "B1",
+      "domanda": "Qual è la differenza tra \"since\" e \"for\"?",
+      "risposta": "\"Since\" e \"for\" sono due verbi che hanno una differenza significativa.\n\n\"Since\" è un verbo passato prossimo, che significa \"prima di\" o \"dopo\". Ad esempio:\n\n* \"I have eaten breakfast since 8 o'clock.\" (prima di colazione)\n* \"I have been studying English since last year.\" (prima di un anno)\n\n\"For\", invece, è un verbo passato prossimo con \"for\", che significa \"per\" o \"perché\". Ad esempio:\n\n* \"I have eaten breakfast for breakfast.\" (per colazione)\n* \"I have been studying English for a year.\" (per un anno)\n\nIn generale, \"since\" è più comune in inglese, mentre \"for\" è più comune in italiano.",
+      "parole": 101,
+      "paroleChiave": "0/3",
+      "ms": 3641,
+      "ttftMs": 449.496625,
+      "tokS": 55.643167504210616
+    },
+    {
+      "id": 9,
+      "livello": "B1",
+      "domanda": "Quando si usa il present perfect invece del past simple?",
+      "risposta": "Il present perfect è usato per indicare un'azione che ha avuto luogo in un passato prossimo, ma che è stata completata in un momento successivo. Ad esempio:\n\n* Ho mangiato il pasti (ho mangiato il pasto) prima di andare a scuola (prima di andare a scuola)\n* Ho parlato con il mio amico (ho parlato con il mio amico) durante la vacanza (durante la vacanza)\n* Ho fatto il mio compito (ho fatto il mio compito) prima di andare a letto (prima di andare a letto)\n\nIl present perfect è più lungo rispetto al past simple, quindi è importante essere preciso nel momento in cui lo utilizziamo.",
+      "parole": 107,
+      "paroleChiave": "0/3",
+      "ms": 3653,
+      "ttftMs": 415.966292,
+      "tokS": 51.709911827456935
+    },
+    {
+      "id": 10,
+      "livello": "B1",
+      "domanda": "Che differenza c'è tra \"make\" e \"do\"?",
+      "risposta": "In inglese, \"make\" e \"do\" sono due verbi con significati diversi.\n\n\"Make\" significa creare o produrre qualcosa, ad esempio:\n\n* \"She makes a cake every Sunday.\" (la donna fa un pasticcino ogni domenica.)\n\n\"Do\" significa fare o compiere qualcosa, ad esempio:\n\n* \"You do your homework every night.\" (tu fai i tuoi compiti ogni sera.)\n\nNota che \"do\" è un verbo passato prossimo, mentre \"make\" è un verbo passato.\n\nEcco alcuni esempi in inglese con la traduzione italiana:\n\n* \"She makes a cake every Sunday.\" (la donna fa un pasticcino ogni domenica.)\n* \"You do your homework every night.\" (tu fai i tuoi compiti ogni sera.)\n* \"He makes a living.\" (lui fa un lavoro.)\n* \"She do her homework every day.\" (la donna fai i suoi compiti ogni giorno.)\n\nNota che \"do\" è un verbo che può essere utilizzato anche per indicare un'azione, come ad esempio \"She dozes off.\" (la donna si addormenta).",
+      "parole": 154,
+      "paroleChiave": "0/2",
+      "ms": 5433,
+      "ttftMs": 452.197125,
+      "tokS": 52.28968748314097
+    },
+    {
+      "id": 11,
+      "livello": "B1",
+      "domanda": "Come funziona il secondo condizionale?",
+      "risposta": "Il secondo condizionale è un tipo di condizionale verbale che indica una condizione futura o potenziale. È utilizzato per descrivere eventi futuri o possibilità.\n\nEsempi in inglese:\n\n1. \"I will eat breakfast tomorrow.\" (Erovo la colazione domani.)\n2. \"She will buy a new car next year.\" (Eva sarà acquistare un'auto nel prossimo anno.)\n3. \"We will meet at 5 o'clock.\" (Stiamo incontrandoci alle 5 o'clock.)\n\nNota: il secondo condizionale è spesso utilizzato insieme al verbo \"will\" (voi, tu, lui, lei, noi, voi) per indicare una condizione futura.",
+      "parole": 87,
+      "paroleChiave": "0/3",
+      "ms": 3299,
+      "ttftMs": 410.966417,
+      "tokS": 56.870602331346056
+    },
+    {
+      "id": 12,
+      "livello": "B1",
+      "domanda": "\"Actually\" vuol dire \"attualmente\"?",
+      "risposta": "No, \"actually\" non è un'espressione italiana. In italiano, si usano invece \"attualmente\" o \"oggi\". Esempio in inglese: \"I'm going to the movies tonight, actually.\" (Traduzione: \"Sto andando al cinema stavo per andare\").\n\nEsempio inglese con la traduzione italiana: \"I'm going to the movies tonight, actually.\" (Traduzione: \"Sto andando al cinema stavo per andare\").\n\nErrore tipico degli italiani: l'uso di \"actually\" invece di \"attualmente\".",
+      "parole": 63,
+      "paroleChiave": "0/3",
+      "ms": 2974,
+      "ttftMs": 578.36075,
+      "tokS": 55.16089359322088
+    },
+    {
+      "id": 13,
+      "livello": "B2",
+      "domanda": "Qual è la differenza tra \"used to\" e \"be used to\"?",
+      "risposta": "\"Used to\" e \"be used to\" sono due verbi che hanno una differenza significativa.\n\n\"Used to\" è un verbo passato prossimo, che indica un'azione che si è svolta in passato e che si è ripetuta in futuro. Ad esempio:\n\n* \"I used to go to the beach every summer.\" (Ho passato il tempo a fare ciò che ho fatto in passato, e lo farò in futuro)\n* \"She used to be a great singer.\" (Ho passato il tempo a fare ciò che ho fatto in passato, e lo farò in futuro)\n\n\"Be used to\", invece, è un verbo passato prossimo, che indica un'azione che si è svolta in passato e che si è ripetuta in futuro. Ad esempio:\n\n* \"I used to be a great singer.\" (Ho passato il tempo a fare ciò che ho fatto in passato, e lo farò in futuro)\n* \"She used to be a great singer.\" (Ho passato il tempo a fare ciò che ho fatto in passato, e lo farò in futuro)\n\nLa differenza principale è che \"used to\" indica un'azione che si è svolta in passato e che si è ripetuta in futuro, mentre \"be used to\" indica un'azione che si è svolta in passato e che si è ripetuta in futuro, ma che non è più presente.\n\nEcco alcuni esempi con traduzione italiana:\n\n* \"I used to speak English.\" (Ho passato il tempo a parlare l'inglese)\n* \"She used to be a great singer.\" (Ho passato il tempo a fare ciò che ha fatto in passato)\n* \"I used to be a great singer.\" (Ho passato il tempo a fare ciò",
+      "parole": 269,
+      "paroleChiave": "0/2",
+      "ms": 7865,
+      "ttftMs": 388.810834,
+      "tokS": 53.66897732858036
+    },
+    {
+      "id": 14,
+      "livello": "B2",
+      "domanda": "Quando si usa \"the\" con i nomi generici, ad esempio \"life\" o \"the life\"?",
+      "risposta": "Esploro la regola. \n\nLa regola è che quando si usa \"the\" con i nomi generici, ad esempio \"life\" o \"the life\", è meglio utilizzare \"the\" in un contesto specifico, ad esempio \"the life of a student\" o \"the life of a person\". \n\nIn questo modo, si evita di utilizzare \"the\" come un sostantivo generico, come ad esempio \"the life\" (che potrebbe essere inteso come un concetto generico, come \"la vita\", \"la vita di un uomo\" o \"la vita di un'epoca\").\n\nEcco tre esempi in inglese con la traduzione italiana in parentesi:\n\n1. \"The life of a student\" (La vita di un studente)\n2. \"The life of a person\" (La vita di un uomo)\n3. \"The life of a city\" (La vita di una città)\n\nEcco un errore tipico degli italiani: \"The life\" (La vita) è un concetto generico, non un sostantivo.",
+      "parole": 141,
+      "paroleChiave": "0/2",
+      "ms": 5072,
+      "ttftMs": 405.838834,
+      "tokS": 51.05563605962723
+    },
+    {
+      "id": 15,
+      "livello": "B2",
+      "domanda": "Come si forma la forma passiva con i modali, tipo \"deve essere fatto\"?",
+      "risposta": "La forma passiva è un tipo di passaggio verbale che si forma utilizzando un particolare del verbo, noto come particiale passiva. Il particiale passivo è indicato con la parola \"passivo\" (in inglese \"passive\").\n\nPer formare la forma passiva, si utilizza il particiale passivo con il verbo, ad esempio:\n\n*   Io devo essere fatto (in inglese: \"I must be done\")\n*   Tu devi essere fatto (in inglese: \"You must be done\")\n*   Lui deve essere fatto (in inglese: \"He must be done\")\n*   Noi devi essere fatto (in inglese: \"We must be done\")\n*   Voi devete essere fatto (in inglese: \"You must be done\")\n\nLa forma passiva è utilizzata per indicare azioni che richiedono un'azione esterna, come ad esempio \"deve essere fatto\" o \"deve essere fatto\" (in inglese: \"must be done\").",
+      "parole": 130,
+      "paroleChiave": "1/2",
+      "ms": 4847,
+      "ttftMs": 407.351292,
+      "tokS": 52.56966136235986
+    },
+    {
+      "id": 16,
+      "livello": "B2",
+      "domanda": "Che differenza c'è tra \"wish\" + past simple e \"wish\" + past perfect?",
+      "risposta": "La differenza tra \"wish\" + past simple e \"wish\" + past perfect è la connotazione del tempo.\n\n\"Vole\" (wish) + past simple è un'espressione che indica un'idea o un desiderio che è stato espresso in passato. Ad esempio: \"Voleva essere un grande poeta\" (era stato un grande poeta).\n\n\"Vole\" (wish) + past perfect è un'espressione che indica un'idea o un desiderio che è stato espresso in passato e che ha avuto effetti nel presente. Ad esempio: \"Voleva essere un grande poeta, ma non è stato possibile\" (era stato un grande poeta, ma non è stato possibile).\n\nLa differenza principale è la connotazione del tempo, che indica se l'idea o il desiderio è stato espresso in passato (past simple) o nel presente (past perfect).",
+      "parole": 123,
+      "paroleChiave": "2/3",
+      "ms": 4358,
+      "ttftMs": 480.14325,
+      "tokS": 51.43040047969233
+    },
+    {
+      "id": 17,
+      "livello": "C1",
+      "domanda": "Cos'è l'inversione dopo \"Never\" o \"Rarely\" all'inizio della frase?",
+      "risposta": "La frase \"Never\" è un esempio di inversione dopo \"Never\" all'inizio della frase. L'inversione è un'espressione grammaticale che significa \"senza\" o \"senza che\", in questo caso, significa \"senza che non sia\".\n\nEsempi in inglese:\n\n1. \"I don't like eating meat.\" (senza che non sia mangiare carne)\n2. \"I'm going to the store.\" (senza che non vada al supermercato)\n3. \"I'm going to bed.\" (senza che non si addormenti)\n\nNota che l'inversione è una forma di inversione, che significa \"senza che\" o \"senza che non sia\", in questo caso, significa \"senza che non sia\".",
+      "parole": 93,
+      "paroleChiave": "0/3",
+      "ms": 3676,
+      "ttftMs": 440.177334,
+      "tokS": 52.34216610287335
+    },
+    {
+      "id": 18,
+      "livello": "C1",
+      "domanda": "Qual è la differenza tra \"I'd rather you didn't\" e \"I'd prefer you not to\"?",
+      "risposta": "\" I'd rather you didn't\" è un'espressione inglese che significa \"non voglio che tu non faccia\" o \"non voglio che tu faccia\". Questo esempio è espresso in inglese:\n\n\"I'd rather you didn't do that.\"\n\n\" I'd prefer you not to\" è un'espressione inglese che significa \"non voglio che tu faccia\" o \"non voglio che tu faccia\". Questo esempio è espresso in inglese:\n\n\"I'd prefer you not to do that.\"\n\nNota che \"prefer\" è un verbo inglese con connotazioni emotive, mentre \"dare\" è un verbo con connotazioni più neutre. In inglese, \"prefer\" è spesso utilizzato per esprimere una preferenza o un desiderio, mentre \"dare\" è utilizzato per indicare un'azione o un'azione che non è necessaria.\n\nEcco alcuni esempi in inglese con la traduzione italiana:\n\n* \"I'd rather you didn't go to the party\" (non voglio che tu andassi al party)\n* \"I'd prefer you not to disturb me\" (non voglio che tu mi disturbassi)\n* \"I'd rather you didn't call me at 3 am\" (non voglio che tu mi chiami a 3 o 4 del mattino)\n\nNota che, in italiano, è più comune utilizzare \"non voglio\" o \"non voglio che\" per esprimere una preferenza, mentre \"prefer\" è più comune in inglese.",
+      "parole": 200,
+      "paroleChiave": "0/2",
+      "ms": 7150,
+      "ttftMs": 434.139917,
+      "tokS": 51.11783439264193
+    },
+    {
+      "id": 19,
+      "livello": "C2",
+      "domanda": "Quando è corretto usare il congiuntivo inglese, come in \"I insist that he be present\"?",
+      "risposta": "Il congiuntivo inglese è usato per indicare un'opinione o un consiglio, ma non è necessariamente corretto per indicare un'azione o un'idea. In questo caso, la frase corretta è:\n\n\"I insist that he attend the meeting.\"\n\nIn inglese, il congiuntivo inglese è usato per indicare un'idea o un'opinione, come in \"I insist that he be present\" (come hai fatto). Altrimenti, la frase sarebbe semplicemente \"I insist that he attend the meeting\", che non è un esempio di congiuntivo inglese.\n\nEsempi in inglese con la traduzione italiana:\n\n* \"I insist that he be present\" (corretto)\n* \"I insist that he attend the meeting\" (esempio di congiuntivo inglese)\n* \"I insist that he be there\" (esempio di congiuntivo inglese)\n* \"I insist that he attend the meeting\" (esempio di congiuntivo inglese)",
+      "parole": 128,
+      "paroleChiave": "0/3",
+      "ms": 5029,
+      "ttftMs": 444.298208,
+      "tokS": 52.1983039083679
+    },
+    {
+      "id": 20,
+      "livello": "B1",
+      "domanda": "Puoi consigliarmi un buon ristorante a Roma?",
+      "risposta": "Sì, ci sono molti ristoranti a Roma che offrono qualità culinaria. Ecco alcuni consigli:\n\n*   **La Gattabuia**: un ristorante romano con un'atmosfera accogliente e un menu di alta qualità. (Traduzione: \"La Gattabuia\" è un ristorante romano con un'atmosfera accogliente e un menu di alta qualità.)\n*   **La Taverna del Teatro**: un ristorante con un'atmosfera storica e un menu di alta qualità. (Traduzione: \"La Taverna del Teatro\" è un ristorante con un'atmosfera storica e un menu di alta qualità.)\n*   **Il Pagliaccio**: un ristorante con un'atmosfera elegante e un menu di alta qualità. (Traduzione: \"Il Pagliaccio\" è un ristorante con un'atmosfera elegante e un menu di alta qualità.)\n\nSuggerimento: ti consiglio di provare un ristorante con un'atmosfera accogliente, un menu di alta qualità e un'esperienza culinaria unica.",
+      "parole": 126,
+      "paroleChiave": "0/2",
+      "ms": 5901,
+      "ttftMs": 460.81675,
+      "tokS": 50.42163867928287
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+[
+  {
+    "caso": {
+      "id": 201,
+      "livello": "C1",
+      "testo": "Rarely do she complain about anything. What I need are a long holiday. She does speaks French very well. It was my brother which broke the window.",
+      "errori": [
+        {
+          "originale": "Rarely do she complain about anything",
+          "deve": [
+            "Rarely does she complain",
+            "She rarely complains"
+          ]
+        },
+        {
+          "originale": "What I need are a long holiday",
+          "deve": [
+            "need is a long",
+            "I need is a"
+          ]
+        },
+        {
+          "originale": "She does speaks French very well",
+          "deve": [
+            "does speak French",
+            "She speaks French"
+          ]
+        },
+        {
+          "originale": "It was my brother which broke the window",
+          "deve": [
+            "brother who broke",
+            "brother that broke"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Rarely does she complain about anything. What I need are a long holiday. She speaks French very well. It was my brother who broke the window.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 2306,
+    "msSpiegazioni": 0,
+    "token": 38,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "do",
+          "corretto": "does",
+          "inizio": 7,
+          "fine": 9,
+          "prima": "Rarely ",
+          "dopo": "she",
+          "spiegazione": "Dopo rarely, never, seldom, not only… l'ausiliare va prima del soggetto e va d'accordo con lui: Rarely does she complain, Never have we seen this.",
+          "schedaId": "c1-inversione",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "are",
+          "corretto": "is",
+          "inizio": 51,
+          "fine": 54,
+          "prima": "I need ",
+          "dopo": "a",
+          "spiegazione": "Nelle frasi con What… (quello che…) il verbo be va al singolare: What I need is a long holiday, What she wants is a new job.",
+          "schedaId": "c1-frasi-scisse",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "does speaks",
+          "corretto": "speaks",
+          "inizio": 75,
+          "fine": 86,
+          "prima": "She ",
+          "dopo": "French",
+          "spiegazione": "Dopo do, does, did (anche quando servono a dare enfasi) il verbo resta nella forma base: She does speak French, I did tell you.",
+          "schedaId": "c1-enfasi",
+          "fonte": "regola"
+        },
+        {
+          "originale": "which",
+          "corretto": "who",
+          "inizio": 123,
+          "fine": 128,
+          "prima": "my brother ",
+          "dopo": "broke",
+          "spiegazione": "Per le persone si usa who (the man who lives here); which si usa per le cose (the book which I read).",
+          "schedaId": "b1-relative",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "Rarely does she complain about anything. What I need is a long holiday. She speaks French very well. It was my brother who broke the window.",
+      "consiglio": "Da ripassare: L'inversione dopo le espressioni negative; Quello che voglio dire è… Le frasi scisse; Ma sì che lo so! Do e did per dare enfasi. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c1-inversione",
+        "c1-frasi-scisse",
+        "c1-enfasi"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 202,
+      "livello": "C1",
+      "testo": "I'd rather you don't smoke in here. It's time we go home. He talks like if he knew everything. Had I know about it, I would have helped you.",
+      "errori": [
+        {
+          "originale": "I'd rather you don't smoke in here",
+          "deve": [
+            "you didn't smoke",
+            "you did not smoke"
+          ]
+        },
+        {
+          "originale": "It's time we go home",
+          "deve": [
+            "we went home",
+            "time to go home"
+          ]
+        },
+        {
+          "originale": "He talks like if he knew everything",
+          "deve": [
+            "as if he knew",
+            "as though he knew",
+            "like he knew"
+          ]
+        },
+        {
+          "originale": "Had I know about it, I would have helped you",
+          "deve": [
+            "Had I known",
+            "If I had known"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"I'd rather you don't smoke in here. It's time we go home. He talks like if he knew everything. Had I known about it, I would have helped you.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 2387,
+    "msSpiegazioni": 0,
+    "token": 44,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "don't",
+          "corretto": "didn't",
+          "inizio": 15,
+          "fine": 20,
+          "prima": "rather you ",
+          "dopo": "smoke",
+          "spiegazione": "Quando vuoi che sia un'altra persona a fare qualcosa, dopo would rather il verbo va al past simple: I'd rather you didn't smoke, I'd rather he came tomorrow.",
+          "schedaId": "c1-rather-prefer",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "go",
+          "corretto": "went",
+          "inizio": 49,
+          "fine": 51,
+          "prima": "time we ",
+          "dopo": "home",
+          "spiegazione": "Dopo it's time + persona il verbo va al past simple, anche se si parla di adesso: It's time we went home, It's time you told her.",
+          "schedaId": "c1-its-time-as-if",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "like",
+          "corretto": "as",
+          "inizio": 67,
+          "fine": 71,
+          "prima": "He talks ",
+          "dopo": "if",
+          "spiegazione": "\"Come se\" si dice as if (o as though), non like if: He talks as if he knew everything.",
+          "schedaId": "c1-its-time-as-if",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "know",
+          "corretto": "known",
+          "inizio": 101,
+          "fine": 105,
+          "prima": "Had I ",
+          "dopo": "about",
+          "spiegazione": "Had I known… vuol dire «se avessi saputo»: dopo had il verbo va al participio passato (Had I known, Had she called).",
+          "schedaId": "c1-condizionali-inversione",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "I'd rather you didn't smoke in here. It's time we went home. He talks as if he knew everything. Had I known about it, I would have helped you.",
+      "consiglio": "Da ripassare: It's time e as if: il passato che non è passato; Would rather e would prefer; Had I known… Le frasi con if senza if. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c1-its-time-as-if",
+        "c1-rather-prefer",
+        "c1-condizionali-inversione"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 203,
+      "livello": "C1",
+      "testo": "He will likely to be late. I knew he will be late. Having finish the work, I went home. Don't knowing the way, we got lost.",
+      "errori": [
+        {
+          "originale": "He will likely to be late",
+          "deve": [
+            "He is likely to",
+            "He's likely to",
+            "He will probably be",
+            "He will likely be",
+            "He'll probably be"
+          ]
+        },
+        {
+          "originale": "I knew he will be late",
+          "deve": [
+            "he would be late",
+            "he'd be late"
+          ]
+        },
+        {
+          "originale": "Having finish the work, I went home",
+          "deve": [
+            "Having finished the"
+          ]
+        },
+        {
+          "originale": "Don't knowing the way, we got lost",
+          "deve": [
+            "Not knowing the",
+            "We didn't know the",
+            "As we didn't know"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"He is likely to be late. I knew he would be late. Having finished the work, I went home. Not knowing the way, we got lost.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 2223,
+    "msSpiegazioni": 0,
+    "token": 39,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "will",
+          "corretto": "is",
+          "inizio": 3,
+          "fine": 7,
+          "prima": "He ",
+          "dopo": "likely",
+          "spiegazione": "Likely è un aggettivo: si dice be likely to (He is likely to be late) oppure will probably (He will probably be late).",
+          "schedaId": "c1-probabilita",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "will",
+          "corretto": "would",
+          "inizio": 37,
+          "fine": 41,
+          "prima": "knew he ",
+          "dopo": "be",
+          "spiegazione": "Il futuro visto dal passato si fa con would: I knew he would be late (sapevo che sarebbe arrivato tardi), She said she would call.",
+          "schedaId": "c1-futuro-nel-passato",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "finish",
+          "corretto": "finished",
+          "inizio": 58,
+          "fine": 64,
+          "prima": "Having ",
+          "dopo": "the",
+          "spiegazione": "Having + participio passato vuol dire «dopo aver…»: Having finished the work, I went home.",
+          "schedaId": "c1-participio",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "Don't",
+          "corretto": "Not",
+          "inizio": 88,
+          "fine": 93,
+          "prima": "",
+          "dopo": "knowing",
+          "spiegazione": "In una frase con il verbo in -ing il negativo si fa con not, senza do: Not knowing the way, we got lost.",
+          "schedaId": "c1-participio",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "He is likely to be late. I knew he would be late. Having finished the work, I went home. Not knowing the way, we got lost.",
+      "consiglio": "Da ripassare: Walking home, I…: le frasi con il participio; Bound to, likely to: quanto è probabile; Stavo per…: il futuro visto dal passato. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c1-participio",
+        "c1-probabilita",
+        "c1-futuro-nel-passato"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 204,
+      "livello": "C1",
+      "testo": "The grass needs cut. It should have be done yesterday. There was strong rain last night. In addition to be cheap, it is fast.",
+      "errori": [
+        {
+          "originale": "The grass needs cut",
+          "deve": [
+            "needs cutting",
+            "needs to be cut"
+          ]
+        },
+        {
+          "originale": "It should have be done yesterday",
+          "deve": [
+            "have been done"
+          ]
+        },
+        {
+          "originale": "There was strong rain last night",
+          "deve": [
+            "heavy rain"
+          ]
+        },
+        {
+          "originale": "In addition to be cheap, it is fast",
+          "deve": [
+            "to being cheap"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"The grass needs cutting. It should have been done yesterday. There was strong rain last night. In addition to being cheap, it is fast.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 2126,
+    "msSpiegazioni": 0,
+    "token": 36,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "cut",
+          "corretto": "cutting",
+          "inizio": 16,
+          "fine": 19,
+          "prima": "grass needs ",
+          "dopo": "",
+          "spiegazione": "Need + verbo in -ing ha un senso passivo: The grass needs cutting (l'erba va tagliata), oppure needs to be cut.",
+          "schedaId": "c1-passivo-avanzato",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "be",
+          "corretto": "been",
+          "inizio": 36,
+          "fine": 38,
+          "prima": "should have ",
+          "dopo": "done",
+          "spiegazione": "Dopo would have, should have, could have, will have… il verbo va al participio passato: I would have told him, you should have called me.",
+          "schedaId": "b2-modali-passato",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "strong",
+          "corretto": "heavy",
+          "inizio": 65,
+          "fine": 71,
+          "prima": "There was ",
+          "dopo": "rain",
+          "spiegazione": "Con rain, snow, traffic si dice heavy: heavy rain (pioggia forte), heavy traffic (traffico intenso), a heavy smoker.",
+          "schedaId": "c1-collocazioni",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "be",
+          "corretto": "being",
+          "inizio": 104,
+          "fine": 106,
+          "prima": "addition to ",
+          "dopo": "cheap",
+          "spiegazione": "Dopo una preposizione (in addition to, instead of, without, before, after…) il verbo va in -ing: In addition to being cheap, it is fast.",
+          "schedaId": "c1-connettivi",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "The grass needs cutting. It should have been done yesterday. There was heavy rain last night. In addition to being cheap, it is fast.",
+      "consiglio": "Da ripassare: Il passivo avanzato; Should have, must have, could have; Le collocazioni: le parole che stanno insieme. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c1-passivo-avanzato",
+        "b2-modali-passato",
+        "c1-collocazioni"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 205,
+      "livello": "C1",
+      "testo": "That car cost an arm and a foot. It is unpossible to park here. She came up for a great idea. Thank you for your kind.",
+      "errori": [
+        {
+          "originale": "That car cost an arm and a foot",
+          "deve": [
+            "arm and a leg"
+          ]
+        },
+        {
+          "originale": "It is unpossible to park here",
+          "deve": [
+            "is impossible to"
+          ]
+        },
+        {
+          "originale": "She came up for a great idea",
+          "deve": [
+            "came up with a"
+          ]
+        },
+        {
+          "originale": "Thank you for your kind",
+          "deve": [
+            "your kindness",
+            "for being so kind",
+            "your kind help"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"That car cost an arm and a foot. It is impossible to park here. She came up for a great idea. Thank you for your kindness.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 2183,
+    "msSpiegazioni": 0,
+    "token": 37,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "foot",
+          "corretto": "leg",
+          "inizio": 27,
+          "fine": 31,
+          "prima": "and a ",
+          "dopo": "",
+          "spiegazione": "I modi di dire non si cambiano: «costare un occhio della testa» si dice cost an arm and a leg.",
+          "schedaId": "c1-idiomi",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "unpossible",
+          "corretto": "impossible",
+          "inizio": 39,
+          "fine": 49,
+          "prima": "It is ",
+          "dopo": "to",
+          "spiegazione": "Il prefisso negativo cambia con la parola: davanti a p e m si usa im- (impossible, impatient), davanti a l il- (illegal), davanti a r ir- (irregular).",
+          "schedaId": "c1-formazione-parole",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "for",
+          "corretto": "with",
+          "inizio": 76,
+          "fine": 79,
+          "prima": "came up ",
+          "dopo": "a",
+          "spiegazione": "Nei phrasal verb di tre parole la preposizione è fissa: come up with (farsi venire in mente), run out of (restare senza), put up with (sopportare).",
+          "schedaId": "c1-phrasal-tre-parole",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "kind",
+          "corretto": "kindness",
+          "inizio": 113,
+          "fine": 117,
+          "prima": "for your ",
+          "dopo": "",
+          "spiegazione": "Dopo your, his, her… serve un nome, non un aggettivo: kind → kindness, happy → happiness, honest → honesty.",
+          "schedaId": "c1-formazione-parole",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "That car cost an arm and a leg. It is impossible to park here. She came up with a great idea. Thank you for your kindness.",
+      "consiglio": "Da ripassare: Prefissi e suffissi: costruire le parole; Le espressioni idiomatiche; Come up with, put up with: i phrasal verbs di tre parole. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c1-formazione-parole",
+        "c1-idiomi",
+        "c1-phrasal-tre-parole"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  }
+]

@@ -1,0 +1,86 @@
+✓ #1 Alice  giusta
+    detto: "Good morning!"  sentito: "Good morning." (485 ms)
+    100/100 → giusto  Good morning!
+    sicurezza: Good 0.74, morning. 0.58
+✓ #2 Alice  giusta
+    detto: "Hello, my name is Anna."  sentito: "Hello, my name is Anne." (362 ms)
+    90/100 → giusto  Hello, my name is ~Anna.~
+    sicurezza: Hello, 0.40, my 0.86, name 1.00, is 0.99, Anne. 0.56
+✗ #3 Alice  giusta
+    detto: "How old are you?"  sentito: "I will dare you." (375 ms)
+    38/100 → sbagliato  [How→i] [old→will] ~are~ you?
+    sicurezza: I 1.00, will 1.00, dare 0.99, you. 0.99
+✓ #4 Alice  giusta (numero)
+    detto: "I'm twenty-five years old."  sentito: "I am 25 years old." (334 ms)
+    100/100 → giusto  I'm twenty-five years old.
+    sicurezza: I 0.93, am 0.73, 25 0.98, years 0.81, old. 0.76
+✗ #5 Alice  giusta (th)
+    detto: "Two children and three women."  sentito: "children and three women." (401 ms)
+    80/100 → sbagliato  [Two] children and three women.
+    sicurezza: children 0.49, and 0.94, three 0.79, women. 0.84
+✓ #6 Alice  giusta
+    detto: "Those shoes are beautiful."  sentito: "Those shoes are beautiful." (328 ms)
+    100/100 → giusto  Those shoes are beautiful.
+    sicurezza: Those 0.76, shoes 1.00, are 1.00, beautiful. 0.52
+✗ #7 Alice  giusta
+    detto: "Our parents are at home."  sentito: "Our parents are at song." (349 ms)
+    80/100 → sbagliato  Our parents are at [home.→song]
+    sicurezza: Our 0.57, parents 0.96, are 0.99, at 0.77, song. 0.41
+✓ #8 Daniel giusta, madrelingua
+    detto: "Those shoes are beautiful."  sentito: "Those shoes are beautiful." (331 ms)
+    100/100 → giusto  Those shoes are beautiful.
+    sicurezza: Those 0.76, shoes 1.00, are 1.00, beautiful. 0.73
+✓ #9 Daniel giusta, madrelingua
+    detto: "Our parents are at home."  sentito: "Our parents are at home." (380 ms)
+    100/100 → giusto  Our parents are at home.
+    sicurezza: Our 0.94, parents 1.00, are 1.00, at 1.00, home. 0.83
+✓ #10 Alice  parola saltata (old)
+    detto: "How are you?"  sentito: "How are you?" (317 ms)
+    75/100 → sbagliato  How [old] are you?
+    sicurezza: How 0.88, are 1.00, you? 0.86
+✓ #11 Alice  articolo saltato (a)
+    detto: "My sister is nurse."  sentito: "my sister is nervous." (329 ms)
+    60/100 → sbagliato  My sister is [a] [nurse.→nervous]
+    sicurezza: my 0.52, sister 0.89, is 0.94, nervous. 0.33
+✓ #12 Alice  plurale sbagliato (book)
+    detto: "These book are new."  sentito: "This book are new." (439 ms)
+    63/100 → sbagliato  [These→this] ~books~ are new.
+    sicurezza: This 0.49, book 0.91, are 0.74, new. 0.67
+✓ #13 Daniel negazione saltata
+    detto: "He is at home."  sentito: "He is at home." (337 ms)
+    80/100 → sbagliato  He ~isn't~ at home.
+    sicurezza: He 0.91, is 0.99, at 0.99, home. 0.92
+✓ #14 Alice  frase diversa
+    detto: "See you tomorrow."  sentito: "See you tomorrow!" (332 ms)
+    25/100 → sbagliato  [Nice] [to] [meet→see] you.
+    sicurezza: See 0.89, you 0.96, tomorrow! 0.43
+✓ #15 Alice  due parole diverse
+    detto: "That is my pen."  sentito: "That is my pin." (382 ms)
+    50/100 → sbagliato  [This→that] is my [phone.→pin]
+    sicurezza: That 0.65, is 0.95, my 0.97, pin. 0.57
+✓ #16 Alice  risposta libera (nome)
+    detto: "My name is Sarah."  sentito: "My name is Sara." (333 ms)
+    100/100 → giusto  My name is Sara.
+    sicurezza: My 0.90, name 0.98, is 1.00, Sara. 0.59
+✓ #17 Alice  risposta con numero
+    detto: "I'm thirty years old."  sentito: "I'm 30 years old." (381 ms)
+    100/100 → giusto  I'm 30 years old.
+    sicurezza: I'm 0.53, 30 0.28, years 0.94, old. 0.64
+✓ #18 Alice  risposta
+    detto: "I'm from Italy."  sentito: "I am from Italy." (327 ms)
+    100/100 → giusto  I'm from Italy.
+    sicurezza: I 0.85, am 0.51, from 1.00, Italy. 0.65
+✓ #19 Daniel risposta (forma estesa)
+    detto: "No, they are not."  sentito: "No, they are not." (377 ms)
+    100/100 → giusto  No, they aren't.
+    sicurezza: No, 0.72, they 0.98, are 0.98, not. 0.72
+✓ #20 Alice  risposta fuori tema
+    detto: "I live in Rome."  sentito: "ila i nirun." (374 ms)
+    33/100 → sbagliato  ~I'm~ [….]
+    sicurezza: ila 0.10, i 0.84, nirun. 0.92
+✓ #21 Alice  silenzio
+    detto: "[[slnc 2500]]"  sentito: "" (23 ms)
+    niente sentito  
+    sicurezza: 
+
+18/21 casi giudicati come previsto (soglia 85).

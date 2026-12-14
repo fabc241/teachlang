@@ -1,0 +1,703 @@
+[
+  {
+    "caso": {
+      "id": 501,
+      "livello": "C2",
+      "testo": "Would you mind to pass me the salt? My cousin doesn't eat meat and neither do I eat fish. I'm afraid of we are closed on Sundays. We received your enquiry yesterday.",
+      "errori": [
+        {
+          "originale": "mind to pass",
+          "deve": [
+            "mind passing"
+          ]
+        },
+        {
+          "originale": "neither do I eat fish",
+          "deve": [
+            "neither do I",
+            "nor do I eat"
+          ]
+        },
+        {
+          "originale": "afraid of we are",
+          "deve": [
+            "afraid we are",
+            "afraid that we are"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Would you mind passing me the salt? My cousin doesn't eat meat and neither do I eat fish. I'm afraid we are closed on Sundays. We received your enquiry yesterday.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [
+      "neither do I eat fish"
+    ],
+    "inPiu": [],
+    "ms": 4314,
+    "msSpiegazioni": 0,
+    "token": 43,
+    "correzione": {
+      "voto": 8,
+      "errori": [
+        {
+          "originale": "to pass",
+          "corretto": "passing",
+          "inizio": 15,
+          "fine": 22,
+          "prima": "you mind ",
+          "dopo": "me",
+          "spiegazione": "Dopo would you mind serve la forma in -ing: Would you mind opening the window?",
+          "schedaId": "c2-diplomazia",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "of we",
+          "corretto": "that we",
+          "inizio": 101,
+          "fine": 106,
+          "prima": "I'm afraid ",
+          "dopo": "are",
+          "spiegazione": "I'm afraid è seguito direttamente dalla frase, senza of: I'm afraid that it is not possible (o anche solo I'm afraid it is not possible).",
+          "schedaId": "c2-diplomazia",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "Would you mind passing me the salt? My cousin doesn't eat meat and neither do I eat fish. I'm afraid that we are closed on Sundays. We received your enquiry yesterday.",
+      "consiglio": "Da ripassare: Chiedere e dire no con garbo. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c2-diplomazia"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 502,
+      "livello": "C2",
+      "testo": "The older he gets, the most stubborn he becomes. However rich he is, he is never happy. Whose is that umbrella? There is no use to wait for him.",
+      "errori": [
+        {
+          "originale": "the most stubborn",
+          "deve": [
+            "the more stubborn"
+          ]
+        },
+        {
+          "originale": "no use to wait",
+          "deve": [
+            "no use waiting"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"The older he gets, the more stubborn he becomes. However rich he is, he is never happy. Whose is that umbrella? There is no use to wait for him.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 2478,
+    "msSpiegazioni": 0,
+    "token": 43,
+    "correzione": {
+      "voto": 8,
+      "errori": [
+        {
+          "originale": "most",
+          "corretto": "more",
+          "inizio": 23,
+          "fine": 27,
+          "prima": "gets, the ",
+          "dopo": "stubborn",
+          "spiegazione": "Più… più… si dice the more… the more…: The more you study, the more you learn (more, non most).",
+          "schedaId": "c2-comparativi",
+          "fonte": "regola"
+        },
+        {
+          "originale": "to wait",
+          "corretto": "waiting",
+          "inizio": 128,
+          "fine": 135,
+          "prima": "no use ",
+          "dopo": "for",
+          "spiegazione": "Dopo no point si usa in + -ing (o direttamente -ing) e dopo it's no use si usa -ing: There is no point (in) waiting, It's no use crying.",
+          "schedaId": "c2-ing-fisse",
+          "fonte": "regola",
+          "soloRegola": true
+        }
+      ],
+      "testoCorretto": "The older he gets, the more stubborn he becomes. However rich he is, he is never happy. Whose is that umbrella? There is no use waiting for him.",
+      "consiglio": "Da ripassare: Confronti avanzati: the more… the more; Espressioni fisse con la forma in -ing. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c2-comparativi",
+        "c2-ing-fisse"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 503,
+      "livello": "C2",
+      "testo": "It was a two-hours flight and a four-stars hotel. She is a ten-years-old girl with a long-legs dog. I could hardly not hear him.",
+      "errori": [
+        {
+          "originale": "two-hours flight",
+          "deve": [
+            "two-hour flight"
+          ]
+        },
+        {
+          "originale": "four-stars hotel",
+          "deve": [
+            "four-star hotel"
+          ]
+        },
+        {
+          "originale": "ten-years-old",
+          "deve": [
+            "ten-year-old"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"It was a two-hour flight and a four-star hotel. She is a ten-year-old girl with a long-legged dog. I could hardly hear him.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 3,
+    "correttiGiusti": 3,
+    "mancati": [],
+    "inPiu": [
+      "\"long-legs\" → \"long-legged\" (Per descrivere un animale con zampe lunghe si usa il participio passato -ed, non il plurale.)",
+      "\"not hear\" → \"hear\" (Per esprimere l'opposizione di un verbo si usa la negazione di 'non' prima dell'infinito.)"
+    ],
+    "ms": 2292,
+    "msSpiegazioni": 2461,
+    "token": 38,
+    "correzione": {
+      "voto": 5,
+      "errori": [
+        {
+          "originale": "two-hours",
+          "corretto": "two-hour",
+          "inizio": 9,
+          "fine": 18,
+          "prima": "was a ",
+          "dopo": "flight",
+          "spiegazione": "Nell'aggettivo composto il nome resta singolare: a three-hour flight, a five-year-old boy (senza -s).",
+          "schedaId": "c2-composti",
+          "fonte": "regola"
+        },
+        {
+          "originale": "four-stars",
+          "corretto": "four-star",
+          "inizio": 32,
+          "fine": 42,
+          "prima": "and a ",
+          "dopo": "hotel",
+          "spiegazione": "Nell'aggettivo composto il nome resta singolare: a three-hour flight, a five-year-old boy (senza -s).",
+          "schedaId": "c2-composti",
+          "fonte": "regola"
+        },
+        {
+          "originale": "ten-years-old",
+          "corretto": "ten-year-old",
+          "inizio": 59,
+          "fine": 72,
+          "prima": "is a ",
+          "dopo": "girl",
+          "spiegazione": "Nell'aggettivo composto il nome resta singolare: a three-hour flight, a five-year-old boy (senza -s).",
+          "schedaId": "c2-composti",
+          "fonte": "regola"
+        },
+        {
+          "originale": "long-legs",
+          "corretto": "long-legged",
+          "inizio": 85,
+          "fine": 94,
+          "prima": "with a ",
+          "dopo": "dog",
+          "spiegazione": "Per descrivere un animale con zampe lunghe si usa il participio passato -ed, non il plurale.",
+          "fonte": "prof"
+        },
+        {
+          "originale": "not hear",
+          "corretto": "hear",
+          "inizio": 115,
+          "fine": 123,
+          "prima": "could hardly ",
+          "dopo": "him",
+          "spiegazione": "Per esprimere l'opposizione di un verbo si usa la negazione di 'non' prima dell'infinito.",
+          "fonte": "prof"
+        }
+      ],
+      "testoCorretto": "It was a two-hour flight and a four-star hotel. She is a ten-year-old girl with a long-legged dog. I could hardly hear him.",
+      "consiglio": "Da ripassare: Gli aggettivi composti. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c2-composti"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    },
+    "spiegazioniValide": true
+  },
+  {
+    "caso": {
+      "id": 504,
+      "livello": "C2",
+      "testo": "A gang robbed my laptop at the station. He gazed at the clock for a second and left. The medicine had no affect on him. Rising of prices worries everyone.",
+      "errori": [
+        {
+          "originale": "robbed my laptop",
+          "deve": [
+            "stole my laptop"
+          ]
+        },
+        {
+          "originale": "no affect on him",
+          "deve": [
+            "no effect on him"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"A gang robbed my laptop at the station. He gazed at the clock for a second and left. The medicine had no effect on him. Rising prices worries everyone.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [],
+    "inPiu": [
+      "\"of prices\" → \"prices\" (In inglese si dice così.)"
+    ],
+    "ms": 2397,
+    "msSpiegazioni": 977,
+    "token": 41,
+    "correzione": {
+      "voto": 7,
+      "errori": [
+        {
+          "originale": "robbed",
+          "corretto": "stole",
+          "inizio": 7,
+          "fine": 13,
+          "prima": "A gang ",
+          "dopo": "my",
+          "spiegazione": "Si ruba una cosa (steal) e si deruba una persona o un luogo (rob): Someone stole my phone, He robbed a bank.",
+          "schedaId": "c2-confondibili",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "affect",
+          "corretto": "effect",
+          "inizio": 105,
+          "fine": 111,
+          "prima": "had no ",
+          "dopo": "on",
+          "spiegazione": "Affect è il verbo (influenzare), effect è il nome (effetto): The weather will affect the match, The medicine had a good effect.",
+          "schedaId": "c2-confondibili",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "of prices",
+          "corretto": "prices",
+          "inizio": 127,
+          "fine": 136,
+          "prima": "Rising ",
+          "dopo": "worries",
+          "spiegazione": "In inglese si dice così.",
+          "fonte": "prof"
+        }
+      ],
+      "testoCorretto": "A gang stole my laptop at the station. He gazed at the clock for a second and left. The medicine had no effect on him. Rising prices worries everyone.",
+      "consiglio": "Da ripassare: Parole che si confondono. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c2-confondibili"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    },
+    "spiegazioniValide": true
+  },
+  {
+    "caso": {
+      "id": 505,
+      "livello": "C2",
+      "testo": "There has been a steady fall on temperatures. Employees should comply to the code of conduct. The committee abided with its promise. She keeps dwelling about the past.",
+      "errori": [
+        {
+          "originale": "fall on temperatures",
+          "deve": [
+            "fall in temperatures"
+          ]
+        },
+        {
+          "originale": "comply to the code",
+          "deve": [
+            "comply with the code"
+          ]
+        },
+        {
+          "originale": "abided with its",
+          "deve": [
+            "abided by its"
+          ]
+        },
+        {
+          "originale": "dwelling about",
+          "deve": [
+            "dwelling on"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"There has been a steady fall in temperatures. Employees should comply with the code of conduct. The committee abided with its promise. She keeps dwelling about the past.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 2356,
+    "msSpiegazioni": 0,
+    "token": 40,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "on",
+          "corretto": "in",
+          "inizio": 29,
+          "fine": 31,
+          "prima": "steady fall ",
+          "dopo": "temperatures",
+          "spiegazione": "Dopo rise, increase, fall, drop e decline si usa in: a rise in prices, an increase in unemployment.",
+          "schedaId": "c2-nominalizzazione",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "to",
+          "corretto": "with",
+          "inizio": 70,
+          "fine": 72,
+          "prima": "should comply ",
+          "dopo": "the",
+          "spiegazione": "Questi verbi formali vogliono una preposizione fissa: comply with (rispettare), abide by (attenersi a).",
+          "schedaId": "c2-verbi-formali",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "with",
+          "corretto": "by",
+          "inizio": 115,
+          "fine": 119,
+          "prima": "committee abided ",
+          "dopo": "its",
+          "spiegazione": "Questi verbi formali vogliono una preposizione fissa: comply with (rispettare), abide by (attenersi a).",
+          "schedaId": "c2-verbi-formali",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "about",
+          "corretto": "on",
+          "inizio": 152,
+          "fine": 157,
+          "prima": "keeps dwelling ",
+          "dopo": "the",
+          "spiegazione": "Dwell vuole on: dwell on the past (rimuginare sul passato).",
+          "schedaId": "c2-verbi-formali",
+          "fonte": "regola",
+          "soloRegola": true
+        }
+      ],
+      "testoCorretto": "There has been a steady fall in temperatures. Employees should comply with the code of conduct. The committee abided by its promise. She keeps dwelling on the past.",
+      "consiglio": "Da ripassare: Verbi e preposizioni nello scritto formale; Lo stile dei giornali: i nomi al posto dei verbi. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c2-verbi-formali",
+        "c2-nominalizzazione"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 506,
+      "livello": "C2",
+      "testo": "Dear Mrs Green, I am writing in order to complain about the service. The food was cold, however the waiter was polite. We look forward to hear your reply. Yours faithfully, John Smith.",
+      "errori": [
+        {
+          "originale": "however the waiter",
+          "deve": [
+            "but the waiter",
+            "; however, the waiter"
+          ]
+        },
+        {
+          "originale": "look forward to hear",
+          "deve": [
+            "forward to hearing"
+          ]
+        },
+        {
+          "originale": "Yours faithfully",
+          "deve": [
+            "Yours sincerely"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Dear Mrs Green, I am writing in order to complain about the service. The food was cold, however the waiter was polite. We look forward to hearing your reply. Yours faithfully, John Smith.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 3,
+    "correttiGiusti": 3,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 2585,
+    "msSpiegazioni": 0,
+    "token": 47,
+    "correzione": {
+      "voto": 7,
+      "errori": [
+        {
+          "originale": "however",
+          "corretto": "but",
+          "inizio": 88,
+          "fine": 95,
+          "prima": "was cold, ",
+          "dopo": "the",
+          "spiegazione": "However non unisce due frasi con la virgola: serve but (The plan is expensive, but it is worth it) oppure un punto e virgola prima di however.",
+          "schedaId": "c2-argomentare",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "hear",
+          "corretto": "hearing",
+          "inizio": 138,
+          "fine": 142,
+          "prima": "forward to ",
+          "dopo": "your",
+          "spiegazione": "Dopo look forward to il verbo va in -ing (qui to è una preposizione): I'm looking forward to seeing you.",
+          "schedaId": "b1-gerundio-infinito",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "faithfully",
+          "corretto": "sincerely",
+          "inizio": 161,
+          "fine": 171,
+          "prima": "Yours ",
+          "dopo": "John",
+          "spiegazione": "Con Dear Sir or Madam si chiude con Yours faithfully; con un nome (Dear Mr Brown) si chiude con Yours sincerely.",
+          "schedaId": "c2-lettera-formale",
+          "fonte": "regola",
+          "soloRegola": true
+        }
+      ],
+      "testoCorretto": "Dear Mrs Green, I am writing in order to complain about the service. The food was cold, but the waiter was polite. We look forward to hearing your reply. Yours sincerely, John Smith.",
+      "consiglio": "Da ripassare: Costruire un argomento; Doing o to do? Verbo + -ing o to; Lettere e mail formali. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c2-argomentare",
+        "b1-gerundio-infinito",
+        "c2-lettera-formale"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 507,
+      "livello": "C2",
+      "testo": "My sister is not like spicy food. Much though I try, I can't cook well. The more she practises, better she plays. He is not know the answer.",
+      "errori": [
+        {
+          "originale": "is not like",
+          "deve": [
+            "does not like",
+            "doesn't like"
+          ]
+        },
+        {
+          "originale": "better she plays",
+          "deve": [
+            "the better she plays"
+          ]
+        },
+        {
+          "originale": "is not know",
+          "deve": [
+            "does not know"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"My sister is not like spicy food. Much though I try, I can't cook well. The more she practises, better she plays. He is not know the answer.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [
+      "is not like"
+    ],
+    "inPiu": [],
+    "ms": 2467,
+    "msSpiegazioni": 0,
+    "token": 43,
+    "correzione": {
+      "voto": 8,
+      "errori": [
+        {
+          "originale": "better",
+          "corretto": "the better",
+          "inizio": 96,
+          "fine": 102,
+          "prima": "she practises, ",
+          "dopo": "she",
+          "spiegazione": "Più… più… si dice the more… the more…: la seconda parte vuole the anche lei (The more cars, the more pollution).",
+          "schedaId": "c2-comparativi",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": " is not know",
+          "corretto": " does not know",
+          "inizio": 116,
+          "fine": 128,
+          "prima": "",
+          "dopo": "the",
+          "spiegazione": "Con i verbi come agree, know, understand il negativo si fa con do not, non con be: I do not agree, She does not know.",
+          "schedaId": "c2-understatement",
+          "fonte": "regola",
+          "soloRegola": true
+        }
+      ],
+      "testoCorretto": "My sister is not like spicy food. Much though I try, I can't cook well. The more she practises, the better she plays. He does not know the answer.",
+      "consiglio": "Da ripassare: Confronti avanzati: the more… the more; Dire meno per dire di più: l'understatement. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c2-comparativi",
+        "c2-understatement"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 508,
+      "livello": "C2",
+      "testo": "The man who his car was stolen called the police. This is the woman whose I told you about. It's not worth to complain. There's no point to argue.",
+      "errori": [
+        {
+          "originale": "who his car",
+          "deve": [
+            "whose car"
+          ]
+        },
+        {
+          "originale": "whose I told",
+          "deve": [
+            "whom I told",
+            "who I told"
+          ]
+        },
+        {
+          "originale": "worth to complain",
+          "deve": [
+            "worth complaining"
+          ]
+        },
+        {
+          "originale": "no point to argue",
+          "deve": [
+            "point in arguing",
+            "point arguing"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"The man whose car was stolen called the police. This is the woman that I told you about. It's not worth complaining. There's no point to argue.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 3,
+    "mancati": [
+      "whose I told (trovato, ma corretto in \"that\")"
+    ],
+    "inPiu": [],
+    "ms": 2349,
+    "msSpiegazioni": 2533,
+    "token": 40,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "who his",
+          "corretto": "whose",
+          "inizio": 8,
+          "fine": 15,
+          "prima": "The man ",
+          "dopo": "car",
+          "spiegazione": "In inglese si usa \"whose\" per indicare chi possiede qualcosa.",
+          "fonte": "prof"
+        },
+        {
+          "originale": "whose",
+          "corretto": "that",
+          "inizio": 68,
+          "fine": 73,
+          "prima": "the woman ",
+          "dopo": "I",
+          "spiegazione": "In inglese si usa \"that\" per introdurre una frase relativa.",
+          "fonte": "prof"
+        },
+        {
+          "originale": "to complain",
+          "corretto": "complaining",
+          "inizio": 107,
+          "fine": 118,
+          "prima": "not worth ",
+          "dopo": "",
+          "spiegazione": "In inglese si usa il gerundio \"complaining\" per esprimere un'azione in corso.",
+          "fonte": "prof"
+        },
+        {
+          "originale": "to argue",
+          "corretto": "in arguing",
+          "inizio": 137,
+          "fine": 145,
+          "prima": "no point ",
+          "dopo": "",
+          "spiegazione": "Dopo no point si usa in + -ing (o direttamente -ing) e dopo it's no use si usa -ing: There is no point (in) waiting, It's no use crying.",
+          "schedaId": "c2-ing-fisse",
+          "fonte": "regola",
+          "soloRegola": true
+        }
+      ],
+      "testoCorretto": "The man whose car was stolen called the police. This is the woman that I told you about. It's not worth complaining. There's no point in arguing.",
+      "consiglio": "Da ripassare: Espressioni fisse con la forma in -ing. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "c2-ing-fisse"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    },
+    "spiegazioniValide": true
+  }
+]

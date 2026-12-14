@@ -1,0 +1,425 @@
+[
+  {
+    "id": 1,
+    "livello": "A1",
+    "testo": "Hello! My name is Giulia and I have 25 years. I am italian, I am from Rome. I am a student.",
+    "errori": [
+      {
+        "originale": "I have 25 years",
+        "deve": [
+          "am 25",
+          "i'm 25"
+        ]
+      },
+      {
+        "originale": "italian",
+        "deve": [
+          "Italian"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "livello": "A1",
+    "testo": "Hi, I'm Marco. I am 30 years old. I'm from Milan, in Italy. I am a engineer and I work in a office.",
+    "errori": [
+      {
+        "originale": "a engineer",
+        "deve": [
+          "an engineer"
+        ]
+      },
+      {
+        "originale": "a office",
+        "deve": [
+          "an office"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "livello": "A1",
+    "testo": "This is my family. My father name is Paolo and my mother is called Anna. I have two brother and one sister. My sister is a nurse.",
+    "errori": [
+      {
+        "originale": "My father name",
+        "deve": [
+          "father's name",
+          "name of my father"
+        ]
+      },
+      {
+        "originale": "two brother",
+        "deve": [
+          "two brothers"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "livello": "A1",
+    "testo": "My brother have a dog. The dog is very big and it's name is Max. He like to play in the park.",
+    "errori": [
+      {
+        "originale": "have",
+        "deve": [
+          "has"
+        ]
+      },
+      {
+        "originale": "it's name",
+        "deve": [
+          "its name"
+        ]
+      },
+      {
+        "originale": "He like",
+        "deve": [
+          "likes"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "livello": "A1",
+    "testo": "Hello, my name is Sara. I'm 22 years old and I'm from Naples. I'm a student at the university. I have a brother and a sister.",
+    "errori": []
+  },
+  {
+    "id": 6,
+    "livello": "A1",
+    "testo": "Marco is my friend. Her sister is a doctor and her name is Laura. Marco and her sister live in Turin.",
+    "errori": [
+      {
+        "originale": "Her sister is",
+        "deve": [
+          "His sister"
+        ]
+      },
+      {
+        "originale": "Marco and her sister",
+        "deve": [
+          "his sister"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "livello": "A1",
+    "testo": "These is my house. It is not big but is very beautiful. There are three room and a little garden.",
+    "errori": [
+      {
+        "originale": "These is",
+        "deve": [
+          "This is"
+        ]
+      },
+      {
+        "originale": "three room",
+        "deve": [
+          "three rooms"
+        ]
+      }
+    ],
+    "facoltativi": [
+      "but is very"
+    ]
+  },
+  {
+    "id": 8,
+    "livello": "A1",
+    "testo": "I am doctor. I work in a hospital in Florence. Every day I see many peoples. The people is very nice.",
+    "errori": [
+      {
+        "originale": "I am doctor",
+        "deve": [
+          "a doctor"
+        ]
+      },
+      {
+        "originale": "peoples",
+        "deve": [
+          "people"
+        ]
+      },
+      {
+        "originale": "The people is",
+        "deve": [
+          "people are"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "livello": "A1",
+    "testo": "Where you are from? I am from Spain. Are you english? No, I'm not. I am from Italy.",
+    "errori": [
+      {
+        "originale": "Where you are from",
+        "deve": [
+          "Where are you from"
+        ]
+      },
+      {
+        "originale": "english",
+        "deve": [
+          "English"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "livello": "A1",
+    "testo": "My name is Luca. I am 40 years old. I am married and I have two childs. My wife is a teacher. Our children is at school now.",
+    "errori": [
+      {
+        "originale": "two childs",
+        "deve": [
+          "children"
+        ]
+      },
+      {
+        "originale": "Our children is",
+        "deve": [
+          "children are"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "livello": "A2",
+    "testo": "Yesterday I go to the cinema with my friends. We see a funny film and after we eat a pizza.",
+    "errori": [
+      {
+        "originale": "I go",
+        "deve": [
+          "went"
+        ]
+      },
+      {
+        "originale": "We see",
+        "deve": [
+          "saw",
+          "watched"
+        ]
+      },
+      {
+        "originale": "we eat",
+        "deve": [
+          "ate",
+          "had"
+        ]
+      }
+    ],
+    "facoltativi": [
+      "after"
+    ]
+  },
+  {
+    "id": 12,
+    "livello": "A1",
+    "testo": "This is my friend Paolo. He is from Bari and he is a cook. His wife is English. Their children are very nice.",
+    "errori": []
+  },
+  {
+    "id": 13,
+    "livello": "A2",
+    "testo": "I live in Rome since 2015. I like very much my city because is beautiful.",
+    "errori": [
+      {
+        "originale": "I live in Rome since 2015",
+        "deve": [
+          "have lived",
+          "have been living",
+          "'ve lived"
+        ]
+      },
+      {
+        "originale": "I like very much my city",
+        "deve": [
+          "my city very much",
+          "really like my city"
+        ]
+      },
+      {
+        "originale": "because is",
+        "deve": [
+          "it is",
+          "it's"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "livello": "A1",
+    "testo": "Hello, I am Francesca. I have 19 years and I am student. My hobbies are read books and listen music.",
+    "errori": [
+      {
+        "originale": "I have 19 years",
+        "deve": [
+          "am 19",
+          "i'm 19"
+        ]
+      },
+      {
+        "originale": "I am student",
+        "deve": [
+          "a student"
+        ]
+      },
+      {
+        "originale": "read books",
+        "deve": [
+          "reading"
+        ]
+      },
+      {
+        "originale": "listen music",
+        "deve": [
+          "to music"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "livello": "A1",
+    "testo": "In my bag there is a apple, two book and a umbrella. The keys is on the table.",
+    "errori": [
+      {
+        "originale": "a apple",
+        "deve": [
+          "an apple"
+        ]
+      },
+      {
+        "originale": "two book",
+        "deve": [
+          "two books"
+        ]
+      },
+      {
+        "originale": "a umbrella",
+        "deve": [
+          "an umbrella"
+        ]
+      },
+      {
+        "originale": "The keys is",
+        "deve": [
+          "keys are"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "livello": "A2",
+    "testo": "My mother don't work. She stay at home and she cook very well. My father work in a bank.",
+    "errori": [
+      {
+        "originale": "don't",
+        "deve": [
+          "doesn't",
+          "does not"
+        ]
+      },
+      {
+        "originale": "She stay",
+        "deve": [
+          "stays"
+        ]
+      },
+      {
+        "originale": "she cook",
+        "deve": [
+          "cooks"
+        ]
+      },
+      {
+        "originale": "My father work",
+        "deve": [
+          "works"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "livello": "A2",
+    "testo": "Do you can help me? I don't understand this exercise. Is very difficult for me.",
+    "errori": [
+      {
+        "originale": "Do you can help me",
+        "deve": [
+          "Can you help"
+        ]
+      },
+      {
+        "originale": "Is very difficult",
+        "deve": [
+          "It is",
+          "It's"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "livello": "A2",
+    "testo": "Last summer I went to London with my sister. We visited many museums and we ate fish and chips. It was a wonderful holiday.",
+    "errori": []
+  },
+  {
+    "id": 19,
+    "livello": "A2",
+    "testo": "I am agree with you. English is more easy than German, but the pronunciation is difficult.",
+    "errori": [
+      {
+        "originale": "I am agree",
+        "deve": [
+          "I agree"
+        ]
+      },
+      {
+        "originale": "more easy",
+        "deve": [
+          "easier"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "livello": "A2",
+    "testo": "Tomorrow I go to the doctor because I have the fever. I am very tired and I have hungry.",
+    "errori": [
+      {
+        "originale": "I have the fever",
+        "deve": [
+          "a fever",
+          "a temperature"
+        ]
+      },
+      {
+        "originale": "I have hungry",
+        "deve": [
+          "am hungry",
+          "i'm hungry"
+        ]
+      }
+    ],
+    "facoltativi": [
+      "I go"
+    ]
+  }
+]

@@ -1,0 +1,226 @@
+{
+  "model": "QWEN3_5_2B_MTP_Q4_K_M",
+  "loadMs": 55821,
+  "rows": [
+    {
+      "id": 1,
+      "livello": "A1",
+      "domanda": "Quando si usa \"a\" e quando \"an\"?",
+      "risposta": "Per **a** usiamo quando il nome inizia con una lettera maiuscola.\nPer **an** usiamo quando il nome inizia con una lettera minuscola.\n\nEsempi:\n- **A** pizza (una pizza)\n- **An** eccellenza (l'eccellenza)",
+      "parole": 32,
+      "paroleChiave": "0/4",
+      "ms": 3592,
+      "ttftMs": 1321.275917,
+      "tokS": 28.345706898747142
+    },
+    {
+      "id": 2,
+      "livello": "A1",
+      "domanda": "Perché si dice \"she works\" con la s?",
+      "risposta": "La \"s\" indica che la persona ha un lavoro o un compito specifico.\nEsempio: She works (Lavora).\nEsempio: She works hard (Lavora molto duro).\nEsempio: She works in a factory (Lavora in una fabbrica).\nNota: Se non sai il significato, non puoi capire la grammatica.",
+      "parole": 45,
+      "paroleChiave": "0/3",
+      "ms": 2876,
+      "ttftMs": 457.4585,
+      "tokS": 33.13855800671574
+    },
+    {
+      "id": 3,
+      "livello": "A1",
+      "domanda": "Che differenza c'è tra \"this\" e \"that\"?",
+      "risposta": "\"this\" si usa per cose o persone **vicine** al parlante.\n\"that\" si usa per cose o persone **lontane** dal parlante.\nEsempio: \"This is my book\" (Questo è il mio libro).\nEsempio: \"That is the car\" (Quel è il auto).",
+      "parole": 39,
+      "paroleChiave": "0/2",
+      "ms": 2795,
+      "ttftMs": 464.632,
+      "tokS": 31.821731796241693
+    },
+    {
+      "id": 4,
+      "livello": "A2",
+      "domanda": "Come faccio le domande al passato? \"Did you went\" è giusto?",
+      "risposta": "No, \"Did you went\" è sbagliato. La regola è: **Did + soggetto + verbo in forma base**.\n\nEsempio:\nDid you go? (Hai andato?)\nDid you eat? (Hai mangiato?)",
+      "parole": 28,
+      "paroleChiave": "3/3",
+      "ms": 2011,
+      "ttftMs": 503.568208,
+      "tokS": 33.308431572394255
+    },
+    {
+      "id": 5,
+      "livello": "A2",
+      "domanda": "Qual è la differenza tra \"much\" e \"many\"?",
+      "risposta": "La differenza principale è che **much** si usa per quantità di **substanti**, mentre **many** si usa per quantità di **plurali**.\n\nEcco alcuni esempi:\n\n*   **Much** (per sostantivi singolari o plurali):\n    *   *Much water* (molta acqua)\n    *   *Much time* (molto tempo)\n    *   *Much money* (molto denaro)\n\n*   **Many** (per nomi plurali):\n    *   *Many students* (molte studentesse)\n    *   *Many books* (molte libri)\n    *   *Many people* (molte persone)\n\n**Nota importante:** Non si usa mai *much* con nomi di persone (come *many people*), ma con *much* per le cose. Inoltre, *much* si usa anche con nomi singolari (es. *much coffee*), mentre *many* non si usa mai con nomi singolari.",
+      "parole": 105,
+      "paroleChiave": "0/2",
+      "ms": 6828,
+      "ttftMs": 456.097041,
+      "tokS": 32.66261046938868
+    },
+    {
+      "id": 6,
+      "livello": "A2",
+      "domanda": "Quando uso \"some\" e quando \"any\"?",
+      "risposta": "\"Any\" è usato per domande o negazioni. \"Some\" è usato per affermazioni positive.\n\nEsempi:\n- Any water? (Qual'è l'acqua?)\n- I have some water. (Ho dell'acqua.)\n- You can't eat any cake. (Non puoi mangiare la torta.)\n- I have some apples. (Ho delle mele.)",
+      "parole": 45,
+      "paroleChiave": "1/3",
+      "ms": 2896,
+      "ttftMs": 460.132125,
+      "tokS": 32.900199357442
+    },
+    {
+      "id": 7,
+      "livello": "A2",
+      "domanda": "Si dice \"I have 20 years\"?",
+      "risposta": "No, non si dice così. In inglese si dice \"I have twenty years\" o \"I am twenty years old\".\n\nEcco alcuni esempi:\n- \"I have two years\" (Ho due anni)\n- \"I am twenty years old\" (Sono ventenne)\n\nAttenzione: in inglese si usano sempre numeri composti con \"twenty\" e \"thirty\", non \"20\" o \"30\".",
+      "parole": 54,
+      "paroleChiave": "0/2",
+      "ms": 3199,
+      "ttftMs": 464.080708,
+      "tokS": 32.95385544450127
+    },
+    {
+      "id": 8,
+      "livello": "B1",
+      "domanda": "Qual è la differenza tra \"since\" e \"for\"?",
+      "risposta": "\"Since\" e \"for\" si usano per indicare un periodo di tempo, ma con significati diversi.\n\n**Since** indica un punto di partenza preciso (una data o un momento).\n*   *I have lived here since 2010.* (Vivo qui da 2010).\n*   *I have been working here since 2010.* (Lavoro qui da 2010).\n\n**For** indica un periodo che non ha un inizio preciso, ma una durata.\n*   *I have lived here for 10 years.* (Vivo qui da 10 anni).\n*   *I have been working here for 10 years.* (Lavoro qui da 10 anni).\n\n**Nota importante:** Non puoi usare \"for\" con i tempi verbali passati (come *worked* o *lived*) perché non c'è un inizio preciso. Usa \"for\" solo con i tempi presenti o futuri.",
+      "parole": 120,
+      "paroleChiave": "2/3",
+      "ms": 6962,
+      "ttftMs": 461.156208,
+      "tokS": 32.4821338034518
+    },
+    {
+      "id": 9,
+      "livello": "B1",
+      "domanda": "Quando si usa il present perfect invece del past simple?",
+      "risposta": "Il present perfect si usa per azioni che sono state completate nel passato, ma che hanno implicazioni attuali o non sono ancora state effettuate. Il passato simple è invece usato per azioni che sono state completate nel passato senza relazione con il presente.\n\nEsempi:\n- \"I have eaten\" (Ho mangiato, ora sono sazio) vs \"I ate\" (Ho mangiato).\n- \"I have seen\" (Ho visto, ho visto di nuovo) vs \"I saw\" (Ho visto).\n- \"I have lived\" (Ho vissuto, vivo ancora) vs \"I lived\" (Vivo).\n\nAttenzione: non usare il present perfect per azioni che sono già avvenute nel passato (es. \"I have gone\" è sbagliato se sei già a casa). Usa il passato simple in quel caso.",
+      "parole": 117,
+      "paroleChiave": "0/3",
+      "ms": 5825,
+      "ttftMs": 471.809167,
+      "tokS": 32.34153332190942
+    },
+    {
+      "id": 10,
+      "livello": "B1",
+      "domanda": "Che differenza c'è tra \"make\" e \"do\"?",
+      "risposta": "\"Make\" e \"do\" sono due verbi molto comuni che si usano in modo diverso.\n\n**Make** viene usato per creare qualcosa o per dare un ordine.\n*   *I make coffee.* (Faccio il caffè.)\n*   *Please make an appointment.* (Fai un appuntamento.)\n\n**Do** viene usato per fare qualcosa di concreto o per azioni quotidiane.\n*   *I do my homework.* (Faccio i miei compiti.)\n*   *I do not like pizza.* (Non mi piace la pizza.)\n\n**Nota importante:** Se la tua domanda riguarda l'inglese, posso aiutarti solo con questo argomento.",
+      "parole": 86,
+      "paroleChiave": "0/2",
+      "ms": 4837,
+      "ttftMs": 471.296667,
+      "tokS": 31.635473458655245
+    },
+    {
+      "id": 11,
+      "livello": "B1",
+      "domanda": "Come funziona il secondo condizionale?",
+      "risposta": "Il secondo condizionale si usa per parlare di azioni che non sono ancora accadute o di situazioni ipotetiche.\n\n**Regola:**\n- **Per azioni future non definite:** usa il verbo \"to be\" al presente + verbo principale con \"s\" (es. *would be*).\n- **Per azioni passate non verificate:** usa il verbo \"have\" al presente + verbo principale con \"s\" (es. *would have*).\n\n**Esempi:**\n- *I would like to visit you.* (Voglio visitarti.)\n- *We would have won the game.* (Avremmo vinto il gioco.)\n- *She would have been happy.* (Sarebbe stata felice.)\n\n**Nota:** Gli italiani spesso usano il condizionale passato (*would have done*) per azioni future, ma qui usiamo il condizionale presente (*would do*) per azioni future reali o ipotetiche.",
+      "parole": 118,
+      "paroleChiave": "2/3",
+      "ms": 6425,
+      "ttftMs": 466.940083,
+      "tokS": 32.5817618004077
+    },
+    {
+      "id": 12,
+      "livello": "B1",
+      "domanda": "\"Actually\" vuol dire \"attualmente\"?",
+      "risposta": "No, \"actually\" non significa \"attualmente\".\n\nIn inglese, \"actually\" indica una realtà più vera di quanto si pensasse o un fatto sorprendente.\nEsempio: \"I thought I would fail, but actually I passed.\" (Pensavo di non aver superato l'esame, ma in realtà l'ho superato).\n\nIn italiano, \"attualmente\" significa \"in questo momento\" o \"ora\".\nEsempio: \"I will be there tomorrow, but actually I am here now.\" (Sarò qui domani, ma in realtà sono qui ora).",
+      "parole": 72,
+      "paroleChiave": "1/3",
+      "ms": 4193,
+      "ttftMs": 462.755792,
+      "tokS": 32.74346708296289
+    },
+    {
+      "id": 13,
+      "livello": "B2",
+      "domanda": "Qual è la differenza tra \"used to\" e \"be used to\"?",
+      "risposta": "La differenza principale riguarda il significato e l'uso.\n\n**Used to** indica un'abitudine passata che non esiste più.\n*   *I used to smoke.* (Mi fumavo il tabacco in passato.)\n*   *I am not used to the cold.* (Non mi sono abituato al freddo.)\n\n**Be used to** indica l'abitudine di qualcuno verso qualcosa, spesso con un senso di familiarità.\n*   *I am used to waking up early.* (Mi sono abituato a svegliarmi presto.)\n*   *She is used to working late.* (Lavora tardi.)\n\nIn sintesi: \"Used to\" è un'abitudine del passato; \"Be used to\" è l'abitudine verso qualcosa.",
+      "parole": 95,
+      "paroleChiave": "2/2",
+      "ms": 5350,
+      "ttftMs": 460.528208,
+      "tokS": 32.76212315655788
+    },
+    {
+      "id": 14,
+      "livello": "B2",
+      "domanda": "Quando si usa \"the\" con i nomi generici, ad esempio \"life\" o \"the life\"?",
+      "risposta": "Quando si usa \"the\" con nomi generici, si tratta di un'eccezione importante. La regola è: **non si usa mai \"the\" con nomi generici**.\n\nEsempio:\n*   **Life** (non *the life*)\n*   **The weather** (non *the weather*)\n*   **The earth** (non *the earth*)\n\nIn italiano, questo significa che non si dice \"la vita\" o \"la terra\" in questo contesto, ma semplicemente \"la vita\" o \"la terra\". L'uso di \"the\" con nomi generici è tipico di nomi specifici, come \"la vita di Marco\" o \"la terra di Roma\".",
+      "parole": 85,
+      "paroleChiave": "0/2",
+      "ms": 4973,
+      "ttftMs": 462.065791,
+      "tokS": 32.63736556513708
+    },
+    {
+      "id": 15,
+      "livello": "B2",
+      "domanda": "Come si forma la forma passiva con i modali, tipo \"deve essere fatto\"?",
+      "risposta": "Per formare il passivo con i modali, si usa la struttura: **Modal + essere (o essere + essere) + past participle**.\n\nEcco due esempi:\n*   \"You must be done.\" (Devi essere finito.)\n*   \"He should be done.\" (Dovrebbe essere finito.)\n\n**Nota importante:** L'italiano spesso usa il verbo \"essere\" per il passivo, ma in inglese il verbo \"to be\" è il solo che si usa per il passivo con i modali. Non si usa mai \"deve essere fatto\" (passivo con il verbo \"fare\") con i modali; il verbo \"fare\" non è usato per il passivo.",
+      "parole": 94,
+      "paroleChiave": "1/2",
+      "ms": 5075,
+      "ttftMs": 465.260708,
+      "tokS": 32.367780830903584
+    },
+    {
+      "id": 16,
+      "livello": "B2",
+      "domanda": "Che differenza c'è tra \"wish\" + past simple e \"wish\" + past perfect?",
+      "risposta": "La differenza principale risiede nel tempo del desiderio. Con \"wish + past simple\" (es. *I wish I were taller*), si esprime un desiderio che non è ancora stato realizzato nel presente o passato recente. Con \"wish + past perfect\" (es. *I wish I had been taller*), si indica un desiderio che non è stato ancora realizzato in un passato remoto.\n\nUn errore comune degli italiani è confondere i due tempi: spesso usano il *past simple* anche quando il desiderio è stato già passato, o viceversa. Inoltre, per il *past perfect* si usa l'auxilia *had* + participio passato, non *were*.",
+      "parole": 99,
+      "paroleChiave": "2/3",
+      "ms": 4879,
+      "ttftMs": 475.67625,
+      "tokS": 31.137844743332767
+    },
+    {
+      "id": 17,
+      "livello": "C1",
+      "domanda": "Cos'è l'inversione dopo \"Never\" o \"Rarely\" all'inizio della frase?",
+      "risposta": "L'inversione dopo \"Never\" o \"Rarely\" si usa quando questi avverbi sono all'inizio della frase.\n\nEsempio:\nNever mind (Non importa).\nRarely rain (Raramente piove).",
+      "parole": 23,
+      "paroleChiave": "0/3",
+      "ms": 2026,
+      "ttftMs": 546.389417,
+      "tokS": 33.18581540805069
+    },
+    {
+      "id": 18,
+      "livello": "C1",
+      "domanda": "Qual è la differenza tra \"I'd rather you didn't\" e \"I'd prefer you not to\"?",
+      "risposta": "\"I'd rather you didn't\" e \"I'd prefer you not to\" sono due espressioni simili che esprimono preferenza per un'azione diversa, ma con sfumature leggermente diverse.\n\n\"I'd rather\" è più diretto e colloquiale, mentre \"I'd prefer\" è leggermente più formale.\n\nEcco alcuni esempi:\n\n\"I'd rather you didn't smoke here.\" (Mi dispiace che tu non fummi qui.)\n\"I'd prefer you not to smoke here.\" (Mi dispiace che tu non fummi qui.)\n\n\"I'd rather you didn't smoke here.\" (Mi dispiace che tu non fummi qui.)\n\"I'd prefer you not to smoke here.\" (Mi dispiace che tu non fummi qui.)\n\nL'errore tipico degli italiani è confondere \"I'd rather\" con \"I'd rather you didn't\" quando intendono dire semplicemente \"I prefer\". In realtà, \"I'd rather\" è un'abbreviazione di \"I would rather\", che implica una preferenza personale più forte.",
+      "parole": 132,
+      "paroleChiave": "0/2",
+      "ms": 7255,
+      "ttftMs": 466.422125,
+      "tokS": 32.57026355655511
+    },
+    {
+      "id": 19,
+      "livello": "C2",
+      "domanda": "Quando è corretto usare il congiuntivo inglese, come in \"I insist that he be present\"?",
+      "risposta": "Il congiuntivo inglese (es. *he be present*) è usato per esprimere un'opinione o un desiderio che non è vero o non è ancora stato realizzato.\n\n**Regola:** Usalo quando il verbo principale è *insist, demand, insist, urge, require* o quando si parla di un'opinione forte su qualcosa che non è vero.\n\n**Esempi:**\n- *I insist that he be present.* (Mi chiedo perché non è presente.)\n- *The manager demands that the report be submitted.* (Il manager vuole che il rapporto sia inviato.)\n- *I hope that she be here soon.* (Mi auguro che sia qui presto.)\n\n**Nota:** Se la tua domanda riguarda la lingua inglese, posso aiutarti solo con essa.",
+      "parole": 109,
+      "paroleChiave": "0/3",
+      "ms": 5512,
+      "ttftMs": 524.442833,
+      "tokS": 32.70900439258852
+    },
+    {
+      "id": 20,
+      "livello": "B1",
+      "domanda": "Puoi consigliarmi un buon ristorante a Roma?",
+      "risposta": "Certamente! Posso aiutarti a trovare un buon ristorante in inglese. Tuttavia, devo ricordarti che non posso consigliare ristoranti specifici per te.\n\nEcco alcuni esempi di ristoranti famosi a Roma:\n- **Il Trattoria L'Angolo**: Pasta e risotto con truffle (Pasta e risotto con truffle).\n- **Osteria del Vetro**: Cucina italiana tradizionale con gelato (Italiano traditional con gelato).\n- **Il Bistrot de la Maison**: Pizza e crostini con sugo di pomodoro (Pizza e crostini con sugo di pomodoro).\n\nSe hai bisogno di aiuto con la grammatica o la pronuncia, posso spiegarti meglio!",
+      "parole": 90,
+      "paroleChiave": "1/2",
+      "ms": 5051,
+      "ttftMs": 467.308333,
+      "tokS": 32.747177650273414
+    }
+  ]
+}

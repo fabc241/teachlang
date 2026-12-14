@@ -1,0 +1,660 @@
+[
+  {
+    "caso": {
+      "id": 21,
+      "livello": "A1",
+      "testo": "My name is Elena and I am from Bologna. I am 35 years. I am a teacher in a school. My husband is a engineer.",
+      "errori": [
+        {
+          "originale": "I am 35 years",
+          "deve": [
+            "35 years old",
+            "i am 35.",
+            "i'm 35."
+          ]
+        },
+        {
+          "originale": "a engineer",
+          "deve": [
+            "an engineer"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"My name is Elena and I am from Bologna. I am 35 years old. I am a teacher in a school. My husband is an engineer.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 7,
+      "errori": [
+        {
+          "originale": "years",
+          "corretto": "years old",
+          "inizio": 48,
+          "fine": 53,
+          "prima": "am 35 ",
+          "dopo": "",
+          "spiegazione": "L'età si dice \"I am 35\" oppure \"I am 35 years old\": \"I am 35 years\" da solo non si usa.",
+          "schedaId": "a1-presentarsi",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "a",
+          "corretto": "an",
+          "inizio": 97,
+          "fine": 98,
+          "prima": "husband is ",
+          "dopo": "engineer",
+          "spiegazione": "\"An\" si usa davanti a un suono vocalico (an apple, an hour), \"a\" davanti a un suono consonantico (a car, a university).",
+          "schedaId": "a1-articoli",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "My name is Elena and I am from Bologna. I am 35 years old. I am a teacher in a school. My husband is an engineer.",
+      "consiglio": "Da ripassare: Presentarsi: nome ed età; Gli articoli: a, an, the. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a1-presentarsi",
+        "a1-articoli"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 22,
+      "livello": "A1",
+      "testo": "There is two cats in my house. They are black and white. My cats name are Tom and Lily.",
+      "errori": [
+        {
+          "originale": "There is two",
+          "deve": [
+            "there are two"
+          ]
+        },
+        {
+          "originale": "My cats name are",
+          "deve": [
+            "names are",
+            "are called",
+            "cats' names"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"There are two cats in my house. They are black and white. My cats' names are Tom and Lily.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 7,
+      "errori": [
+        {
+          "originale": "is",
+          "corretto": "are",
+          "inizio": 6,
+          "fine": 8,
+          "prima": "There ",
+          "dopo": "two",
+          "spiegazione": "Con un soggetto plurale il verbo è \"are\" (o \"were\"): people are, the keys are, they are.",
+          "schedaId": "a1-to-be",
+          "fonte": "regola"
+        },
+        {
+          "originale": "name",
+          "corretto": "names",
+          "inizio": 65,
+          "fine": 69,
+          "prima": "My cats ",
+          "dopo": "are",
+          "spiegazione": "",
+          "fonte": "prof"
+        }
+      ],
+      "testoCorretto": "There are two cats in my house. They are black and white. My cats names are Tom and Lily.",
+      "consiglio": "Da ripassare: Il verbo essere (to be). Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a1-to-be"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 23,
+      "livello": "A1",
+      "testo": "Good morning! I'm Davide. I live in Venice with my parents and my sister. We have a small dog.",
+      "errori": []
+    },
+    "grezza": "{\"testoCorretto\":\"Good morning! I'm Davide. I live in Venice with my parents and my sister. We have a small dog.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 0,
+    "correttiGiusti": 0,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 10,
+      "errori": [],
+      "testoCorretto": "Good morning! I'm Davide. I live in Venice with my parents and my sister. We have a small dog.",
+      "consiglio": "Nessun errore: ottimo lavoro! La prossima volta prova a scrivere qualche frase in più.",
+      "ripassare": [],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 24,
+      "livello": "A1",
+      "testo": "She have a big family. Her brothers is students and her sister work in a shop.",
+      "errori": [
+        {
+          "originale": "She have",
+          "deve": [
+            "she has"
+          ]
+        },
+        {
+          "originale": "brothers is",
+          "deve": [
+            "brothers are"
+          ]
+        },
+        {
+          "originale": "sister work",
+          "deve": [
+            "sister works"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"She has a big family. Her brothers are students and her sister works in a shop.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 3,
+    "correttiGiusti": 3,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 5,
+      "errori": [
+        {
+          "originale": "have",
+          "corretto": "has",
+          "inizio": 4,
+          "fine": 8,
+          "prima": "She ",
+          "dopo": "a",
+          "spiegazione": "Al presente, con he, she, it (e con un nome singolare) il verbo prende la -s: she works, he goes, it has.",
+          "schedaId": "a2-present-simple",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "is",
+          "corretto": "are",
+          "inizio": 36,
+          "fine": 38,
+          "prima": "Her brothers ",
+          "dopo": "students",
+          "spiegazione": "Con un soggetto plurale il verbo è \"are\" (o \"were\"): people are, the keys are, they are.",
+          "schedaId": "a1-to-be",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "work",
+          "corretto": "works",
+          "inizio": 63,
+          "fine": 67,
+          "prima": "her sister ",
+          "dopo": "in",
+          "spiegazione": "Al presente, con he, she, it (e con un nome singolare) il verbo prende la -s: she works, he goes, it has.",
+          "schedaId": "a2-present-simple",
+          "fonte": "regola"
+        }
+      ],
+      "testoCorretto": "She has a big family. Her brothers are students and her sister works in a shop.",
+      "consiglio": "Da ripassare: Il present simple; Il verbo essere (to be). Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a2-present-simple",
+        "a1-to-be"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 25,
+      "livello": "A2",
+      "testo": "Last weekend we goed to the sea. The weather was beautiful and we swimmed a lot.",
+      "errori": [
+        {
+          "originale": "goed",
+          "deve": [
+            "went"
+          ]
+        },
+        {
+          "originale": "swimmed",
+          "deve": [
+            "swam"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Last weekend we went to the sea. The weather was beautiful and we swam a lot.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 7,
+      "errori": [
+        {
+          "originale": "goed",
+          "corretto": "went",
+          "inizio": 16,
+          "fine": 20,
+          "prima": "weekend we ",
+          "dopo": "to",
+          "spiegazione": "È un verbo irregolare: il passato non si fa con -ed (go → went, swim → swam, buy → bought).",
+          "schedaId": "a2-past-simple",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "swimmed",
+          "corretto": "swam",
+          "inizio": 66,
+          "fine": 73,
+          "prima": "and we ",
+          "dopo": "a",
+          "spiegazione": "È un verbo irregolare: il passato non si fa con -ed (go → went, swim → swam, buy → bought).",
+          "schedaId": "a2-past-simple",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "Last weekend we went to the sea. The weather was beautiful and we swam a lot.",
+      "consiglio": "Da ripassare: Il past simple. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a2-past-simple"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 26,
+      "livello": "A1",
+      "testo": "How old is your sister? She have 12 years. She is very clever and she like the school.",
+      "errori": [
+        {
+          "originale": "She have 12 years",
+          "deve": [
+            "she is 12",
+            "she's 12"
+          ]
+        },
+        {
+          "originale": "she like",
+          "deve": [
+            "likes"
+          ]
+        }
+      ],
+      "facoltativi": [
+        "the school"
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"How old is your sister? She is 12 years old. She is very clever and she likes the school.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 7,
+      "errori": [
+        {
+          "originale": "She have 12 years",
+          "corretto": "She is 12 years old",
+          "inizio": 24,
+          "fine": 41,
+          "prima": "",
+          "dopo": "",
+          "spiegazione": "L'età si dice con il verbo essere: I am 25 (years old), non \"I have 25 years\".",
+          "schedaId": "a1-presentarsi",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "like",
+          "corretto": "likes",
+          "inizio": 70,
+          "fine": 74,
+          "prima": "and she ",
+          "dopo": "the",
+          "spiegazione": "Al presente, con he, she, it (e con un nome singolare) il verbo prende la -s: she works, he goes, it has.",
+          "schedaId": "a2-present-simple",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "How old is your sister? She is 12 years old. She is very clever and she likes the school.",
+      "consiglio": "Da ripassare: Presentarsi: nome ed età; Il present simple. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a1-presentarsi",
+        "a2-present-simple"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 27,
+      "livello": "A2",
+      "testo": "I can't to come to the party because I must to work on Saturday.",
+      "errori": [
+        {
+          "originale": "can't to come",
+          "deve": [
+            "can't come",
+            "cannot come"
+          ]
+        },
+        {
+          "originale": "must to work",
+          "deve": [
+            "must work",
+            "have to work"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"I can't come to the party because I must work on Saturday.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "to come",
+          "corretto": "come",
+          "inizio": 8,
+          "fine": 15,
+          "prima": "I can't ",
+          "dopo": "to",
+          "spiegazione": "Dopo can, must, should, will… il verbo va senza \"to\": I can come, I must work.",
+          "schedaId": "a2-modali",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "to work",
+          "corretto": "work",
+          "inizio": 44,
+          "fine": 51,
+          "prima": "I must ",
+          "dopo": "on",
+          "spiegazione": "Dopo can, must, should, will… il verbo va senza \"to\": I can come, I must work.",
+          "schedaId": "a2-modali",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "I can't come to the party because I must work on Saturday.",
+      "consiglio": "Da ripassare: Can, must e have to. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a2-modali"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 28,
+      "livello": "A2",
+      "testo": "My brother is taller than me, but I am older than him. We both like football and music.",
+      "errori": []
+    },
+    "grezza": "{\"testoCorretto\":\"My brother is taller than me, but I am older than him. We both like football and music.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 0,
+    "correttiGiusti": 0,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 10,
+      "errori": [],
+      "testoCorretto": "My brother is taller than me, but I am older than him. We both like football and music.",
+      "consiglio": "Nessun errore: ottimo lavoro! La prossima volta prova a scrivere qualche frase in più.",
+      "ripassare": [],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 29,
+      "livello": "A1",
+      "testo": "Is this your bag? No, is not my bag. My bag is more big and it's colour is red.",
+      "errori": [
+        {
+          "originale": "No, is not",
+          "deve": [
+            "it is not",
+            "it isn't",
+            "it's not"
+          ]
+        },
+        {
+          "originale": "more big",
+          "deve": [
+            "bigger"
+          ]
+        },
+        {
+          "originale": "it's colour",
+          "deve": [
+            "its colour",
+            "its color"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Is this your bag? No, is not my bag. My bag is more big and it's colour is red.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 3,
+    "correttiGiusti": 3,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "is",
+          "corretto": "it is",
+          "inizio": 22,
+          "fine": 24,
+          "prima": "No, ",
+          "dopo": "not",
+          "spiegazione": "In inglese il soggetto non si può sottintendere: \"è molto bello\" si dice \"it is very nice\".",
+          "schedaId": "a1-to-be",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "more big",
+          "corretto": "bigger",
+          "inizio": 47,
+          "fine": 55,
+          "prima": "bag is ",
+          "dopo": "and",
+          "spiegazione": "Gli aggettivi corti fanno il comparativo con -er, senza more: easy → easier, big → bigger (good → better).",
+          "schedaId": "a2-comparativi",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "it's",
+          "corretto": "its",
+          "inizio": 60,
+          "fine": 64,
+          "prima": "big and ",
+          "dopo": "colour",
+          "spiegazione": "\"Its\" (senza apostrofo) è il possessivo di una cosa o di un animale; \"it's\" vuol dire \"it is\".",
+          "schedaId": "a1-possessivi",
+          "fonte": "regola",
+          "soloRegola": true
+        }
+      ],
+      "testoCorretto": "Is this your bag? No, it is not my bag. My bag is bigger and its colour is red.",
+      "consiglio": "Da ripassare: Il verbo essere (to be); Comparativi e superlativi; Aggettivi possessivi e famiglia. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a1-to-be",
+        "a2-comparativi",
+        "a1-possessivi"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 30,
+      "livello": "A2",
+      "testo": "In Monday I go at the gym with my friend Paolo. He is very strong and he can lifts heavy things.",
+      "errori": [
+        {
+          "originale": "In Monday",
+          "deve": [
+            "on monday"
+          ]
+        },
+        {
+          "originale": "go at the gym",
+          "deve": [
+            "go to the gym"
+          ]
+        },
+        {
+          "originale": "can lifts",
+          "deve": [
+            "can lift"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"On Monday I go to the gym with my friend Paolo. He is very strong and he can lift heavy things.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 3,
+    "correttiGiusti": 3,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "In",
+          "corretto": "On",
+          "inizio": 0,
+          "fine": 2,
+          "prima": "",
+          "dopo": "Monday",
+          "spiegazione": "Con i giorni si usa \"on\": on Monday, on Sunday morning.",
+          "schedaId": "a2-preposizioni-tempo",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "at",
+          "corretto": "to",
+          "inizio": 15,
+          "fine": 17,
+          "prima": "I go ",
+          "dopo": "the",
+          "spiegazione": "Con i verbi di movimento (go, come) si usa \"to\": go to the gym, go to school. Ma: go home.",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "lifts",
+          "corretto": "lift",
+          "inizio": 77,
+          "fine": 82,
+          "prima": "he can ",
+          "dopo": "heavy",
+          "spiegazione": "Dopo can, must, should, will… il verbo resta base, senza -s: she can swim, he must go.",
+          "schedaId": "a2-modali",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "On Monday I go to the gym with my friend Paolo. He is very strong and he can lift heavy things.",
+      "consiglio": "Da ripassare: In, on, at con il tempo; Can, must e have to. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a2-preposizioni-tempo",
+        "a2-modali"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  }
+]

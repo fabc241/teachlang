@@ -1,0 +1,323 @@
+[
+  {
+    "id": 101,
+    "livello": "B1",
+    "testo": "Have you ever ate sushi? I haven't finished it already. I've arrived two days ago. We've lived here for 2015.",
+    "errori": [
+      {
+        "originale": "Have you ever ate sushi",
+        "deve": [
+          "ever eaten sushi"
+        ]
+      },
+      {
+        "originale": "I haven't finished it already",
+        "deve": [
+          "it yet"
+        ]
+      },
+      {
+        "originale": "I've arrived two days ago",
+        "deve": [
+          "I arrived",
+          "I arrived two"
+        ]
+      },
+      {
+        "originale": "We've lived here for 2015",
+        "deve": [
+          "here since 2015"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "livello": "B1",
+    "testo": "We was watching a film. When we arrived, the train has left. I fell asleep while the film. At midnight I was sleep.",
+    "errori": [
+      {
+        "originale": "We was watching a film",
+        "deve": [
+          "We were watching"
+        ]
+      },
+      {
+        "originale": "When we arrived, the train has left",
+        "deve": [
+          "train had left"
+        ]
+      },
+      {
+        "originale": "I fell asleep while the film",
+        "deve": [
+          "asleep during the"
+        ]
+      },
+      {
+        "originale": "At midnight I was sleep",
+        "deve": [
+          "was sleeping",
+          "was asleep"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "livello": "B1",
+    "testo": "It mights rain later. If I see him, I would tell him. If I have more time, I would read more. She shoulds see a doctor.",
+    "errori": [
+      {
+        "originale": "It mights rain later",
+        "deve": [
+          "It might rain"
+        ]
+      },
+      {
+        "originale": "If I see him, I would tell him",
+        "deve": [
+          "I will tell",
+          "I'll tell",
+          "If I saw him"
+        ]
+      },
+      {
+        "originale": "If I have more time, I would read more",
+        "deve": [
+          "I had more",
+          "I will read",
+          "I'll read"
+        ]
+      },
+      {
+        "originale": "She shoulds see a doctor",
+        "deve": [
+          "She should see"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "livello": "B1",
+    "testo": "The castle was build in 1500. This book was written from Dante. The man which lives here is a doctor. That's the woman who car was stolen.",
+    "errori": [
+      {
+        "originale": "The castle was build in 1500",
+        "deve": [
+          "was built in"
+        ]
+      },
+      {
+        "originale": "This book was written from Dante",
+        "deve": [
+          "written by Dante"
+        ]
+      },
+      {
+        "originale": "The man which lives here is a doctor",
+        "deve": [
+          "man who lives"
+        ]
+      },
+      {
+        "originale": "That's the woman who car was stolen",
+        "deve": [
+          "woman whose car"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "livello": "B1",
+    "testo": "She said me that she was busy. I enjoy swim in the sea. I did a big mistake. My parents live in Naples: my aunt, my uncle and my cousins.",
+    "errori": [
+      {
+        "originale": "She said me that she was busy",
+        "deve": [
+          "She told me",
+          "said to me"
+        ]
+      },
+      {
+        "originale": "I enjoy swim in the sea",
+        "deve": [
+          "enjoy swimming in"
+        ]
+      },
+      {
+        "originale": "I did a big mistake",
+        "deve": [
+          "I made a"
+        ]
+      },
+      {
+        "originale": "My parents live in Naples: my aunt, my uncle and my cousins",
+        "deve": [
+          "My relatives live"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "livello": "B2",
+    "testo": "I use to play tennis when I was young. I'm not used to get up early. I've been waiting here since an hour. This bag belong to my sister.",
+    "errori": [
+      {
+        "originale": "I use to play tennis when I was young",
+        "deve": [
+          "I used to"
+        ]
+      },
+      {
+        "originale": "I'm not used to get up early",
+        "deve": [
+          "to getting up"
+        ]
+      },
+      {
+        "originale": "I've been waiting here since an hour",
+        "deve": [
+          "here for an"
+        ]
+      },
+      {
+        "originale": "This bag belong to my sister",
+        "deve": [
+          "bag belongs to"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "livello": "B2",
+    "testo": "If I had seen him, I would have tell him. I wish I have more time. You should have call me. Hurry up, unless we'll miss the bus.",
+    "errori": [
+      {
+        "originale": "If I had seen him, I would have tell him",
+        "deve": [
+          "have told him"
+        ]
+      },
+      {
+        "originale": "I wish I have more time",
+        "deve": [
+          "I had more"
+        ]
+      },
+      {
+        "originale": "You should have call me",
+        "deve": [
+          "have called me"
+        ]
+      },
+      {
+        "originale": "Hurry up, unless we'll miss the bus",
+        "deve": [
+          "up, otherwise we'll",
+          "up, or we",
+          "up or we"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "livello": "B2",
+    "testo": "This time tomorrow I'll be lie on the beach. By Friday I'll have finish the report. I had my car repair yesterday. I'm looking forward to see you.",
+    "errori": [
+      {
+        "originale": "This time tomorrow I'll be lie on the beach",
+        "deve": [
+          "be lying on"
+        ]
+      },
+      {
+        "originale": "By Friday I'll have finish the report",
+        "deve": [
+          "have finished the"
+        ]
+      },
+      {
+        "originale": "I had my car repair yesterday",
+        "deve": [
+          "car repaired yesterday"
+        ]
+      },
+      {
+        "originale": "I'm looking forward to see you",
+        "deve": [
+          "to seeing you"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "livello": "B2",
+    "testo": "Although the rain, we went out. It is say that he is very rich. They accused him for lying. My father, that is a doctor, works in Rome.",
+    "errori": [
+      {
+        "originale": "Although the rain, we went out",
+        "deve": [
+          "Despite the",
+          "In spite of the"
+        ]
+      },
+      {
+        "originale": "It is say that he is very rich",
+        "deve": [
+          "is said that"
+        ]
+      },
+      {
+        "originale": "They accused him for lying",
+        "deve": [
+          "him of lying"
+        ]
+      },
+      {
+        "originale": "My father, that is a doctor, works in Rome",
+        "deve": [
+          "father, who is"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "livello": "B2",
+    "testo": "I wonder that she's coming. You're Italian, isn't you? It was so a good film. This coffee is very hot to drink.",
+    "errori": [
+      {
+        "originale": "I wonder that she's coming",
+        "deve": [
+          "wonder if she's",
+          "wonder whether she"
+        ]
+      },
+      {
+        "originale": "You're Italian, isn't you",
+        "deve": [
+          "Italian, aren't you"
+        ]
+      },
+      {
+        "originale": "It was so a good film",
+        "deve": [
+          "was such a"
+        ]
+      },
+      {
+        "originale": "This coffee is very hot to drink",
+        "deve": [
+          "is too hot"
+        ]
+      }
+    ]
+  }
+]

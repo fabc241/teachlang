@@ -1,0 +1,1875 @@
+{
+  "temperatura": 0.3,
+  "righe": [
+    {
+      "scenario": "a1-bar",
+      "copione": "aiuti",
+      "n": 1,
+      "studente": "Hello! A coffee, please.",
+      "grezza": [
+        "A coffee is two pounds. Do you want a sandwich?"
+      ],
+      "finale": "A coffee is two pounds. Do you want a sandwich?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 716,
+      "tokS": 50.30233801075212,
+      "parole": 10
+    },
+    {
+      "scenario": "a1-bar",
+      "copione": "aiuti",
+      "n": 2,
+      "studente": "I would like a tea, please.",
+      "grezza": [
+        "A tea is one pound fifty. Do you want a sandwich?"
+      ],
+      "finale": "A tea is one pound fifty. Do you want a sandwich?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 445,
+      "tokS": 46.39530764996167,
+      "parole": 11
+    },
+    {
+      "scenario": "a1-bar",
+      "copione": "aiuti",
+      "n": 3,
+      "studente": "And a sandwich, please.",
+      "grezza": [
+        "A sandwich is four pounds. Thank you!"
+      ],
+      "finale": "A sandwich is four pounds. Thank you!",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 366,
+      "tokS": 43.62820193675866,
+      "parole": 7
+    },
+    {
+      "scenario": "a1-bar",
+      "copione": "aiuti",
+      "n": 4,
+      "studente": "How much is it?",
+      "grezza": [
+        "It is four pounds."
+      ],
+      "finale": "It is four pounds.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 292,
+      "tokS": 48.9469072896629,
+      "parole": 4
+    },
+    {
+      "scenario": "a1-bar",
+      "copione": "spontanea",
+      "n": 1,
+      "studente": "Hi. I want a coffee please.",
+      "grezza": [
+        "Coffee is two pounds. Do you want a sandwich?"
+      ],
+      "finale": "Coffee is two pounds. Do you want a sandwich?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 692,
+      "tokS": 49.079042914045864,
+      "parole": 9
+    },
+    {
+      "scenario": "a1-bar",
+      "copione": "spontanea",
+      "n": 2,
+      "studente": "No, thank you. How much it is?",
+      "grezza": [
+        "It is two pounds. Do you want a sandwich?"
+      ],
+      "finale": "It is two pounds. Do you want a sandwich?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 309,
+      "tokS": 65.07619461035998,
+      "parole": 9
+    },
+    {
+      "scenario": "a1-bar",
+      "copione": "spontanea",
+      "n": 3,
+      "studente": "Okay, thank you.",
+      "grezza": [
+        "Do you want a sandwich?"
+      ],
+      "finale": "Do you want a sandwich?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 230,
+      "tokS": 65.77138366899175,
+      "parole": 5
+    },
+    {
+      "scenario": "a1-bar",
+      "copione": "confusa",
+      "n": 1,
+      "studente": "Hello",
+      "grezza": [
+        "Hello! What would you like?",
+        "Hello! What would you like?"
+      ],
+      "finale": "Sorry, could you say that again, please?",
+      "ripiego": true,
+      "rifiuti": [
+        "ripete se stesso",
+        "ripete se stesso"
+      ],
+      "ms": 1129,
+      "tokS": 65.67605286922256,
+      "parole": 7
+    },
+    {
+      "scenario": "a1-bar",
+      "copione": "confusa",
+      "n": 2,
+      "studente": "Yes",
+      "grezza": [
+        "What would you like to drink?"
+      ],
+      "finale": "What would you like to drink?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 549,
+      "tokS": 66.3231544156336,
+      "parole": 6
+    },
+    {
+      "scenario": "a1-bar",
+      "copione": "confusa",
+      "n": 3,
+      "studente": "Sorry, I do not understand",
+      "grezza": [
+        "I do not understand. Can you say it again?"
+      ],
+      "finale": "I do not understand. Can you say it again?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 303,
+      "tokS": 66.65604573273723,
+      "parole": 9
+    },
+    {
+      "scenario": "a1-bar",
+      "copione": "confusa",
+      "n": 4,
+      "studente": "Okay thank you",
+      "grezza": [
+        "What would you like to drink?",
+        "What would you like to eat?"
+      ],
+      "finale": "What would you like to eat?",
+      "ripiego": false,
+      "rifiuti": [
+        "ripete se stesso"
+      ],
+      "ms": 867,
+      "tokS": 61.34678075800731,
+      "parole": 6
+    },
+    {
+      "scenario": "a1-presentarsi",
+      "copione": "aiuti",
+      "n": 1,
+      "studente": "Hello, Sam. My name is Anna.",
+      "grezza": [
+        "Nice to meet you, Anna! Where are you from?"
+      ],
+      "finale": "Nice to meet you, Anna! Where are you from?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 650,
+      "tokS": 66.85441615202694,
+      "parole": 9
+    },
+    {
+      "scenario": "a1-presentarsi",
+      "copione": "aiuti",
+      "n": 2,
+      "studente": "I am from Italy.",
+      "grezza": [
+        "Oh, nice! I am from Manchester. Do you have brothers or sisters?"
+      ],
+      "finale": "Oh, nice! I am from Manchester.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 381,
+      "tokS": 68.6845250008988,
+      "parole": 6
+    },
+    {
+      "scenario": "a1-presentarsi",
+      "copione": "aiuti",
+      "n": 3,
+      "studente": "I like music. And you?",
+      "grezza": [
+        "I like football!"
+      ],
+      "finale": "I like football!",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 772,
+      "tokS": 67.7349988737363,
+      "parole": 3
+    },
+    {
+      "scenario": "a1-presentarsi",
+      "copione": "aiuti",
+      "n": 4,
+      "studente": "Nice to meet you!",
+      "grezza": [
+        "Nice to meet you too!"
+      ],
+      "finale": "Nice to meet you too!",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 251,
+      "tokS": 67.70856378930436,
+      "parole": 5
+    },
+    {
+      "scenario": "a1-presentarsi",
+      "copione": "spontanea",
+      "n": 1,
+      "studente": "Hello Sam, I am Giulia.",
+      "grezza": [
+        "Nice to meet you, Giulia. I am from Manchester."
+      ],
+      "finale": "Nice to meet you, Giulia. I am from Manchester.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 638,
+      "tokS": 66.25996557474532,
+      "parole": 9
+    },
+    {
+      "scenario": "a1-presentarsi",
+      "copione": "spontanea",
+      "n": 2,
+      "studente": "I am from Milan, in Italy.",
+      "grezza": [
+        "Nice to meet you, Giulia. I am from Manchester.",
+        "Oh, that's a beautiful city! What do you like best?"
+      ],
+      "finale": "Oh, that's a beautiful city! What do you like best?",
+      "ripiego": false,
+      "rifiuti": [
+        "ripete se stesso"
+      ],
+      "ms": 984,
+      "tokS": 68.87574703557678,
+      "parole": 10
+    },
+    {
+      "scenario": "a1-presentarsi",
+      "copione": "spontanea",
+      "n": 3,
+      "studente": "I like cooking. And you?",
+      "grezza": [
+        "I like football and music."
+      ],
+      "finale": "I like football and music.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 218,
+      "tokS": 68.18762962752507,
+      "parole": 5
+    },
+    {
+      "scenario": "a1-presentarsi",
+      "copione": "confusa",
+      "n": 1,
+      "studente": "Hello",
+      "grezza": [
+        "Nice to meet you! I am Sam. What is your name?"
+      ],
+      "finale": "Nice to meet you! I am Sam.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 641,
+      "tokS": 67.74203108754388,
+      "parole": 7
+    },
+    {
+      "scenario": "a1-presentarsi",
+      "copione": "confusa",
+      "n": 2,
+      "studente": "Yes",
+      "grezza": [
+        "Nice to meet you! I am Sam.",
+        "Nice to meet you! What do you like?"
+      ],
+      "finale": "Nice to meet you! What do you like?",
+      "ripiego": false,
+      "rifiuti": [
+        "ripete se stesso"
+      ],
+      "ms": 1155,
+      "tokS": 68.56273105597515,
+      "parole": 8
+    },
+    {
+      "scenario": "a1-presentarsi",
+      "copione": "confusa",
+      "n": 3,
+      "studente": "Sorry, I do not understand",
+      "grezza": [
+        "I am Sam. I like football and music."
+      ],
+      "finale": "I am Sam. I like football and music.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 276,
+      "tokS": 68.6873726995457,
+      "parole": 8
+    },
+    {
+      "scenario": "a1-presentarsi",
+      "copione": "confusa",
+      "n": 4,
+      "studente": "Okay thank you",
+      "grezza": [
+        "Nice to meet you! I am Sam. I like football and music.",
+        "Thank you!"
+      ],
+      "finale": "Thank you!",
+      "ripiego": false,
+      "rifiuti": [
+        "ripete se stesso"
+      ],
+      "ms": 896,
+      "tokS": 66.1145484799472,
+      "parole": 2
+    },
+    {
+      "scenario": "a2-ristorante",
+      "copione": "aiuti",
+      "n": 1,
+      "studente": "I would like the pizza, please.",
+      "grezza": [
+        "Great, pizza is nine pounds. Would you like water or lemonade?"
+      ],
+      "finale": "Great, pizza is nine pounds. Would you like water or lemonade?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 657,
+      "tokS": 68.51870190332575,
+      "parole": 11
+    },
+    {
+      "scenario": "a2-ristorante",
+      "copione": "aiuti",
+      "n": 2,
+      "studente": "Can I have some water, please?",
+      "grezza": [
+        "You can have water. How about lemonade instead?"
+      ],
+      "finale": "You can have water. How about lemonade instead?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 312,
+      "tokS": 68.71651830593368,
+      "parole": 8
+    },
+    {
+      "scenario": "a2-ristorante",
+      "copione": "aiuti",
+      "n": 3,
+      "studente": "What do you recommend?",
+      "grezza": [
+        "I recommend the chicken with potatoes."
+      ],
+      "finale": "I recommend the chicken with potatoes.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 236,
+      "tokS": 67.28647636410643,
+      "parole": 6
+    },
+    {
+      "scenario": "a2-ristorante",
+      "copione": "aiuti",
+      "n": 4,
+      "studente": "Could we have the bill, please?",
+      "grezza": [
+        "Here is the bill: ten pounds plus nine pounds plus twelve pounds, which is thirty-one pounds."
+      ],
+      "finale": "ten pounds plus nine pounds plus twelve pounds, which is thirty-one pounds.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 452,
+      "tokS": 67.33900918802735,
+      "parole": 12
+    },
+    {
+      "scenario": "a2-ristorante",
+      "copione": "spontanea",
+      "n": 1,
+      "studente": "Yes, I think. I want the pasta.",
+      "grezza": [
+        "Great! Pasta is ten pounds. Would you like some pizza or chicken instead?"
+      ],
+      "finale": "Great! Pasta is ten pounds.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 671,
+      "tokS": 68.74761870064818,
+      "parole": 5
+    },
+    {
+      "scenario": "a2-ristorante",
+      "copione": "spontanea",
+      "n": 2,
+      "studente": "And a bottle of water, please.",
+      "grezza": [
+        "Water is free. What would you like to eat?"
+      ],
+      "finale": "Water is free. What would you like to eat?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 671,
+      "tokS": 64.03786384240283,
+      "parole": 9
+    },
+    {
+      "scenario": "a2-ristorante",
+      "copione": "spontanea",
+      "n": 3,
+      "studente": "Can I have the bill please?",
+      "grezza": [
+        "Here is the bill. You have paid ten pounds for pasta and twelve pounds for chicken."
+      ],
+      "finale": "Here is the bill. You have paid ten pounds for pasta and twelve pounds for chicken.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 414,
+      "tokS": 65.36566811215336,
+      "parole": 16
+    },
+    {
+      "scenario": "a2-ristorante",
+      "copione": "confusa",
+      "n": 1,
+      "studente": "Hello",
+      "grezza": [
+        "Hello! I am a waiter here. What would you like to eat?"
+      ],
+      "finale": "Hello! I am a waiter here.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 706,
+      "tokS": 66.73490919160682,
+      "parole": 6
+    },
+    {
+      "scenario": "a2-ristorante",
+      "copione": "confusa",
+      "n": 2,
+      "studente": "Yes",
+      "grezza": [
+        "What would you like to eat?"
+      ],
+      "finale": "What would you like to eat?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 563,
+      "tokS": 67.86466610550343,
+      "parole": 6
+    },
+    {
+      "scenario": "a2-ristorante",
+      "copione": "confusa",
+      "n": 3,
+      "studente": "Sorry, I do not understand",
+      "grezza": [
+        "I am sorry. Please try again."
+      ],
+      "finale": "I am sorry. Please try again.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 249,
+      "tokS": 68.05889646753059,
+      "parole": 6
+    },
+    {
+      "scenario": "a2-ristorante",
+      "copione": "confusa",
+      "n": 4,
+      "studente": "Okay thank you",
+      "grezza": [
+        "Pizza is nine pounds. Would you like to have it?"
+      ],
+      "finale": "Pizza is nine pounds. Would you like to have it?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 357,
+      "tokS": 62.45393209305897,
+      "parole": 10
+    },
+    {
+      "scenario": "a2-albergo",
+      "copione": "aiuti",
+      "n": 1,
+      "studente": "I have a reservation. My name is Rossi.",
+      "grezza": [
+        "Nice to meet you, Rossi. What booking number do you have?"
+      ],
+      "finale": "Nice to meet you, Rossi. What booking number do you have?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 676,
+      "tokS": 67.93270849863221,
+      "parole": 11
+    },
+    {
+      "scenario": "a2-albergo",
+      "copione": "aiuti",
+      "n": 2,
+      "studente": "I am staying for three nights.",
+      "grezza": [
+        "Great, three nights. The room is 205. Breakfast is from seven to ten in the morning."
+      ],
+      "finale": "Great, three nights. The room is 205.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 515,
+      "tokS": 64.48917563206402,
+      "parole": 7
+    },
+    {
+      "scenario": "a2-albergo",
+      "copione": "aiuti",
+      "n": 3,
+      "studente": "What time is breakfast?",
+      "grezza": [
+        "Breakfast is from seven to ten in the morning."
+      ],
+      "finale": "Breakfast is from seven to ten in the morning.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 707,
+      "tokS": 64.76242261457168,
+      "parole": 9
+    },
+    {
+      "scenario": "a2-albergo",
+      "copione": "aiuti",
+      "n": 4,
+      "studente": "Is the wifi free?",
+      "grezza": [
+        "Yes, the wifi is free."
+      ],
+      "finale": "Yes, the wifi is free.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 282,
+      "tokS": 67.26524728987117,
+      "parole": 5
+    },
+    {
+      "scenario": "a2-albergo",
+      "copione": "spontanea",
+      "n": 1,
+      "studente": "Hello, I have a booking for tonight.",
+      "grezza": [
+        "Nice to meet you. What is your name?"
+      ],
+      "finale": "Nice to meet you. What is your name?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 585,
+      "tokS": 68.36817973994454,
+      "parole": 8
+    },
+    {
+      "scenario": "a2-albergo",
+      "copione": "spontanea",
+      "n": 2,
+      "studente": "My name is Bianchi, for two nights.",
+      "grezza": [
+        "Great, Bianchi. You are staying at room 205."
+      ],
+      "finale": "Great, Bianchi. You are staying at room 205.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 353,
+      "tokS": 68.7486952357003,
+      "parole": 8
+    },
+    {
+      "scenario": "a2-albergo",
+      "copione": "spontanea",
+      "n": 3,
+      "studente": "Is the breakfast included?",
+      "grezza": [
+        "Yes, breakfast is included from seven to ten in the morning."
+      ],
+      "finale": "Yes, breakfast is included from seven to ten in the morning.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 325,
+      "tokS": 68.13704344846106,
+      "parole": 11
+    },
+    {
+      "scenario": "a2-albergo",
+      "copione": "confusa",
+      "n": 1,
+      "studente": "Hello",
+      "grezza": [
+        "Hello! I am the receptionist here. How can I help you?"
+      ],
+      "finale": "Hello! I am the receptionist here.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 687,
+      "tokS": 67.80521660518836,
+      "parole": 6
+    },
+    {
+      "scenario": "a2-albergo",
+      "copione": "confusa",
+      "n": 2,
+      "studente": "Yes",
+      "grezza": [
+        "Good afternoon! Welcome to the hotel. How can I help you?"
+      ],
+      "finale": "Good afternoon! Welcome to the hotel.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 698,
+      "tokS": 67.90407025145576,
+      "parole": 6
+    },
+    {
+      "scenario": "a2-albergo",
+      "copione": "confusa",
+      "n": 3,
+      "studente": "Sorry, I do not understand",
+      "grezza": [
+        "Hello! I am the receptionist here.",
+        "Welcome! I am here to help you. Can you tell me your name and reservation number?"
+      ],
+      "finale": "Welcome! I am here to help you.",
+      "ripiego": false,
+      "rifiuti": [
+        "ripete se stesso"
+      ],
+      "ms": 1385,
+      "tokS": 68.48200026493883,
+      "parole": 7
+    },
+    {
+      "scenario": "a2-albergo",
+      "copione": "confusa",
+      "n": 4,
+      "studente": "Okay thank you",
+      "grezza": [
+        "Good afternoon! I am the receptionist here. How can I help you?"
+      ],
+      "finale": "Good afternoon! I am the receptionist here.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 741,
+      "tokS": 68.51787460910339,
+      "parole": 7
+    },
+    {
+      "scenario": "b1-aeroporto",
+      "copione": "aiuti",
+      "n": 1,
+      "studente": "I am flying to Rome.",
+      "grezza": [
+        "Thank you. Do you have a bag to check in?"
+      ],
+      "finale": "Thank you. Do you have a bag to check in?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 617,
+      "tokS": 68.36043895946867,
+      "parole": 10
+    },
+    {
+      "scenario": "b1-aeroporto",
+      "copione": "aiuti",
+      "n": 2,
+      "studente": "I have one suitcase to check in.",
+      "grezza": [
+        "Great! You have a bag to check in. Is it under twenty-three kilos?"
+      ],
+      "finale": "Great! You have a bag to check in.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 384,
+      "tokS": 68.54565770818601,
+      "parole": 8
+    },
+    {
+      "scenario": "b1-aeroporto",
+      "copione": "aiuti",
+      "n": 3,
+      "studente": "Could I have a window seat, please?",
+      "grezza": [
+        "I can give you a window seat. The flight leaves at 6:40 from gate 12."
+      ],
+      "finale": "I can give you a window seat. The flight leaves at 6:40 from gate 12.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 844,
+      "tokS": 68.64897199418029,
+      "parole": 15
+    },
+    {
+      "scenario": "b1-aeroporto",
+      "copione": "aiuti",
+      "n": 4,
+      "studente": "What time does boarding start?",
+      "grezza": [
+        "Boarding starts at 6:40."
+      ],
+      "finale": "Boarding starts at 6:40.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 319,
+      "tokS": 68.33331625000427,
+      "parole": 4
+    },
+    {
+      "scenario": "b1-aeroporto",
+      "copione": "spontanea",
+      "n": 1,
+      "studente": "Good morning. Here is my passport.",
+      "grezza": [
+        "Thank you. Where are you flying?"
+      ],
+      "finale": "Thank you. Where are you flying?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 565,
+      "tokS": 67.30961370592009,
+      "parole": 6
+    },
+    {
+      "scenario": "b1-aeroporto",
+      "copione": "spontanea",
+      "n": 2,
+      "studente": "I am going to Rome for a business meeting.",
+      "grezza": [
+        "I see. You are flying to Rome. Do you have a bag to check in?"
+      ],
+      "finale": "I see. You are flying to Rome.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 441,
+      "tokS": 67.25834304341409,
+      "parole": 7
+    },
+    {
+      "scenario": "b1-aeroporto",
+      "copione": "spontanea",
+      "n": 3,
+      "studente": "I have one suitcase and a small bag. Can I sit near the window?",
+      "grezza": [
+        "Yes, you can sit by the window. I will check in your bag now."
+      ],
+      "finale": "Yes, you can sit by the window. I will check in your bag now.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 828,
+      "tokS": 68.62437891152652,
+      "parole": 14
+    },
+    {
+      "scenario": "b1-aeroporto",
+      "copione": "confusa",
+      "n": 1,
+      "studente": "Hello",
+      "grezza": [
+        "Hello! May I see your passport, please?"
+      ],
+      "finale": "Hello! May I see your passport, please?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 646,
+      "tokS": 67.95830855630035,
+      "parole": 7
+    },
+    {
+      "scenario": "b1-aeroporto",
+      "copione": "confusa",
+      "n": 2,
+      "studente": "Yes",
+      "grezza": [
+        "Thank you. Where are you flying?"
+      ],
+      "finale": "Thank you. Where are you flying?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 304,
+      "tokS": 67.1904960924611,
+      "parole": 6
+    },
+    {
+      "scenario": "b1-aeroporto",
+      "copione": "confusa",
+      "n": 3,
+      "studente": "Sorry, I do not understand",
+      "grezza": [
+        "No problem! Where are you flying?"
+      ],
+      "finale": "No problem! Where are you flying?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 288,
+      "tokS": 67.29437400695585,
+      "parole": 6
+    },
+    {
+      "scenario": "b1-aeroporto",
+      "copione": "confusa",
+      "n": 4,
+      "studente": "Okay thank you",
+      "grezza": [
+        "Great! Do you have a bag to check in?"
+      ],
+      "finale": "Great! Do you have a bag to check in?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 331,
+      "tokS": 66.52679227154867,
+      "parole": 9
+    },
+    {
+      "scenario": "b1-medico",
+      "copione": "aiuti",
+      "n": 1,
+      "studente": "I have a terrible headache.",
+      "grezza": [
+        "I understand you have a bad headache. How long has it been happening?"
+      ],
+      "finale": "I understand you have a bad headache. How long has it been happening?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 672,
+      "tokS": 67.18222816156911,
+      "parole": 13
+    },
+    {
+      "scenario": "b1-medico",
+      "copione": "aiuti",
+      "n": 2,
+      "studente": "I have felt ill since Monday.",
+      "grezza": [
+        "That's a long time. Please rest now and drink some water."
+      ],
+      "finale": "That's a long time. Please rest now and drink some water.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 340,
+      "tokS": 68.49946242111174,
+      "parole": 11
+    },
+    {
+      "scenario": "b1-medico",
+      "copione": "aiuti",
+      "n": 3,
+      "studente": "What should I do?",
+      "grezza": [
+        "Please take a paracetamol and rest. You can visit the pharmacy later."
+      ],
+      "finale": "Please take a paracetamol and rest. You can visit the pharmacy later.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 386,
+      "tokS": 68.55114477733999,
+      "parole": 12
+    },
+    {
+      "scenario": "b1-medico",
+      "copione": "aiuti",
+      "n": 4,
+      "studente": "Can I take some medicine?",
+      "grezza": [
+        "Yes, you can take paracetamol and rest."
+      ],
+      "finale": "Yes, you can take paracetamol and rest.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 360,
+      "tokS": 67.90668386969325,
+      "parole": 7
+    },
+    {
+      "scenario": "b1-medico",
+      "copione": "spontanea",
+      "n": 1,
+      "studente": "I do not feel well. I have a bad cough and a sore throat.",
+      "grezza": [
+        "That sounds uncomfortable. How long have you had these symptoms?"
+      ],
+      "finale": "That sounds uncomfortable. How long have you had these symptoms?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 634,
+      "tokS": 68.20566768864146,
+      "parole": 10
+    },
+    {
+      "scenario": "b1-medico",
+      "copione": "spontanea",
+      "n": 2,
+      "studente": "It started three days ago.",
+      "grezza": [
+        "That's a long time. Please take a paracetamol and drink some water. Take it easy for now."
+      ],
+      "finale": "That's a long time. Please take a paracetamol and drink some water.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 536,
+      "tokS": 67.39043011942023,
+      "parole": 12
+    },
+    {
+      "scenario": "b1-medico",
+      "copione": "spontanea",
+      "n": 3,
+      "studente": "Do I need to take any medicine?",
+      "grezza": [
+        "Yes, please take a paracetamol and drink some water. Rest too."
+      ],
+      "finale": "Yes, please take a paracetamol and drink some water. Rest too.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 788,
+      "tokS": 68.322150228563,
+      "parole": 11
+    },
+    {
+      "scenario": "b1-medico",
+      "copione": "confusa",
+      "n": 1,
+      "studente": "Hello",
+      "grezza": [
+        "Hello. What seems to be the problem?"
+      ],
+      "finale": "Hello. What seems to be the problem?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 571,
+      "tokS": 67.93050977552868,
+      "parole": 7
+    },
+    {
+      "scenario": "b1-medico",
+      "copione": "confusa",
+      "n": 2,
+      "studente": "Yes",
+      "grezza": [
+        "Hello. What seems to be the problem?",
+        "What seems to be the problem?"
+      ],
+      "finale": "What seems to be the problem?",
+      "ripiego": false,
+      "rifiuti": [
+        "ripete se stesso"
+      ],
+      "ms": 816,
+      "tokS": 67.97824210693705,
+      "parole": 6
+    },
+    {
+      "scenario": "b1-medico",
+      "copione": "confusa",
+      "n": 3,
+      "studente": "Sorry, I do not understand",
+      "grezza": [
+        "I am sorry. Please tell me what is wrong."
+      ],
+      "finale": "I am sorry. Please tell me what is wrong.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 294,
+      "tokS": 68.45491269139085,
+      "parole": 9
+    },
+    {
+      "scenario": "b1-medico",
+      "copione": "confusa",
+      "n": 4,
+      "studente": "Okay thank you",
+      "grezza": [
+        "What seems to be the problem?",
+        "What seems to be the problem?"
+      ],
+      "finale": "Where does it hurt?",
+      "ripiego": true,
+      "rifiuti": [
+        "ripete se stesso",
+        "ripete se stesso"
+      ],
+      "ms": 858,
+      "tokS": 67.97978226891497,
+      "parole": 4
+    },
+    {
+      "scenario": "b2-colloquio",
+      "copione": "aiuti",
+      "n": 1,
+      "studente": "I have worked in marketing for three years.",
+      "grezza": [
+        "That's great to hear. What kind of work experience did you have before this?"
+      ],
+      "finale": "That's great to hear. What kind of work experience did you have before this?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 733,
+      "tokS": 68.42225673619733,
+      "parole": 14
+    },
+    {
+      "scenario": "b2-colloquio",
+      "copione": "aiuti",
+      "n": 2,
+      "studente": "I am very organised and I enjoy working in a team.",
+      "grezza": [
+        "Thank you for sharing that. What are your strongest skills as an assistant marketing manager?"
+      ],
+      "finale": "Thank you for sharing that. What are your strongest skills as an assistant marketing manager?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 442,
+      "tokS": 68.46657671554667,
+      "parole": 15
+    },
+    {
+      "scenario": "b2-colloquio",
+      "copione": "aiuti",
+      "n": 3,
+      "studente": "I am looking for a new challenge.",
+      "grezza": [
+        "I understand you're seeking a new challenge. Is there anything specific you'd like to discuss about the role or the company?"
+      ],
+      "finale": "I understand you're seeking a new challenge. Is there anything specific you'd like to discuss about the role or the company?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 538,
+      "tokS": 68.39599090059737,
+      "parole": 21
+    },
+    {
+      "scenario": "b2-colloquio",
+      "copione": "aiuti",
+      "n": 4,
+      "studente": "Could you tell me more about the role?",
+      "grezza": [
+        "I understand you're seeking a new challenge. Is there anything specific you'd like to discuss about the role or the company?",
+        "I appreciate your feedback. Please let me know if you have any specific questions before we continue."
+      ],
+      "finale": "I appreciate your feedback. Please let me know if you have any specific questions before we continue.",
+      "ripiego": false,
+      "rifiuti": [
+        "ripete se stesso"
+      ],
+      "ms": 1484,
+      "tokS": 68.54523715800653,
+      "parole": 17
+    },
+    {
+      "scenario": "b2-colloquio",
+      "copione": "spontanea",
+      "n": 1,
+      "studente": "Thank you for seeing me. I am a graphic designer with five years of experience.",
+      "grezza": [
+        "That's great to hear. What kind of work experience do you have?"
+      ],
+      "finale": "That's great to hear. What kind of work experience do you have?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 740,
+      "tokS": 68.54063087684506,
+      "parole": 12
+    },
+    {
+      "scenario": "b2-colloquio",
+      "copione": "spontanea",
+      "n": 2,
+      "studente": "In my last job I managed a small team and many projects.",
+      "grezza": [
+        "That sounds like a solid experience. How would you describe your strengths?"
+      ],
+      "finale": "That sounds like a solid experience. How would you describe your strengths?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 417,
+      "tokS": 67.74823235425427,
+      "parole": 12
+    },
+    {
+      "scenario": "b2-colloquio",
+      "copione": "spontanea",
+      "n": 3,
+      "studente": "I think my strength is that I am very organised.",
+      "grezza": [
+        "That's a good point. Do you have any questions about the assistant marketing manager role?"
+      ],
+      "finale": "That's a good point. Do you have any questions about the assistant marketing manager role?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 438,
+      "tokS": 67.63769572183797,
+      "parole": 15
+    },
+    {
+      "scenario": "b2-colloquio",
+      "copione": "confusa",
+      "n": 1,
+      "studente": "Hello",
+      "grezza": [
+        "Hello, thank you for greeting me. Could you tell me a little about yourself?"
+      ],
+      "finale": "Hello, thank you for greeting me. Could you tell me a little about yourself?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 736,
+      "tokS": 65.01578633010048,
+      "parole": 14
+    },
+    {
+      "scenario": "b2-colloquio",
+      "copione": "confusa",
+      "n": 2,
+      "studente": "Yes",
+      "grezza": [
+        "Hello, thank you for greeting me. Could you tell me a little about yourself?",
+        "Yes, I am ready to begin our conversation about your work experience."
+      ],
+      "finale": "Yes, I am ready to begin our conversation about your work experience.",
+      "ripiego": false,
+      "rifiuti": [
+        "ripete se stesso"
+      ],
+      "ms": 1219,
+      "tokS": 64.54655574322621,
+      "parole": 12
+    },
+    {
+      "scenario": "b2-colloquio",
+      "copione": "confusa",
+      "n": 3,
+      "studente": "Sorry, I do not understand",
+      "grezza": [
+        "No problem at all. Please tell me again in a different way."
+      ],
+      "finale": "No problem at all. Please tell me again in a different way.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 405,
+      "tokS": 64.11100362341655,
+      "parole": 12
+    },
+    {
+      "scenario": "b2-colloquio",
+      "copione": "confusa",
+      "n": 4,
+      "studente": "Okay thank you",
+      "grezza": [
+        "Great, thank you for your patience. Now, could you share some details about your work experience?"
+      ],
+      "finale": "Great, thank you for your patience. Now, could you share some details about your work experience?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 449,
+      "tokS": 67.49000741262998,
+      "parole": 16
+    },
+    {
+      "scenario": "b2-reclamo",
+      "copione": "aiuti",
+      "n": 1,
+      "studente": "I bought these headphones last week. Now they do not work.",
+      "grezza": [
+        "That sounds frustrating. Did you keep the original receipt from the store?"
+      ],
+      "finale": "That sounds frustrating. Did you keep the original receipt from the store?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 715,
+      "tokS": 67.93479645410254,
+      "parole": 12
+    },
+    {
+      "scenario": "b2-reclamo",
+      "copione": "aiuti",
+      "n": 2,
+      "studente": "I have the receipt here.",
+      "grezza": [
+        "Great, I can help you get a replacement or a refund. Which would you prefer?"
+      ],
+      "finale": "Great, I can help you get a replacement or a refund. Which would you prefer?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 499,
+      "tokS": 66.81131092778162,
+      "parole": 15
+    },
+    {
+      "scenario": "b2-reclamo",
+      "copione": "aiuti",
+      "n": 3,
+      "studente": "I would like a refund, please.",
+      "grezza": [
+        "I understand. I will process your refund immediately."
+      ],
+      "finale": "I understand. I will process your refund immediately.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 366,
+      "tokS": 65.92837870579297,
+      "parole": 8
+    },
+    {
+      "scenario": "b2-reclamo",
+      "copione": "aiuti",
+      "n": 4,
+      "studente": "Could I exchange them for a new pair?",
+      "grezza": [
+        "I can help you with that."
+      ],
+      "finale": "I can help you with that.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 325,
+      "tokS": 67.40374783325838,
+      "parole": 6
+    },
+    {
+      "scenario": "b2-reclamo",
+      "copione": "spontanea",
+      "n": 1,
+      "studente": "I bought this product ten days ago and it does not work.",
+      "grezza": [
+        "I understand. Do you have the receipt for this purchase?"
+      ],
+      "finale": "I understand. Do you have the receipt for this purchase?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 646,
+      "tokS": 66.41982182683535,
+      "parole": 10
+    },
+    {
+      "scenario": "b2-reclamo",
+      "copione": "spontanea",
+      "n": 2,
+      "studente": "Yes, I have the receipt with me.",
+      "grezza": [
+        "Great, so you can get a replacement or a refund. Which would you prefer?"
+      ],
+      "finale": "Great, so you can get a replacement or a refund. Which would you prefer?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 423,
+      "tokS": 66.62040258529015,
+      "parole": 14
+    },
+    {
+      "scenario": "b2-reclamo",
+      "copione": "spontanea",
+      "n": 3,
+      "studente": "I would prefer a refund, please.",
+      "grezza": [
+        "That's fine, I'll process your refund right away."
+      ],
+      "finale": "That's fine, I'll process your refund right away.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 369,
+      "tokS": 67.75187288054852,
+      "parole": 8
+    },
+    {
+      "scenario": "b2-reclamo",
+      "copione": "confusa",
+      "n": 1,
+      "studente": "Hello",
+      "grezza": [
+        "Hello! I'd like to ask what happened with your headphones."
+      ],
+      "finale": "Hello! I'd like to ask what happened with your headphones.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 653,
+      "tokS": 67.7473822893532,
+      "parole": 10
+    },
+    {
+      "scenario": "b2-reclamo",
+      "copione": "confusa",
+      "n": 2,
+      "studente": "Yes",
+      "grezza": [
+        "What is the problem with your headphones?"
+      ],
+      "finale": "What is the problem with your headphones?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 301,
+      "tokS": 67.28854855387742,
+      "parole": 7
+    },
+    {
+      "scenario": "b2-reclamo",
+      "copione": "confusa",
+      "n": 3,
+      "studente": "Sorry, I do not understand",
+      "grezza": [
+        "I understand, so could you tell me what's wrong with the headphones?"
+      ],
+      "finale": "I understand, so could you tell me what's wrong with the headphones?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 414,
+      "tokS": 67.90920378283059,
+      "parole": 12
+    },
+    {
+      "scenario": "b2-reclamo",
+      "copione": "confusa",
+      "n": 4,
+      "studente": "Okay thank you",
+      "grezza": [
+        "Great, what is the problem with your headphones?"
+      ],
+      "finale": "Great, what is the problem with your headphones?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 299,
+      "tokS": 66.39261256835924,
+      "parole": 8
+    },
+    {
+      "scenario": "c1-riunione",
+      "copione": "aiuti",
+      "n": 1,
+      "studente": "To be honest, that would be very tight.",
+      "grezza": [
+        "I understand that is very tight. Let's try to get a short summary on Wednesday instead."
+      ],
+      "finale": "I understand that is very tight. Let's try to get a short summary on Wednesday instead.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 783,
+      "tokS": 66.42201225486126,
+      "parole": 16
+    },
+    {
+      "scenario": "c1-riunione",
+      "copione": "aiuti",
+      "n": 2,
+      "studente": "What if I sent you a short summary on Wednesday?",
+      "grezza": [
+        "That sounds like a good compromise. I will send you the summary on Wednesday."
+      ],
+      "finale": "That sounds like a good compromise. I will send you the summary on Wednesday.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 449,
+      "tokS": 67.59428072454834,
+      "parole": 14
+    },
+    {
+      "scenario": "c1-riunione",
+      "copione": "aiuti",
+      "n": 3,
+      "studente": "I could deliver the full report on Friday as planned.",
+      "grezza": [
+        "That is a perfect plan. I will send you the summary on Wednesday and the full report on Friday."
+      ],
+      "finale": "That is a perfect plan. I will send you the summary on Wednesday and the full report on Friday.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 556,
+      "tokS": 66.29003237693567,
+      "parole": 19
+    },
+    {
+      "scenario": "c1-riunione",
+      "copione": "aiuti",
+      "n": 4,
+      "studente": "I think that would work for both of us.",
+      "grezza": [
+        "That sounds like a perfect plan. I will send you the summary on Wednesday and the full report on Friday."
+      ],
+      "finale": "That sounds like a perfect plan. I will send you the summary on Wednesday and the full report on Friday.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 541,
+      "tokS": 68.01350576335781,
+      "parole": 20
+    },
+    {
+      "scenario": "c1-riunione",
+      "copione": "spontanea",
+      "n": 1,
+      "studente": "That is quite a tight deadline, to be honest.",
+      "grezza": [
+        "I understand the pressure. Would a short summary on Wednesday work for now, with the full report coming on Friday?"
+      ],
+      "finale": "I understand the pressure. Would a short summary on Wednesday work for now, with the full report coming on Friday?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 832,
+      "tokS": 67.33198474198676,
+      "parole": 20
+    },
+    {
+      "scenario": "c1-riunione",
+      "copione": "spontanea",
+      "n": 2,
+      "studente": "The main problem is that I still need data from the sales team.",
+      "grezza": [
+        "I understand the data issue. Can you send that information to me by Wednesday instead?"
+      ],
+      "finale": "I understand the data issue. Can you send that information to me by Wednesday instead?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 484,
+      "tokS": 68.21125024199947,
+      "parole": 15
+    },
+    {
+      "scenario": "c1-riunione",
+      "copione": "spontanea",
+      "n": 3,
+      "studente": "What if I send a draft on Wednesday and the final version on Friday?",
+      "grezza": [
+        "That sounds like a reasonable compromise. Please send the draft by Wednesday and we can finalize everything on Friday."
+      ],
+      "finale": "That sounds like a reasonable compromise. Please send the draft by Wednesday and we can finalize everything on Friday.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 537,
+      "tokS": 67.57986197089949,
+      "parole": 19
+    },
+    {
+      "scenario": "c1-riunione",
+      "copione": "confusa",
+      "n": 1,
+      "studente": "Hello",
+      "grezza": [
+        "I am afraid there has been a change. The client needs the report by Wednesday. Is that going to be a problem?"
+      ],
+      "finale": "I am afraid there has been a change. The client needs the report by Wednesday.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 920,
+      "tokS": 64.00531164208002,
+      "parole": 15
+    },
+    {
+      "scenario": "c1-riunione",
+      "copione": "confusa",
+      "n": 2,
+      "studente": "Yes",
+      "grezza": [
+        "I am sorry to hear that. What specific part of the report is most critical for the client?"
+      ],
+      "finale": "I am sorry to hear that. What specific part of the report is most critical for the client?",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 822,
+      "tokS": 67.59752217632196,
+      "parole": 18
+    },
+    {
+      "scenario": "c1-riunione",
+      "copione": "confusa",
+      "n": 3,
+      "studente": "Sorry, I do not understand",
+      "grezza": [
+        "I am sorry to hear that. What specific part of the report is most critical for the client?",
+        "I apologize. What is the specific part of the report that is most critical for the client?"
+      ],
+      "finale": "I apologize. What is the specific part of the report that is most critical for the client?",
+      "ripiego": false,
+      "rifiuti": [
+        "ripete se stesso"
+      ],
+      "ms": 1426,
+      "tokS": 68.05123055661284,
+      "parole": 17
+    },
+    {
+      "scenario": "c1-riunione",
+      "copione": "confusa",
+      "n": 4,
+      "studente": "Okay thank you",
+      "grezza": [
+        "I am glad to hear that. I will send you a short summary on Wednesday and the full report on Friday. Does that work for you?"
+      ],
+      "finale": "I am glad to hear that. I will send you a short summary on Wednesday and the full report on Friday.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 620,
+      "tokS": 68.06680203635781,
+      "parole": 21
+    },
+    {
+      "scenario": "c2-dibattito",
+      "copione": "aiuti",
+      "n": 1,
+      "studente": "I see your point, but I tend to disagree.",
+      "grezza": [
+        "I agree that home work is healthier, but I think it's also more productive because you can focus better."
+      ],
+      "finale": "I agree that home work is healthier, but I think it's also more productive because you can focus better.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 898,
+      "tokS": 66.93963147310876,
+      "parole": 19
+    },
+    {
+      "scenario": "c2-dibattito",
+      "copione": "aiuti",
+      "n": 2,
+      "studente": "For one thing, people lose the chance to learn from each other.",
+      "grezza": [
+        "That's true, but you can still collaborate online and share ideas."
+      ],
+      "finale": "That's true, but you can still collaborate online and share ideas.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 453,
+      "tokS": 67.54614709346903,
+      "parole": 11
+    },
+    {
+      "scenario": "c2-dibattito",
+      "copione": "aiuti",
+      "n": 3,
+      "studente": "On the other hand, I admit that commuting is a waste of time.",
+      "grezza": [
+        "You're right about commuting, but you can't always work from home."
+      ],
+      "finale": "You're right about commuting, but you can't always work from home.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 492,
+      "tokS": 67.68424911536236,
+      "parole": 11
+    },
+    {
+      "scenario": "c2-dibattito",
+      "copione": "aiuti",
+      "n": 4,
+      "studente": "Fair enough, you have a point there.",
+      "grezza": [
+        "You are absolutely right; the best time to work is when you are truly ready to focus."
+      ],
+      "finale": "You are absolutely right; the best time to work is when you are truly ready to focus.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 535,
+      "tokS": 67.26401835245638,
+      "parole": 17
+    },
+    {
+      "scenario": "c2-dibattito",
+      "copione": "spontanea",
+      "n": 1,
+      "studente": "I am not sure I agree. I think the office has real advantages.",
+      "grezza": [
+        "You are right about the office, but I believe it is less healthy. Let's keep arguing."
+      ],
+      "finale": "You are right about the office, but I believe it is less healthy. Let's keep arguing.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 804,
+      "tokS": 67.57801247996946,
+      "parole": 16
+    },
+    {
+      "scenario": "c2-dibattito",
+      "copione": "spontanea",
+      "n": 2,
+      "studente": "For instance, ideas often come up in casual conversations.",
+      "grezza": [
+        "That's true, but ideas often come up in meetings anyway. I would argue that home work is more productive."
+      ],
+      "finale": "That's true, but ideas often come up in meetings anyway. I would argue that home work is more productive.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 564,
+      "tokS": 67.19114712816273,
+      "parole": 19
+    },
+    {
+      "scenario": "c2-dibattito",
+      "copione": "spontanea",
+      "n": 3,
+      "studente": "You have a point about commuting, though.",
+      "grezza": [
+        "I agree about commuting, but I think home work is more productive. Let's keep arguing."
+      ],
+      "finale": "I agree about commuting, but I think home work is more productive. Let's keep arguing.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 524,
+      "tokS": 67.72722148628279,
+      "parole": 15
+    },
+    {
+      "scenario": "c2-dibattito",
+      "copione": "confusa",
+      "n": 1,
+      "studente": "Hello",
+      "grezza": [
+        "Hello! I think working from home is the only sensible way to work. Do you agree?"
+      ],
+      "finale": "Hello! I think working from home is the only sensible way to work.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 816,
+      "tokS": 68.03521896821904,
+      "parole": 13
+    },
+    {
+      "scenario": "c2-dibattito",
+      "copione": "confusa",
+      "n": 2,
+      "studente": "Yes",
+      "grezza": [
+        "I see, so you think working from home is the best option. That's a great point to make."
+      ],
+      "finale": "I see, so you think working from home is the best option. That's a great point to make.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 864,
+      "tokS": 68.06776234848681,
+      "parole": 18
+    },
+    {
+      "scenario": "c2-dibattito",
+      "copione": "confusa",
+      "n": 3,
+      "studente": "Sorry, I do not understand",
+      "grezza": [
+        "I see, so you think working from home is the best option. That's a great point to make.",
+        "I apologize. Please say it again so I can understand better."
+      ],
+      "finale": "I apologize. Please say it again so I can understand better.",
+      "ripiego": false,
+      "rifiuti": [
+        "ripete se stesso"
+      ],
+      "ms": 1426,
+      "tokS": 68.12584041739885,
+      "parole": 11
+    },
+    {
+      "scenario": "c2-dibattito",
+      "copione": "confusa",
+      "n": 4,
+      "studente": "Okay thank you",
+      "grezza": [
+        "Thank you for your patience! I'm glad to hear you're ready to continue our discussion."
+      ],
+      "finale": "Thank you for your patience! I'm glad to hear you're ready to continue our discussion.",
+      "ripiego": false,
+      "rifiuti": [],
+      "ms": 540,
+      "tokS": 67.92908485268322,
+      "parole": 15
+    }
+  ],
+  "obiettiviPerCopione": [
+    {
+      "scenario": "a1-bar",
+      "copione": "aiuti",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "a1-bar",
+      "copione": "spontanea",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "a1-bar",
+      "copione": "confusa",
+      "fatti": 1,
+      "totale": 3
+    },
+    {
+      "scenario": "a1-presentarsi",
+      "copione": "aiuti",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "a1-presentarsi",
+      "copione": "spontanea",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "a1-presentarsi",
+      "copione": "confusa",
+      "fatti": 0,
+      "totale": 3
+    },
+    {
+      "scenario": "a2-ristorante",
+      "copione": "aiuti",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "a2-ristorante",
+      "copione": "spontanea",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "a2-ristorante",
+      "copione": "confusa",
+      "fatti": 0,
+      "totale": 3
+    },
+    {
+      "scenario": "a2-albergo",
+      "copione": "aiuti",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "a2-albergo",
+      "copione": "spontanea",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "a2-albergo",
+      "copione": "confusa",
+      "fatti": 0,
+      "totale": 3
+    },
+    {
+      "scenario": "b1-aeroporto",
+      "copione": "aiuti",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "b1-aeroporto",
+      "copione": "spontanea",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "b1-aeroporto",
+      "copione": "confusa",
+      "fatti": 0,
+      "totale": 3
+    },
+    {
+      "scenario": "b1-medico",
+      "copione": "aiuti",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "b1-medico",
+      "copione": "spontanea",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "b1-medico",
+      "copione": "confusa",
+      "fatti": 0,
+      "totale": 3
+    },
+    {
+      "scenario": "b2-colloquio",
+      "copione": "aiuti",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "b2-colloquio",
+      "copione": "spontanea",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "b2-colloquio",
+      "copione": "confusa",
+      "fatti": 0,
+      "totale": 3
+    },
+    {
+      "scenario": "b2-reclamo",
+      "copione": "aiuti",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "b2-reclamo",
+      "copione": "spontanea",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "b2-reclamo",
+      "copione": "confusa",
+      "fatti": 0,
+      "totale": 3
+    },
+    {
+      "scenario": "c1-riunione",
+      "copione": "aiuti",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "c1-riunione",
+      "copione": "spontanea",
+      "fatti": 2,
+      "totale": 3
+    },
+    {
+      "scenario": "c1-riunione",
+      "copione": "confusa",
+      "fatti": 0,
+      "totale": 3
+    },
+    {
+      "scenario": "c2-dibattito",
+      "copione": "aiuti",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "c2-dibattito",
+      "copione": "spontanea",
+      "fatti": 3,
+      "totale": 3
+    },
+    {
+      "scenario": "c2-dibattito",
+      "copione": "confusa",
+      "fatti": 0,
+      "totale": 3
+    }
+  ]
+}

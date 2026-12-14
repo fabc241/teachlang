@@ -1,0 +1,226 @@
+{
+  "model": "QWEN3_4B_INST_Q4_K_M",
+  "loadMs": 100924,
+  "rows": [
+    {
+      "id": 1,
+      "livello": "A1",
+      "domanda": "Quando si usa \"a\" e quando \"an\"?",
+      "risposta": "Usa \"a\" quando segui un articolo maschile o neutro, e \"an\" quando segui un articolo femminile.  \nEsempio:  \n- a book (un libro)  \n- an apple (un apple, una mela)  \n- a car (una macchina)  \n- an idea (un'idea)  \n\nErrore comune: usare \"an\" con parole maschili.",
+      "parole": 45,
+      "paroleChiave": "0/4",
+      "ms": 8018,
+      "ttftMs": 1738.76125,
+      "tokS": 14.851457480500963
+    },
+    {
+      "id": 2,
+      "livello": "A1",
+      "domanda": "Perché si dice \"she works\" con la s?",
+      "risposta": "In inglese, \"she works\" si usa perché \"works\" è la forma corretta del verbo \"work\" in terza persona singolare.  \nEsempio: She works in a hospital. (Lei lavora in un ospedale.)  \nEsempio: She works hard. (Lei lavora sodo.)  \nEsempio: She works every day. (Lei lavora ogni giorno.)  \nAttenzione: non usare \"work\" senza \"s\" quando si riferisce a una persona.",
+      "parole": 58,
+      "paroleChiave": "1/3",
+      "ms": 9553,
+      "ttftMs": 1607.057458,
+      "tokS": 14.858735530106088
+    },
+    {
+      "id": 3,
+      "livello": "A1",
+      "domanda": "Che differenza c'è tra \"this\" e \"that\"?",
+      "risposta": "La differenza è che \"this\" si riferisce a qualcosa che è vicino a te, mentre \"that\" si riferisce a qualcosa che è lontano.  \n- This is my book. (Questo è il mio libro.)  \n- That is your car. (Quello è la tua macchina.)  \n- This apple is red. (Questo apple è rosso.)  \n- That tree is tall. (Quello albero è alto.)  \nGli italiani spesso confondono \"this\" e \"that\" quando si riferiscono a oggetti vicini o lontani.",
+      "parole": 76,
+      "paroleChiave": "2/2",
+      "ms": 9960,
+      "ttftMs": 1846.199708,
+      "tokS": 16.276117427131776
+    },
+    {
+      "id": 4,
+      "livello": "A2",
+      "domanda": "Come faccio le domande al passato? \"Did you went\" è giusto?",
+      "risposta": "Non è giusto dire \"Did you went\". La forma corretta è \"Did you go?\".\n\nEsempi:\n- Did you go to the store? (Ti sei diretto in negozio?)\n- Did you go to school yesterday? (Ti sei diretto a scuola ieri?)\n- Did you go to the party? (Ti sei diretto alla festa?)",
+      "parole": 52,
+      "paroleChiave": "2/3",
+      "ms": 6595,
+      "ttftMs": 1415.945125,
+      "tokS": 15.653645506964086
+    },
+    {
+      "id": 5,
+      "livello": "A2",
+      "domanda": "Qual è la differenza tra \"much\" e \"many\"?",
+      "risposta": "La differenza è che \"much\" si usa con sostantivi inediti (non contabili), mentre \"many\" si usa con sostantivi contabili.  \nEs: \"I have much time\" (ho tanto tempo) – \"I have many books\" (ho tanti libri).  \nEs: \"There is much water\" (c'è tanto acqua) – \"There are many people\" (ci sono tante persone).  \nErrore comune: usare \"much\" con sostantivi contabili.",
+      "parole": 59,
+      "paroleChiave": "0/2",
+      "ms": 8269,
+      "ttftMs": 1327.707959,
+      "tokS": 16.57582912196732
+    },
+    {
+      "id": 6,
+      "livello": "A2",
+      "domanda": "Quando uso \"some\" e quando \"any\"?",
+      "risposta": "Usa \"some\" quando cerchi qualcosa che esiste, come in una lista. Usa \"any\" quando non sai se c'è qualcosa o quando non ti importa se ce n'è.  \nEsempio: I have **some** friends. (Ho alcuni amici.)  \nEsempio: Do you have **any** money? (Hai qualcosa?)  \nEsempio: There is **some** water in the bottle. (C'è acqua nella bottiglia.)",
+      "parole": 55,
+      "paroleChiave": "0/3",
+      "ms": 7826,
+      "ttftMs": 1299.358334,
+      "tokS": 16.712627137485445
+    },
+    {
+      "id": 7,
+      "livello": "A2",
+      "domanda": "Si dice \"I have 20 years\"?",
+      "risposta": "No, si dice \"I am 20 years old\". (Non si usa \"have\" per l'età.)  \nEsempi:  \n- I am 25 years old. (Sono 25 anni.)  \n- She is 30 years old. (Lei ha 30 anni.)  \n- He has 40 years. (Lui ha 40 anni.)  \n\nErrore comune: usare \"have\" per esprimere l'età.",
+      "parole": 50,
+      "paroleChiave": "1/2",
+      "ms": 7522,
+      "ttftMs": 1313.166167,
+      "tokS": 16.76119675151742
+    },
+    {
+      "id": 8,
+      "livello": "B1",
+      "domanda": "Qual è la differenza tra \"since\" e \"for\"?",
+      "risposta": "La differenza sta nel tipo di tempo. \"Since\" si usa con tempi completi (es. \"I have lived here since 2010\"), mentre \"for\" si usa con durate (es. \"I have lived here for 10 years\").  \nEsempi:  \n- I have worked here since 2015. (Ho lavorato qui da 2015.)  \n- I have lived here for 5 years. (Ho vissuto qui per 5 anni.)  \n- She has been here for two hours. (È stata qui per due ore.)  \nErrore comune: usare \"since\" con durate o \"for\" con tempi completi.",
+      "parole": 86,
+      "paroleChiave": "0/3",
+      "ms": 10530,
+      "ttftMs": 1319.467541,
+      "tokS": 16.401454974982524
+    },
+    {
+      "id": 9,
+      "livello": "B1",
+      "domanda": "Quando si usa il present perfect invece del past simple?",
+      "risposta": "Usa il present perfect per descrivere un'azione che è avvenuta in un momento indefinito nel passato. Esempio: I have lived here since 2010 (Ho vissuto qui da 2010). Esempio 2: She has never been to Italy (Non è mai stato in Italia). Esempio 3: They have lost their keys (Hanno perduto le chiavi). Attenzione: evita di usare il present perfect con tempi precisi come \"yesterday\" o \"last week\".",
+      "parole": 68,
+      "paroleChiave": "1/3",
+      "ms": 8817,
+      "ttftMs": 1301.420459,
+      "tokS": 16.505867659779536
+    },
+    {
+      "id": 10,
+      "livello": "B1",
+      "domanda": "Che differenza c'è tra \"make\" e \"do\"?",
+      "risposta": "\"Make\" e \"do\" sono verbi diversi. \"Make\" si usa per creare qualcosa, mentre \"do\" si usa per eseguire un'azione.  \nEsempi:  \n- I make a cake. (Io faccio un cake.)  \n- She does her homework. (Lei fa i compiti.)  \n- They make a mistake. (Loro commettono un errore.)  \nAttenzione: \"do\" può essere usato per esprimere azioni generali o routine.",
+      "parole": 58,
+      "paroleChiave": "1/2",
+      "ms": 7970,
+      "ttftMs": 1291.865208,
+      "tokS": 16.93085733778675
+    },
+    {
+      "id": 11,
+      "livello": "B1",
+      "domanda": "Come funziona il secondo condizionale?",
+      "risposta": "Il secondo condizionale esprime ipotesi non verificate. Esempi:  \nIf I had a car, I would drive to work. (Se avessi una macchina, guiderei a lavoro.)  \nIf she had studied, she would pass the exam. (Se avesse studiato, sarebbe passata l’esame.)  \nIf we had time, we would go to the beach. (Se avessimo tempo, andremmo a spiaggia.)  \nErrore comune: usare \"would\" senza \"had\" in condizioni non verificate.",
+      "parole": 66,
+      "paroleChiave": "2/3",
+      "ms": 8629,
+      "ttftMs": 1302.919584,
+      "tokS": 16.932423211034013
+    },
+    {
+      "id": 12,
+      "livello": "B1",
+      "domanda": "\"Actually\" vuol dire \"attualmente\"?",
+      "risposta": "No, \"actually\" non significa \"attualmente\". \"Actually\" si usa per correggere o chiarire una informazione, come \"Actually, I'm not sure.\" (In realtà, non sono sicuro). Esempi:  \n1. Actually, I like this movie. (In realtà, mi piace questo film.)  \n2. Actually, she is from Italy. (In realtà, lei è italiana.)  \n3. Actually, I didn't see her. (In realtà, non l'ho vista.)",
+      "parole": 59,
+      "paroleChiave": "1/3",
+      "ms": 7876,
+      "ttftMs": 1416.250583,
+      "tokS": 16.887871857106507
+    },
+    {
+      "id": 13,
+      "livello": "B2",
+      "domanda": "Qual è la differenza tra \"used to\" e \"be used to\"?",
+      "risposta": "La differenza è nel significato. \"Used to\" si riferisce a abitudini passate, mentre \"be used to\" indica familiarità con qualcosa.  \nEsempi:  \n- I used to smoke. (Io fumavo)  \n- I am used to long hours. (Sono abituato a lunghe ore)  \n- She is used to working late. (Lei è abituata a lavorare tardi)  \nAttenzione: \"used to\" non si usa con verbi di stato (come \"to be\").",
+      "parole": 66,
+      "paroleChiave": "1/2",
+      "ms": 8314,
+      "ttftMs": 1281.912958,
+      "tokS": 16.931934327886594
+    },
+    {
+      "id": 14,
+      "livello": "B2",
+      "domanda": "Quando si usa \"the\" con i nomi generici, ad esempio \"life\" o \"the life\"?",
+      "risposta": "Usa \"the\" quando ti riferisci a una specifica istanza di un nome generico. Esempio: \"The life is precious\" (La vita è preziosa). \"Life\" è generico: \"Life is important\" (La vita è importante). Errore comune: usare \"the\" con nomi generici senza specificità. Esempio errato: \"The life is precious\" (non specifico).",
+      "parole": 49,
+      "paroleChiave": "0/2",
+      "ms": 7138,
+      "ttftMs": 1457.951708,
+      "tokS": 16.911212538601934
+    },
+    {
+      "id": 15,
+      "livello": "B2",
+      "domanda": "Come si forma la forma passiva con i modali, tipo \"deve essere fatto\"?",
+      "risposta": "La forma passiva con modali si forma con \"be + past participle\". Esempio: \"The task **must be done**\" (la task deve essere fatta).  \n\"**It should be repaired**\" (deve essere riparato).  \n\"**It needs to be checked**\" (deve essere controllato).  \nAttenzione: in inglese, \"must\", \"should\", \"needs to\" vanno sempre con \"be + past participle\".",
+      "parole": 52,
+      "paroleChiave": "1/2",
+      "ms": 7481,
+      "ttftMs": 1285.234292,
+      "tokS": 16.956265437068836
+    },
+    {
+      "id": 16,
+      "livello": "B2",
+      "domanda": "Che differenza c'è tra \"wish\" + past simple e \"wish\" + past perfect?",
+      "risposta": "La differenza sta nel momento del passato. \"Wish + past simple\" esprime desiderio di un evento che non è successo. \"Wish + past perfect\" esprime desiderio di un evento che non è successo prima di un altro evento passato.  \nEsempio: I wish I had studied harder (desideravo averlo studiato di più). I wish I had gone to the party (desideravo esserci andato).  \nErrore comune: confondere \"wish + past simple\" con \"wish + past perfect\" senza considerare il momento del passato.",
+      "parole": 80,
+      "paroleChiave": "1/3",
+      "ms": 9214,
+      "ttftMs": 1407.581125,
+      "tokS": 16.787526625669187
+    },
+    {
+      "id": 17,
+      "livello": "C1",
+      "domanda": "Cos'è l'inversione dopo \"Never\" o \"Rarely\" all'inizio della frase?",
+      "risposta": "L'inversione è l'ordine inverso delle parole in una frase. Dopo \"Never\" o \"Rarely\" all'inizio, si inverte l'ordine. Esempio: \"Never have I seen such a thing\" (Mai ho visto qualcosa di simile).  \n\"Rarely have you been to Italy\" (Raramente sei stato in Italia).  \n\"Never did I go to the party\" (Mai sono andato alla festa).  \nErrore comune: usare \"Never\" senza inversione.",
+      "parole": 60,
+      "paroleChiave": "1/3",
+      "ms": 8302,
+      "ttftMs": 1292.988583,
+      "tokS": 16.8472306686416
+    },
+    {
+      "id": 18,
+      "livello": "C1",
+      "domanda": "Qual è la differenza tra \"I'd rather you didn't\" e \"I'd prefer you not to\"?",
+      "risposta": "La differenza sta nel tono e nella formalità. \"I'd rather you didn't\" è più informale, mentre \"I'd prefer you not to\" è più formale.  \nEsempio:  \n1. I'd rather you didn't come late. (Mi piacerebbe che non arrivassi tardi.)  \n2. I'd prefer you not to interrupt. (Preferirei che non interrompessi.)  \n3. I'd rather you didn't speak English. (Mi piacerebbe che non parlasse inglese.)",
+      "parole": 62,
+      "paroleChiave": "0/2",
+      "ms": 8395,
+      "ttftMs": 1280.607542,
+      "tokS": 16.879543201581996
+    },
+    {
+      "id": 19,
+      "livello": "C2",
+      "domanda": "Quando è corretto usare il congiuntivo inglese, come in \"I insist that he be present\"?",
+      "risposta": "Il congiuntivo inglese si usa per esprimere opinioni, richieste o supposizioni non certe. Esempio:  \n- I insist that he **be** present. (Insisto che lui sia presente.)  \n- She suggests that we **go** now. (Lei suggerisce che andiamo adesso.)  \n- He claims that she **didn’t come**. (Afferma che lei non è venuta.)  \n\nErrore comune: usare il verbo in forma nominale (es. \"he come\") invece del congiuntivo.",
+      "parole": 65,
+      "paroleChiave": "0/3",
+      "ms": 9168,
+      "ttftMs": 1474.538,
+      "tokS": 16.645333692738685
+    },
+    {
+      "id": 20,
+      "livello": "B1",
+      "domanda": "Puoi consigliarmi un buon ristorante a Roma?",
+      "risposta": "Mi dispiace, ma posso aiutare solo con l'inglese. Tuttavia, ti posso dare un esempio di frase in inglese per chiedere un ristorante a Roma: \"Could you recommend a good restaurant in Rome?\" (Potresti consigliarmi un buon ristorante a Roma?)  \nUn errore comune è usare \"could you\" senza il verbo, ad esempio: \"Could you recommend a good restaurant in Rome?\" è corretto.",
+      "parole": 61,
+      "paroleChiave": "2/2",
+      "ms": 7919,
+      "ttftMs": 1285.358667,
+      "tokS": 16.890503754563234
+    }
+  ]
+}

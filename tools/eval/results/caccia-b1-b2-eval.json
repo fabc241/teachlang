@@ -1,0 +1,1036 @@
+[
+  {
+    "caso": {
+      "id": 101,
+      "livello": "B1",
+      "testo": "Have you ever ate sushi? I haven't finished it already. I've arrived two days ago. We've lived here for 2015.",
+      "errori": [
+        {
+          "originale": "Have you ever ate sushi",
+          "deve": [
+            "ever eaten sushi"
+          ]
+        },
+        {
+          "originale": "I haven't finished it already",
+          "deve": [
+            "it yet"
+          ]
+        },
+        {
+          "originale": "I've arrived two days ago",
+          "deve": [
+            "I arrived",
+            "I arrived two"
+          ]
+        },
+        {
+          "originale": "We've lived here for 2015",
+          "deve": [
+            "here since 2015"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Have you ever eaten sushi? I haven't finished it already. I've arrived two days ago. We've lived here for 2015.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 2169,
+    "msSpiegazioni": 0,
+    "token": 38,
+    "correzione": {
+      "voto": 5,
+      "errori": [
+        {
+          "originale": "ate",
+          "corretto": "eaten",
+          "inizio": 14,
+          "fine": 17,
+          "prima": "you ever ",
+          "dopo": "sushi",
+          "spiegazione": "Dopo have, has, had il verbo va al participio passato: I have eaten, she has seen, the train had left.",
+          "schedaId": "b1-present-perfect",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "already",
+          "corretto": "yet",
+          "inizio": 47,
+          "fine": 54,
+          "prima": "finished it ",
+          "dopo": "",
+          "spiegazione": "Nelle frasi negative e nelle domande si usa yet, alla fine: I haven't finished it yet. Already va nelle frasi affermative: I've already finished.",
+          "schedaId": "b1-just-already-yet",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "I've arrived",
+          "corretto": "I arrived",
+          "inizio": 56,
+          "fine": 68,
+          "prima": "",
+          "dopo": "two",
+          "spiegazione": "Con ago, yesterday, last week… (un momento finito del passato) si usa il past simple, non il present perfect: I arrived two days ago.",
+          "schedaId": "b1-present-perfect",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "for",
+          "corretto": "since",
+          "inizio": 100,
+          "fine": 103,
+          "prima": "lived here ",
+          "dopo": "2015",
+          "spiegazione": "Since si usa con un momento preciso (since 2015, since Monday); for con una durata (for an hour, for two years).",
+          "schedaId": "b1-since-for",
+          "fonte": "regola",
+          "soloRegola": true
+        }
+      ],
+      "testoCorretto": "Have you ever eaten sushi? I haven't finished it yet. I arrived two days ago. We've lived here since 2015.",
+      "consiglio": "Da ripassare: Present perfect o past simple?; Just, already, yet; Since e for (da quanto tempo). Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "b1-present-perfect",
+        "b1-just-already-yet",
+        "b1-since-for"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 102,
+      "livello": "B1",
+      "testo": "We was watching a film. When we arrived, the train has left. I fell asleep while the film. At midnight I was sleep.",
+      "errori": [
+        {
+          "originale": "We was watching a film",
+          "deve": [
+            "We were watching"
+          ]
+        },
+        {
+          "originale": "When we arrived, the train has left",
+          "deve": [
+            "train had left"
+          ]
+        },
+        {
+          "originale": "I fell asleep while the film",
+          "deve": [
+            "asleep during the"
+          ]
+        },
+        {
+          "originale": "At midnight I was sleep",
+          "deve": [
+            "was sleeping",
+            "was asleep"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"We were watching a film. When we arrived, the train had left. I fell asleep while the film was on. At midnight I was asleep.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 1037,
+    "msSpiegazioni": 0,
+    "token": 37,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "was",
+          "corretto": "were",
+          "inizio": 3,
+          "fine": 6,
+          "prima": "We ",
+          "dopo": "watching",
+          "spiegazione": "Con un soggetto plurale il verbo è \"are\" (o \"were\"): people are, the keys are, they are.",
+          "schedaId": "a1-to-be",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "has",
+          "corretto": "had",
+          "inizio": 51,
+          "fine": 54,
+          "prima": "the train ",
+          "dopo": "left",
+          "spiegazione": "Per un'azione successa prima di un'altra nel passato si usa il past perfect, had + participio: When we arrived, the train had left.",
+          "schedaId": "b1-past-perfect",
+          "fonte": "regola"
+        },
+        {
+          "originale": "while the film",
+          "corretto": "during the film",
+          "inizio": 75,
+          "fine": 89,
+          "prima": "fell asleep ",
+          "dopo": "",
+          "spiegazione": "While è seguito da una frase con il verbo (while I was watching the film); davanti a un nome si usa during: during the film.",
+          "schedaId": "b1-past-continuous",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "sleep",
+          "corretto": "asleep",
+          "inizio": 109,
+          "fine": 114,
+          "prima": "I was ",
+          "dopo": "",
+          "spiegazione": "Sleep è un verbo: si dice I was asleep (ero addormentato) oppure I was sleeping (stavo dormendo).",
+          "schedaId": "b1-past-continuous",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "We were watching a film. When we arrived, the train had left. I fell asleep during the film. At midnight I was asleep.",
+      "consiglio": "Da ripassare: Il past continuous: stavo facendo; Il verbo essere (to be); Il past perfect: era già successo. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "b1-past-continuous",
+        "a1-to-be",
+        "b1-past-perfect"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 103,
+      "livello": "B1",
+      "testo": "It mights rain later. If I see him, I would tell him. If I have more time, I would read more. She shoulds see a doctor.",
+      "errori": [
+        {
+          "originale": "It mights rain later",
+          "deve": [
+            "It might rain"
+          ]
+        },
+        {
+          "originale": "If I see him, I would tell him",
+          "deve": [
+            "I will tell",
+            "I'll tell",
+            "If I saw him"
+          ]
+        },
+        {
+          "originale": "If I have more time, I would read more",
+          "deve": [
+            "I had more",
+            "I will read",
+            "I'll read"
+          ]
+        },
+        {
+          "originale": "She shoulds see a doctor",
+          "deve": [
+            "She should see"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"It might rain later. If I see him, I would tell him. If I have more time, I would read more. She should see a doctor.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 1071,
+    "msSpiegazioni": 0,
+    "token": 39,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "mights",
+          "corretto": "might",
+          "inizio": 3,
+          "fine": 9,
+          "prima": "It ",
+          "dopo": "rain",
+          "spiegazione": "Can, must, should, might… non prendono mai la -s, neanche con he, she, it: she should see a doctor, it might rain.",
+          "schedaId": "a2-modali",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "would",
+          "corretto": "will",
+          "inizio": 38,
+          "fine": 43,
+          "prima": "him, I ",
+          "dopo": "tell",
+          "spiegazione": "Con if + presente, nell'altra parte si usa will: If I see him, I will tell him. Con would, dopo if serve il passato: If I saw him, I would tell him.",
+          "schedaId": "b1-condizionali",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "would",
+          "corretto": "will",
+          "inizio": 77,
+          "fine": 82,
+          "prima": "time, I ",
+          "dopo": "read",
+          "spiegazione": "Con if + presente, nell'altra parte si usa will: If I see him, I will tell him. Con would, dopo if serve il passato: If I saw him, I would tell him.",
+          "schedaId": "b1-condizionali",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "shoulds",
+          "corretto": "should",
+          "inizio": 98,
+          "fine": 105,
+          "prima": "She ",
+          "dopo": "see",
+          "spiegazione": "Can, must, should, might… non prendono mai la -s, neanche con he, she, it: she should see a doctor, it might rain.",
+          "schedaId": "a2-modali",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "It might rain later. If I see him, I will tell him. If I have more time, I will read more. She should see a doctor.",
+      "consiglio": "Da ripassare: Can, must e have to; Le frasi con if (primo e secondo condizionale). Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a2-modali",
+        "b1-condizionali"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 104,
+      "livello": "B1",
+      "testo": "The castle was build in 1500. This book was written from Dante. The man which lives here is a doctor. That's the woman who car was stolen.",
+      "errori": [
+        {
+          "originale": "The castle was build in 1500",
+          "deve": [
+            "was built in"
+          ]
+        },
+        {
+          "originale": "This book was written from Dante",
+          "deve": [
+            "written by Dante"
+          ]
+        },
+        {
+          "originale": "The man which lives here is a doctor",
+          "deve": [
+            "man who lives"
+          ]
+        },
+        {
+          "originale": "That's the woman who car was stolen",
+          "deve": [
+            "woman whose car"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"The castle was built in 1500. This book was written from Dante. The man who lives here is a doctor. That's the woman whose car was stolen.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 1145,
+    "msSpiegazioni": 0,
+    "token": 43,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "build",
+          "corretto": "built",
+          "inizio": 15,
+          "fine": 20,
+          "prima": "castle was ",
+          "dopo": "in",
+          "spiegazione": "Al passivo (be + participio) il verbo va al participio passato: it is said, it was built, the bike was stolen.",
+          "schedaId": "b1-passivo",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "from",
+          "corretto": "by",
+          "inizio": 52,
+          "fine": 56,
+          "prima": "was written ",
+          "dopo": "Dante",
+          "spiegazione": "Al passivo, chi fa l'azione si introduce con by: written by Dante, painted by Leonardo.",
+          "schedaId": "b1-passivo",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "which",
+          "corretto": "who",
+          "inizio": 72,
+          "fine": 77,
+          "prima": "The man ",
+          "dopo": "lives",
+          "spiegazione": "Per le persone si usa who (the man who lives here); which si usa per le cose (the book which I read).",
+          "schedaId": "b1-relative",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "who",
+          "corretto": "whose",
+          "inizio": 119,
+          "fine": 122,
+          "prima": "the woman ",
+          "dopo": "car",
+          "spiegazione": "Whose vuol dire «il cui, la cui»: that's the woman whose car was stolen.",
+          "schedaId": "b1-relative",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "The castle was built in 1500. This book was written by Dante. The man who lives here is a doctor. That's the woman whose car was stolen.",
+      "consiglio": "Da ripassare: Il passivo; Who, which, that (frasi relative). Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "b1-passivo",
+        "b1-relative"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 105,
+      "livello": "B1",
+      "testo": "She said me that she was busy. I enjoy swim in the sea. I did a big mistake. My parents live in Naples: my aunt, my uncle and my cousins.",
+      "errori": [
+        {
+          "originale": "She said me that she was busy",
+          "deve": [
+            "She told me",
+            "said to me"
+          ]
+        },
+        {
+          "originale": "I enjoy swim in the sea",
+          "deve": [
+            "enjoy swimming in"
+          ]
+        },
+        {
+          "originale": "I did a big mistake",
+          "deve": [
+            "I made a"
+          ]
+        },
+        {
+          "originale": "My parents live in Naples: my aunt, my uncle and my cousins",
+          "deve": [
+            "My relatives live"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"She said to me that she was busy. I enjoy swimming in the sea. I made a big mistake. My parents live in Naples: my aunt, my uncle and my cousins.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 3,
+    "correttiGiusti": 3,
+    "mancati": [
+      "My parents live in Naples: my aunt, my uncle and my cousins"
+    ],
+    "inPiu": [],
+    "ms": 1154,
+    "msSpiegazioni": 0,
+    "token": 44,
+    "correzione": {
+      "voto": 7,
+      "errori": [
+        {
+          "originale": "me",
+          "corretto": "to me",
+          "inizio": 9,
+          "fine": 11,
+          "prima": "She said ",
+          "dopo": "that",
+          "spiegazione": "Tell vuole subito la persona (she told me that…); say no: si dice she said that… oppure she said to me.",
+          "schedaId": "b1-discorso-indiretto",
+          "fonte": "regola"
+        },
+        {
+          "originale": "swim",
+          "corretto": "swimming",
+          "inizio": 39,
+          "fine": 43,
+          "prima": "I enjoy ",
+          "dopo": "in",
+          "spiegazione": "Dopo enjoy, avoid, finish, mind il verbo va in -ing: I enjoy swimming, she avoided answering.",
+          "schedaId": "b1-gerundio-infinito",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "did",
+          "corretto": "made",
+          "inizio": 58,
+          "fine": 61,
+          "prima": "I ",
+          "dopo": "a",
+          "spiegazione": "Fare un errore si dice make a mistake (anche make a decision); do si usa per compiti e attività: do homework, do the shopping.",
+          "schedaId": "b1-make-do",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "She said to me that she was busy. I enjoy swimming in the sea. I made a big mistake. My parents live in Naples: my aunt, my uncle and my cousins.",
+      "consiglio": "Da ripassare: Il discorso indiretto: ha detto che…; Doing o to do? Verbo + -ing o to; Make o do?. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "b1-discorso-indiretto",
+        "b1-gerundio-infinito",
+        "b1-make-do"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 106,
+      "livello": "B2",
+      "testo": "I use to play tennis when I was young. I'm not used to get up early. I've been waiting here since an hour. This bag belong to my sister.",
+      "errori": [
+        {
+          "originale": "I use to play tennis when I was young",
+          "deve": [
+            "I used to"
+          ]
+        },
+        {
+          "originale": "I'm not used to get up early",
+          "deve": [
+            "to getting up"
+          ]
+        },
+        {
+          "originale": "I've been waiting here since an hour",
+          "deve": [
+            "here for an"
+          ]
+        },
+        {
+          "originale": "This bag belong to my sister",
+          "deve": [
+            "bag belongs to"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"I used to play tennis when I was young. I'm not used to get up early. I've been waiting here since an hour. This bag belongs to my sister.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 1121,
+    "msSpiegazioni": 0,
+    "token": 42,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "use",
+          "corretto": "used",
+          "inizio": 2,
+          "fine": 5,
+          "prima": "I ",
+          "dopo": "to",
+          "spiegazione": "Per un'abitudine del passato si usa used to + verbo: I used to play tennis. Per un'abitudine di oggi si usa usually: I usually play tennis.",
+          "schedaId": "b2-used-to",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "get",
+          "corretto": "getting",
+          "inizio": 55,
+          "fine": 58,
+          "prima": "used to ",
+          "dopo": "up",
+          "spiegazione": "Be used to e get used to (essere abituato, abituarsi) vogliono il verbo in -ing: I'm not used to getting up early.",
+          "schedaId": "b2-used-to",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "since",
+          "corretto": "for",
+          "inizio": 92,
+          "fine": 97,
+          "prima": "waiting here ",
+          "dopo": "an",
+          "spiegazione": "Since si usa con un momento preciso (since 2015, since Monday); for con una durata (for an hour, for two years).",
+          "schedaId": "b1-since-for",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "belong",
+          "corretto": "belongs",
+          "inizio": 116,
+          "fine": 122,
+          "prima": "This bag ",
+          "dopo": "to",
+          "spiegazione": "Al presente, con he, she, it (e con un nome singolare) il verbo prende la -s: she works, he goes, it has.",
+          "schedaId": "a2-present-simple",
+          "fonte": "regola"
+        }
+      ],
+      "testoCorretto": "I used to play tennis when I was young. I'm not used to getting up early. I've been waiting here for an hour. This bag belongs to my sister.",
+      "consiglio": "Da ripassare: Used to, be used to, get used to; Since e for (da quanto tempo); Il present simple. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "b2-used-to",
+        "b1-since-for",
+        "a2-present-simple"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 107,
+      "livello": "B2",
+      "testo": "If I had seen him, I would have tell him. I wish I have more time. You should have call me. Hurry up, unless we'll miss the bus.",
+      "errori": [
+        {
+          "originale": "If I had seen him, I would have tell him",
+          "deve": [
+            "have told him"
+          ]
+        },
+        {
+          "originale": "I wish I have more time",
+          "deve": [
+            "I had more"
+          ]
+        },
+        {
+          "originale": "You should have call me",
+          "deve": [
+            "have called me"
+          ]
+        },
+        {
+          "originale": "Hurry up, unless we'll miss the bus",
+          "deve": [
+            "up, otherwise we'll",
+            "up, or we",
+            "up or we"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"If I had seen him, I would have told him. I wish I had more time. You should have called me. Hurry up, unless we'll miss the bus.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 1139,
+    "msSpiegazioni": 0,
+    "token": 43,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "tell",
+          "corretto": "told",
+          "inizio": 32,
+          "fine": 36,
+          "prima": "would have ",
+          "dopo": "him",
+          "spiegazione": "Dopo would have, should have, could have, will have… il verbo va al participio passato: I would have told him, you should have called me.",
+          "schedaId": "b2-modali-passato",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "have",
+          "corretto": "had",
+          "inizio": 51,
+          "fine": 55,
+          "prima": "wish I ",
+          "dopo": "more",
+          "spiegazione": "Dopo wish, per un desiderio sul presente, il verbo va al passato: I wish I had more time, I wish I could swim, I wish I were taller.",
+          "schedaId": "b2-wish",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "call",
+          "corretto": "called",
+          "inizio": 83,
+          "fine": 87,
+          "prima": "should have ",
+          "dopo": "me",
+          "spiegazione": "Dopo would have, should have, could have, will have… il verbo va al participio passato: I would have told him, you should have called me.",
+          "schedaId": "b2-modali-passato",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "unless",
+          "corretto": "otherwise",
+          "inizio": 102,
+          "fine": 108,
+          "prima": "Hurry up, ",
+          "dopo": "we'll",
+          "spiegazione": "Unless vuol dire «a meno che» (I'll come unless it rains). Per dire «altrimenti» si usa otherwise o or: Hurry up, otherwise we'll miss the bus.",
+          "schedaId": "b2-unless-in-case",
+          "fonte": "regola",
+          "soloRegola": true
+        }
+      ],
+      "testoCorretto": "If I had seen him, I would have told him. I wish I had more time. You should have called me. Hurry up, otherwise we'll miss the bus.",
+      "consiglio": "Da ripassare: Should have, must have, could have; Wish e if only; Unless, as long as, in case. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "b2-modali-passato",
+        "b2-wish",
+        "b2-unless-in-case"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 108,
+      "livello": "B2",
+      "testo": "This time tomorrow I'll be lie on the beach. By Friday I'll have finish the report. I had my car repair yesterday. I'm looking forward to see you.",
+      "errori": [
+        {
+          "originale": "This time tomorrow I'll be lie on the beach",
+          "deve": [
+            "be lying on"
+          ]
+        },
+        {
+          "originale": "By Friday I'll have finish the report",
+          "deve": [
+            "have finished the"
+          ]
+        },
+        {
+          "originale": "I had my car repair yesterday",
+          "deve": [
+            "car repaired yesterday"
+          ]
+        },
+        {
+          "originale": "I'm looking forward to see you",
+          "deve": [
+            "to seeing you"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"This time tomorrow I'll be lying on the beach. By Friday I'll have finished the report. I had my car repaired yesterday. I'm looking forward to seeing you.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 1121,
+    "msSpiegazioni": 0,
+    "token": 42,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "lie",
+          "corretto": "lying",
+          "inizio": 27,
+          "fine": 30,
+          "prima": "I'll be ",
+          "dopo": "on",
+          "spiegazione": "Dopo be (will be, I'll be…), per un'azione in corso il verbo va in -ing: This time tomorrow I'll be lying on the beach.",
+          "schedaId": "b2-futuro-continuo-perfetto",
+          "fonte": "regola"
+        },
+        {
+          "originale": "finish",
+          "corretto": "finished",
+          "inizio": 65,
+          "fine": 71,
+          "prima": "I'll have ",
+          "dopo": "the",
+          "spiegazione": "Dopo would have, should have, could have, will have… il verbo va al participio passato: I would have told him, you should have called me.",
+          "schedaId": "b2-modali-passato",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "repair",
+          "corretto": "repaired",
+          "inizio": 97,
+          "fine": 103,
+          "prima": "my car ",
+          "dopo": "yesterday",
+          "spiegazione": "Quando un lavoro lo fa un'altra persona per te: have + cosa + participio passato: I had my car repaired, she has her house painted.",
+          "schedaId": "b2-causativo",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "see",
+          "corretto": "seeing",
+          "inizio": 138,
+          "fine": 141,
+          "prima": "forward to ",
+          "dopo": "you",
+          "spiegazione": "Dopo look forward to il verbo va in -ing (qui to è una preposizione): I'm looking forward to seeing you.",
+          "schedaId": "b1-gerundio-infinito",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "This time tomorrow I'll be lying on the beach. By Friday I'll have finished the report. I had my car repaired yesterday. I'm looking forward to seeing you.",
+      "consiglio": "Da ripassare: Will be doing, will have done; Should have, must have, could have; Have something done: farsi fare una cosa. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "b2-futuro-continuo-perfetto",
+        "b2-modali-passato",
+        "b2-causativo"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 109,
+      "livello": "B2",
+      "testo": "Although the rain, we went out. It is say that he is very rich. They accused him for lying. My father, that is a doctor, works in Rome.",
+      "errori": [
+        {
+          "originale": "Although the rain, we went out",
+          "deve": [
+            "Despite the",
+            "In spite of the"
+          ]
+        },
+        {
+          "originale": "It is say that he is very rich",
+          "deve": [
+            "is said that"
+          ]
+        },
+        {
+          "originale": "They accused him for lying",
+          "deve": [
+            "him of lying"
+          ]
+        },
+        {
+          "originale": "My father, that is a doctor, works in Rome",
+          "deve": [
+            "father, who is"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Although the rain, we went out. It is said that he is very rich. They accused him for lying. My father, who is a doctor, works in Rome.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 1126,
+    "msSpiegazioni": 0,
+    "token": 42,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "Although the rain",
+          "corretto": "Despite the rain",
+          "inizio": 0,
+          "fine": 17,
+          "prima": "",
+          "dopo": "we",
+          "spiegazione": "Although è seguito da una frase con il verbo (although it was raining); davanti a un nome si usa despite: despite the rain.",
+          "schedaId": "b2-despite",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "say",
+          "corretto": "said",
+          "inizio": 38,
+          "fine": 41,
+          "prima": "It is ",
+          "dopo": "that",
+          "spiegazione": "Al passivo (be + participio) il verbo va al participio passato: it is said, it was built, the bike was stolen.",
+          "schedaId": "b1-passivo",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "for",
+          "corretto": "of",
+          "inizio": 81,
+          "fine": 84,
+          "prima": "accused him ",
+          "dopo": "lying",
+          "spiegazione": "Si dice accuse someone of something: They accused him of lying (lo hanno accusato di mentire).",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "that",
+          "corretto": "who",
+          "inizio": 103,
+          "fine": 107,
+          "prima": "My father, ",
+          "dopo": "is",
+          "spiegazione": "Tra due virgole (un'informazione in più) non si usa that: si usa who per le persone e which per le cose. My father, who is a doctor, works in Rome.",
+          "schedaId": "b2-relative-non-definenti",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "Despite the rain, we went out. It is said that he is very rich. They accused him of lying. My father, who is a doctor, works in Rome.",
+      "consiglio": "Da ripassare: Despite, in spite of, although; Il passivo; Le relative con la virgola. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "b2-despite",
+        "b1-passivo",
+        "b2-relative-non-definenti"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 110,
+      "livello": "B2",
+      "testo": "I wonder that she's coming. You're Italian, isn't you? It was so a good film. This coffee is very hot to drink.",
+      "errori": [
+        {
+          "originale": "I wonder that she's coming",
+          "deve": [
+            "wonder if she's",
+            "wonder whether she"
+          ]
+        },
+        {
+          "originale": "You're Italian, isn't you",
+          "deve": [
+            "Italian, aren't you"
+          ]
+        },
+        {
+          "originale": "It was so a good film",
+          "deve": [
+            "was such a"
+          ]
+        },
+        {
+          "originale": "This coffee is very hot to drink",
+          "deve": [
+            "is too hot"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"I wonder if she's coming. You're Italian, aren't you? It was so good a film. This coffee is very hot to drink.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 3,
+    "correttiGiusti": 3,
+    "mancati": [
+      "This coffee is very hot to drink"
+    ],
+    "inPiu": [],
+    "ms": 1061,
+    "msSpiegazioni": 0,
+    "token": 37,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "that",
+          "corretto": "if",
+          "inizio": 9,
+          "fine": 13,
+          "prima": "I wonder ",
+          "dopo": "she's",
+          "spiegazione": "Dopo wonder (e nelle domande indirette con sì o no) si usa if o whether: I wonder if she's coming.",
+          "schedaId": "b2-domande-indirette",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "isn't",
+          "corretto": "aren't",
+          "inizio": 44,
+          "fine": 49,
+          "prima": "You're Italian, ",
+          "dopo": "you",
+          "spiegazione": "Nella domandina finale (question tag) il verbo va d'accordo con il soggetto: You're Italian, aren't you? She's Italian, isn't she?",
+          "schedaId": "b2-question-tags",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "so a good",
+          "corretto": "such a good",
+          "inizio": 62,
+          "fine": 71,
+          "prima": "It was ",
+          "dopo": "film",
+          "spiegazione": "Davanti a un nome si usa such (a): such a good film; so va da solo con l'aggettivo: the film was so good.",
+          "schedaId": "b2-so-such",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "I wonder if she's coming. You're Italian, aren't you? It was such a good film. This coffee is very hot to drink.",
+      "consiglio": "Da ripassare: Could you tell me…? Le domande indirette; …, isn't it? Le question tags; So, such, too, enough. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "b2-domande-indirette",
+        "b2-question-tags",
+        "b2-so-such"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  }
+]

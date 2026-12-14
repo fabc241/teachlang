@@ -1,0 +1,1413 @@
+[
+  {
+    "caso": {
+      "id": 1,
+      "livello": "A1",
+      "testo": "Hello! My name is Giulia and I have 25 years. I am italian, I am from Rome. I am a student.",
+      "errori": [
+        {
+          "originale": "I have 25 years",
+          "deve": [
+            "am 25",
+            "i'm 25"
+          ]
+        },
+        {
+          "originale": "italian",
+          "deve": [
+            "Italian"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Hello! My name is Giulia and I am 25 years old. I am Italian, I am from Rome. I am a student.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 7,
+      "errori": [
+        {
+          "originale": "I have 25 years",
+          "corretto": "I am 25 years old",
+          "inizio": 29,
+          "fine": 44,
+          "prima": "Giulia and ",
+          "dopo": "",
+          "spiegazione": "L'età si dice con il verbo essere: I am 25 (years old), non \"I have 25 years\".",
+          "schedaId": "a1-presentarsi",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "italian",
+          "corretto": "Italian",
+          "inizio": 51,
+          "fine": 58,
+          "prima": "I am ",
+          "dopo": "I",
+          "spiegazione": "In inglese nazionalità e lingue vogliono la maiuscola: Italian, English.",
+          "schedaId": "a1-nazionalita",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "Hello! My name is Giulia and I am 25 years old. I am Italian, I am from Rome. I am a student.",
+      "consiglio": "Da ripassare: Presentarsi: nome ed età; Paesi e nazionalità. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a1-presentarsi",
+        "a1-nazionalita"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 2,
+      "livello": "A1",
+      "testo": "Hi, I'm Marco. I am 30 years old. I'm from Milan, in Italy. I am a engineer and I work in a office.",
+      "errori": [
+        {
+          "originale": "a engineer",
+          "deve": [
+            "an engineer"
+          ]
+        },
+        {
+          "originale": "a office",
+          "deve": [
+            "an office"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Hi, I'm Marco. I am 30 years old. I'm from Milan, in Italy. I am an engineer and I work in an office.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 7,
+      "errori": [
+        {
+          "originale": "a",
+          "corretto": "an",
+          "inizio": 65,
+          "fine": 66,
+          "prima": "I am ",
+          "dopo": "engineer",
+          "spiegazione": "\"An\" si usa davanti a un suono vocalico (an apple, an hour), \"a\" davanti a un suono consonantico (a car, a university).",
+          "schedaId": "a1-articoli",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "a",
+          "corretto": "an",
+          "inizio": 90,
+          "fine": 91,
+          "prima": "work in ",
+          "dopo": "office",
+          "spiegazione": "\"An\" si usa davanti a un suono vocalico (an apple, an hour), \"a\" davanti a un suono consonantico (a car, a university).",
+          "schedaId": "a1-articoli",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "Hi, I'm Marco. I am 30 years old. I'm from Milan, in Italy. I am an engineer and I work in an office.",
+      "consiglio": "Da ripassare: Gli articoli: a, an, the. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a1-articoli"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 3,
+      "livello": "A1",
+      "testo": "This is my family. My father name is Paolo and my mother is called Anna. I have two brother and one sister. My sister is a nurse.",
+      "errori": [
+        {
+          "originale": "My father name",
+          "deve": [
+            "father's name",
+            "name of my father"
+          ]
+        },
+        {
+          "originale": "two brother",
+          "deve": [
+            "two brothers"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"This is my family. My father's name is Paolo and my mother is called Anna. I have two brothers and one sister. My sister is a nurse.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 8,
+      "errori": [
+        {
+          "originale": "father",
+          "corretto": "father's",
+          "inizio": 22,
+          "fine": 28,
+          "prima": "My ",
+          "dopo": "name",
+          "spiegazione": "Per dire \"di qualcuno\" si usa 's: my father's name (il nome di mio padre), Anna's car.",
+          "fonte": "regola"
+        },
+        {
+          "originale": "brother",
+          "corretto": "brothers",
+          "inizio": 84,
+          "fine": 91,
+          "prima": "have two ",
+          "dopo": "and",
+          "spiegazione": "Qui il nome va al plurale: two books, three brothers, many friends.",
+          "schedaId": "a1-plurale",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "This is my family. My father's name is Paolo and my mother is called Anna. I have two brothers and one sister. My sister is a nurse.",
+      "consiglio": "Da ripassare: Il plurale dei nomi. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a1-plurale"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 4,
+      "livello": "A1",
+      "testo": "My brother have a dog. The dog is very big and it's name is Max. He like to play in the park.",
+      "errori": [
+        {
+          "originale": "have",
+          "deve": [
+            "has"
+          ]
+        },
+        {
+          "originale": "it's name",
+          "deve": [
+            "its name"
+          ]
+        },
+        {
+          "originale": "He like",
+          "deve": [
+            "likes"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"My brother has a dog. The dog is very big and its name is Max. He likes to play in the park.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 3,
+    "correttiGiusti": 3,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "have",
+          "corretto": "has",
+          "inizio": 11,
+          "fine": 15,
+          "prima": "My brother ",
+          "dopo": "a",
+          "spiegazione": "Al presente, con he, she, it (e con un nome singolare) il verbo prende la -s: she works, he goes, it has.",
+          "schedaId": "a2-present-simple",
+          "fonte": "regola"
+        },
+        {
+          "originale": "it's",
+          "corretto": "its",
+          "inizio": 47,
+          "fine": 51,
+          "prima": "big and ",
+          "dopo": "name",
+          "spiegazione": "\"Its\" (senza apostrofo) è il possessivo di una cosa o di un animale; \"it's\" vuol dire \"it is\".",
+          "schedaId": "a1-possessivi",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "like",
+          "corretto": "likes",
+          "inizio": 68,
+          "fine": 72,
+          "prima": "He ",
+          "dopo": "to",
+          "spiegazione": "Al presente, con he, she, it (e con un nome singolare) il verbo prende la -s: she works, he goes, it has.",
+          "schedaId": "a2-present-simple",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "My brother has a dog. The dog is very big and its name is Max. He likes to play in the park.",
+      "consiglio": "Da ripassare: Il present simple; Aggettivi possessivi e famiglia. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a2-present-simple",
+        "a1-possessivi"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 5,
+      "livello": "A1",
+      "testo": "Hello, my name is Sara. I'm 22 years old and I'm from Naples. I'm a student at the university. I have a brother and a sister.",
+      "errori": []
+    },
+    "grezza": "{\"testoCorretto\":\"Hello, my name is Sara. I'm 22 years old and I'm from Naples. I'm a student at the university. I have a brother and a sister.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 0,
+    "correttiGiusti": 0,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 10,
+      "errori": [],
+      "testoCorretto": "Hello, my name is Sara. I'm 22 years old and I'm from Naples. I'm a student at the university. I have a brother and a sister.",
+      "consiglio": "Nessun errore: ottimo lavoro!",
+      "ripassare": [],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 6,
+      "livello": "A1",
+      "testo": "Marco is my friend. Her sister is a doctor and her name is Laura. Marco and her sister live in Turin.",
+      "errori": [
+        {
+          "originale": "Her sister is",
+          "deve": [
+            "His sister"
+          ]
+        },
+        {
+          "originale": "Marco and her sister",
+          "deve": [
+            "his sister"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Marco is my friend. Her sister is a doctor and her name is Laura. Marco and her sister live in Turin.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 1,
+    "correttiGiusti": 1,
+    "mancati": [
+      "Her sister is"
+    ],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 8,
+      "errori": [
+        {
+          "originale": "her",
+          "corretto": "his",
+          "inizio": 76,
+          "fine": 79,
+          "prima": "Marco and ",
+          "dopo": "sister",
+          "spiegazione": "\"His\" e \"her\" dipendono da chi possiede: his = di lui, her = di lei (Marco and his sister, Anna and her brother).",
+          "schedaId": "a1-possessivi",
+          "fonte": "regola",
+          "soloRegola": true
+        }
+      ],
+      "testoCorretto": "Marco is my friend. Her sister is a doctor and her name is Laura. Marco and his sister live in Turin.",
+      "consiglio": "Da ripassare: Aggettivi possessivi e famiglia. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a1-possessivi"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 7,
+      "livello": "A1",
+      "testo": "These is my house. It is not big but is very beautiful. There are three room and a little garden.",
+      "errori": [
+        {
+          "originale": "These is",
+          "deve": [
+            "This is"
+          ]
+        },
+        {
+          "originale": "three room",
+          "deve": [
+            "three rooms"
+          ]
+        }
+      ],
+      "facoltativi": [
+        "but is very"
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"These is my house. It is not big but is very beautiful. There are three rooms and a little garden.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 7,
+      "errori": [
+        {
+          "originale": "These",
+          "corretto": "This",
+          "inizio": 0,
+          "fine": 5,
+          "prima": "",
+          "dopo": "is",
+          "spiegazione": "\"This\" (questo) è singolare, \"these\" (questi) è plurale: this is my house, these are my books.",
+          "schedaId": "a1-this-that",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "room",
+          "corretto": "rooms",
+          "inizio": 72,
+          "fine": 76,
+          "prima": "are three ",
+          "dopo": "and",
+          "spiegazione": "Qui il nome va al plurale: two books, three brothers, many friends.",
+          "schedaId": "a1-plurale",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "This is my house. It is not big but is very beautiful. There are three rooms and a little garden.",
+      "consiglio": "Da ripassare: This, that, these, those; Il plurale dei nomi. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a1-this-that",
+        "a1-plurale"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 8,
+      "livello": "A1",
+      "testo": "I am doctor. I work in a hospital in Florence. Every day I see many peoples. The people is very nice.",
+      "errori": [
+        {
+          "originale": "I am doctor",
+          "deve": [
+            "a doctor"
+          ]
+        },
+        {
+          "originale": "peoples",
+          "deve": [
+            "people"
+          ]
+        },
+        {
+          "originale": "The people is",
+          "deve": [
+            "people are"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"I am a doctor. I work in a hospital in Florence. Every day I see many people. The people are very nice.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 3,
+    "correttiGiusti": 3,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "doctor",
+          "corretto": "a doctor",
+          "inizio": 5,
+          "fine": 11,
+          "prima": "I am ",
+          "dopo": "",
+          "spiegazione": "Con i mestieri serve l'articolo: I am a doctor, she is an engineer.",
+          "schedaId": "a1-articoli",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "peoples",
+          "corretto": "people",
+          "inizio": 68,
+          "fine": 75,
+          "prima": "see many ",
+          "dopo": "",
+          "spiegazione": "Plurale irregolare: child → children, man → men, woman → women, person → people. People è già plurale.",
+          "schedaId": "a1-plurale",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "is",
+          "corretto": "are",
+          "inizio": 88,
+          "fine": 90,
+          "prima": "The people ",
+          "dopo": "very",
+          "spiegazione": "Con un soggetto plurale il verbo è \"are\" (o \"were\"): people are, the keys are, they are.",
+          "schedaId": "a1-to-be",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "I am a doctor. I work in a hospital in Florence. Every day I see many people. The people are very nice.",
+      "consiglio": "Da ripassare: Gli articoli: a, an, the; Il plurale dei nomi; Il verbo essere (to be). Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a1-articoli",
+        "a1-plurale",
+        "a1-to-be"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 9,
+      "livello": "A1",
+      "testo": "Where you are from? I am from Spain. Are you english? No, I'm not. I am from Italy.",
+      "errori": [
+        {
+          "originale": "Where you are from",
+          "deve": [
+            "Where are you from"
+          ]
+        },
+        {
+          "originale": "english",
+          "deve": [
+            "English"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Where are you from? I am from Spain. Are you English? No, I'm not. I am from Italy.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 7,
+      "errori": [
+        {
+          "originale": "you are",
+          "corretto": "are you",
+          "inizio": 6,
+          "fine": 13,
+          "prima": "Where ",
+          "dopo": "from",
+          "spiegazione": "Nelle domande il verbo essere va prima del soggetto: Where are you from? How old is she?",
+          "schedaId": "a1-to-be-domande",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "english",
+          "corretto": "English",
+          "inizio": 45,
+          "fine": 52,
+          "prima": "Are you ",
+          "dopo": "",
+          "spiegazione": "In inglese nazionalità e lingue vogliono la maiuscola: Italian, English.",
+          "schedaId": "a1-nazionalita",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "Where are you from? I am from Spain. Are you English? No, I'm not. I am from Italy.",
+      "consiglio": "Da ripassare: Essere: negazioni e domande; Paesi e nazionalità. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a1-to-be-domande",
+        "a1-nazionalita"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 10,
+      "livello": "A1",
+      "testo": "My name is Luca. I am 40 years old. I am married and I have two childs. My wife is a teacher. Our children is at school now.",
+      "errori": [
+        {
+          "originale": "two childs",
+          "deve": [
+            "children"
+          ]
+        },
+        {
+          "originale": "Our children is",
+          "deve": [
+            "children are"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"My name is Luca. I am 40 years old. I am married and I have two children. My wife is a teacher. Our children are at school now.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 8,
+      "errori": [
+        {
+          "originale": "childs",
+          "corretto": "children",
+          "inizio": 64,
+          "fine": 70,
+          "prima": "have two ",
+          "dopo": "",
+          "spiegazione": "Plurale irregolare: child → children, man → men, woman → women, person → people. People è già plurale.",
+          "schedaId": "a1-plurale",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "is",
+          "corretto": "are",
+          "inizio": 107,
+          "fine": 109,
+          "prima": "Our children ",
+          "dopo": "at",
+          "spiegazione": "Con un soggetto plurale il verbo è \"are\" (o \"were\"): people are, the keys are, they are.",
+          "schedaId": "a1-to-be",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "My name is Luca. I am 40 years old. I am married and I have two children. My wife is a teacher. Our children are at school now.",
+      "consiglio": "Da ripassare: Il plurale dei nomi; Il verbo essere (to be). Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a1-plurale",
+        "a1-to-be"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 11,
+      "livello": "A2",
+      "testo": "Yesterday I go to the cinema with my friends. We see a funny film and after we eat a pizza.",
+      "errori": [
+        {
+          "originale": "I go",
+          "deve": [
+            "went"
+          ]
+        },
+        {
+          "originale": "We see",
+          "deve": [
+            "saw",
+            "watched"
+          ]
+        },
+        {
+          "originale": "we eat",
+          "deve": [
+            "ate",
+            "had"
+          ]
+        }
+      ],
+      "facoltativi": [
+        "after"
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Yesterday I went to the cinema with my friends. We saw a funny film and after we ate a pizza.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 3,
+    "correttiGiusti": 3,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "go",
+          "corretto": "went",
+          "inizio": 12,
+          "fine": 14,
+          "prima": "Yesterday I ",
+          "dopo": "to",
+          "spiegazione": "Per un'azione finita nel passato (yesterday, last week…) serve il past simple: go → went, see → saw, play → played.",
+          "schedaId": "a2-past-simple",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "see",
+          "corretto": "saw",
+          "inizio": 49,
+          "fine": 52,
+          "prima": "We ",
+          "dopo": "a",
+          "spiegazione": "Per un'azione finita nel passato (yesterday, last week…) serve il past simple: go → went, see → saw, play → played.",
+          "schedaId": "a2-past-simple",
+          "fonte": "regola"
+        },
+        {
+          "originale": "eat",
+          "corretto": "ate",
+          "inizio": 79,
+          "fine": 82,
+          "prima": "after we ",
+          "dopo": "a",
+          "spiegazione": "Per un'azione finita nel passato (yesterday, last week…) serve il past simple: go → went, see → saw, play → played.",
+          "schedaId": "a2-past-simple",
+          "fonte": "regola"
+        }
+      ],
+      "testoCorretto": "Yesterday I went to the cinema with my friends. We saw a funny film and after we ate a pizza.",
+      "consiglio": "Da ripassare: Il past simple. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a2-past-simple"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 12,
+      "livello": "A1",
+      "testo": "This is my friend Paolo. He is from Bari and he is a cook. His wife is English. Their children are very nice.",
+      "errori": []
+    },
+    "grezza": "{\"testoCorretto\":\"This is my friend Paolo. He is from Bari and he is a cook. His wife is English. Their children are very nice.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 0,
+    "correttiGiusti": 0,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 10,
+      "errori": [],
+      "testoCorretto": "This is my friend Paolo. He is from Bari and he is a cook. His wife is English. Their children are very nice.",
+      "consiglio": "Nessun errore: ottimo lavoro! La prossima volta prova a scrivere qualche frase in più.",
+      "ripassare": [],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 13,
+      "livello": "A2",
+      "testo": "I live in Rome since 2015. I like very much my city because is beautiful.",
+      "errori": [
+        {
+          "originale": "I live in Rome since 2015",
+          "deve": [
+            "have lived",
+            "have been living",
+            "'ve lived"
+          ]
+        },
+        {
+          "originale": "I like very much my city",
+          "deve": [
+            "my city very much",
+            "really like my city"
+          ]
+        },
+        {
+          "originale": "because is",
+          "deve": [
+            "it is",
+            "it's"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"I live in Rome since 2015. I like very much my city because it is beautiful.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 3,
+    "correttiGiusti": 3,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 5,
+      "errori": [
+        {
+          "originale": "I live",
+          "corretto": "I have lived",
+          "inizio": 0,
+          "fine": 6,
+          "prima": "",
+          "dopo": "in",
+          "spiegazione": "Per una situazione che dura da un momento del passato fino a oggi si usa il present perfect: I have lived here since 2015.",
+          "schedaId": "b1-since-for",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "like very much my city",
+          "corretto": "like my city very much",
+          "inizio": 29,
+          "fine": 51,
+          "prima": "I ",
+          "dopo": "because",
+          "spiegazione": "\"Very much\" va alla fine, dopo la cosa che ti piace: I like my city very much.",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "is",
+          "corretto": "it is",
+          "inizio": 60,
+          "fine": 62,
+          "prima": "city because ",
+          "dopo": "beautiful",
+          "spiegazione": "In inglese il soggetto non si può sottintendere: \"è molto bello\" si dice \"it is very nice\".",
+          "schedaId": "a1-to-be",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "I have lived in Rome since 2015. I like my city very much because it is beautiful.",
+      "consiglio": "Da ripassare: Since e for (da quanto tempo); Il verbo essere (to be). Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "b1-since-for",
+        "a1-to-be"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 14,
+      "livello": "A1",
+      "testo": "Hello, I am Francesca. I have 19 years and I am student. My hobbies are read books and listen music.",
+      "errori": [
+        {
+          "originale": "I have 19 years",
+          "deve": [
+            "am 19",
+            "i'm 19"
+          ]
+        },
+        {
+          "originale": "I am student",
+          "deve": [
+            "a student"
+          ]
+        },
+        {
+          "originale": "read books",
+          "deve": [
+            "reading"
+          ]
+        },
+        {
+          "originale": "listen music",
+          "deve": [
+            "to music"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Hello, I am Francesca. I am 19 years old and I am a student. My hobbies are reading books and listening music.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 5,
+      "errori": [
+        {
+          "originale": "I have 19 years",
+          "corretto": "I am 19 years old",
+          "inizio": 23,
+          "fine": 38,
+          "prima": "",
+          "dopo": "and",
+          "spiegazione": "L'età si dice con il verbo essere: I am 25 (years old), non \"I have 25 years\".",
+          "schedaId": "a1-presentarsi",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "student",
+          "corretto": "a student",
+          "inizio": 48,
+          "fine": 55,
+          "prima": "I am ",
+          "dopo": "",
+          "spiegazione": "Con i mestieri serve l'articolo: I am a doctor, she is an engineer.",
+          "schedaId": "a1-articoli",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "read",
+          "corretto": "reading",
+          "inizio": 72,
+          "fine": 76,
+          "prima": "hobbies are ",
+          "dopo": "books",
+          "spiegazione": "Qui il verbo va nella forma in -ing: si usa così quando il verbo fa da nome, come in \"My hobbies are reading and swimming\" o \"I like reading\".",
+          "fonte": "regola"
+        },
+        {
+          "originale": "listen",
+          "corretto": "listen to",
+          "inizio": 87,
+          "fine": 93,
+          "prima": "books and ",
+          "dopo": "music",
+          "spiegazione": "Si dice \"listen to\": I listen to music, listen to me.",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "Hello, I am Francesca. I am 19 years old and I am a student. My hobbies are reading books and listen to music.",
+      "consiglio": "Da ripassare: Presentarsi: nome ed età; Gli articoli: a, an, the. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a1-presentarsi",
+        "a1-articoli"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 15,
+      "livello": "A1",
+      "testo": "In my bag there is a apple, two book and a umbrella. The keys is on the table.",
+      "errori": [
+        {
+          "originale": "a apple",
+          "deve": [
+            "an apple"
+          ]
+        },
+        {
+          "originale": "two book",
+          "deve": [
+            "two books"
+          ]
+        },
+        {
+          "originale": "a umbrella",
+          "deve": [
+            "an umbrella"
+          ]
+        },
+        {
+          "originale": "The keys is",
+          "deve": [
+            "keys are"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"In my bag there is an apple, two books and an umbrella. The keys are on the table.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 5,
+      "errori": [
+        {
+          "originale": "a",
+          "corretto": "an",
+          "inizio": 19,
+          "fine": 20,
+          "prima": "there is ",
+          "dopo": "apple",
+          "spiegazione": "\"An\" si usa davanti a un suono vocalico (an apple, an hour), \"a\" davanti a un suono consonantico (a car, a university).",
+          "schedaId": "a1-articoli",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "book",
+          "corretto": "books",
+          "inizio": 32,
+          "fine": 36,
+          "prima": "apple, two ",
+          "dopo": "and",
+          "spiegazione": "Qui il nome va al plurale: two books, three brothers, many friends.",
+          "schedaId": "a1-plurale",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "a",
+          "corretto": "an",
+          "inizio": 41,
+          "fine": 42,
+          "prima": "book and ",
+          "dopo": "umbrella",
+          "spiegazione": "\"An\" si usa davanti a un suono vocalico (an apple, an hour), \"a\" davanti a un suono consonantico (a car, a university).",
+          "schedaId": "a1-articoli",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "is",
+          "corretto": "are",
+          "inizio": 62,
+          "fine": 64,
+          "prima": "The keys ",
+          "dopo": "on",
+          "spiegazione": "Con un soggetto plurale il verbo è \"are\" (o \"were\"): people are, the keys are, they are.",
+          "schedaId": "a1-to-be",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "In my bag there is an apple, two books and an umbrella. The keys are on the table.",
+      "consiglio": "Da ripassare: Gli articoli: a, an, the; Il plurale dei nomi; Il verbo essere (to be). Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a1-articoli",
+        "a1-plurale",
+        "a1-to-be"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 16,
+      "livello": "A2",
+      "testo": "My mother don't work. She stay at home and she cook very well. My father work in a bank.",
+      "errori": [
+        {
+          "originale": "don't",
+          "deve": [
+            "doesn't",
+            "does not"
+          ]
+        },
+        {
+          "originale": "She stay",
+          "deve": [
+            "stays"
+          ]
+        },
+        {
+          "originale": "she cook",
+          "deve": [
+            "cooks"
+          ]
+        },
+        {
+          "originale": "My father work",
+          "deve": [
+            "works"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"My mother doesn't work. She stays at home and she cooks very well. My father works in a bank.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 4,
+    "correttiGiusti": 4,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 5,
+      "errori": [
+        {
+          "originale": "don't",
+          "corretto": "doesn't",
+          "inizio": 10,
+          "fine": 15,
+          "prima": "My mother ",
+          "dopo": "work",
+          "spiegazione": "Con he, she, it (e con un nome singolare) la negazione è \"doesn't\", non \"don't\".",
+          "schedaId": "a2-present-simple",
+          "fonte": "regola"
+        },
+        {
+          "originale": "stay",
+          "corretto": "stays",
+          "inizio": 26,
+          "fine": 30,
+          "prima": "She ",
+          "dopo": "at",
+          "spiegazione": "Al presente, con he, she, it (e con un nome singolare) il verbo prende la -s: she works, he goes, it has.",
+          "schedaId": "a2-present-simple",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "cook",
+          "corretto": "cooks",
+          "inizio": 47,
+          "fine": 51,
+          "prima": "and she ",
+          "dopo": "very",
+          "spiegazione": "Al presente, con he, she, it (e con un nome singolare) il verbo prende la -s: she works, he goes, it has.",
+          "schedaId": "a2-present-simple",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "work",
+          "corretto": "works",
+          "inizio": 73,
+          "fine": 77,
+          "prima": "My father ",
+          "dopo": "in",
+          "spiegazione": "Al presente, con he, she, it (e con un nome singolare) il verbo prende la -s: she works, he goes, it has.",
+          "schedaId": "a2-present-simple",
+          "fonte": "regola"
+        }
+      ],
+      "testoCorretto": "My mother doesn't work. She stays at home and she cooks very well. My father works in a bank.",
+      "consiglio": "Da ripassare: Il present simple. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a2-present-simple"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 17,
+      "livello": "A2",
+      "testo": "Do you can help me? I don't understand this exercise. Is very difficult for me.",
+      "errori": [
+        {
+          "originale": "Do you can help me",
+          "deve": [
+            "Can you help"
+          ]
+        },
+        {
+          "originale": "Is very difficult",
+          "deve": [
+            "It is",
+            "It's"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Do you can help me? I don't understand this exercise. Is very difficult for me.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 6,
+      "errori": [
+        {
+          "originale": "Do you can",
+          "corretto": "Can you",
+          "inizio": 0,
+          "fine": 10,
+          "prima": "",
+          "dopo": "help",
+          "spiegazione": "Can fa la domanda da solo, senza do: Can you help me?",
+          "schedaId": "a2-modali",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "Is",
+          "corretto": "It is",
+          "inizio": 54,
+          "fine": 56,
+          "prima": "",
+          "dopo": "very",
+          "spiegazione": "In inglese il soggetto non si può sottintendere: \"è molto bello\" si dice \"it is very nice\".",
+          "schedaId": "a1-to-be",
+          "fonte": "regola",
+          "soloRegola": true
+        }
+      ],
+      "testoCorretto": "Can you help me? I don't understand this exercise. It is very difficult for me.",
+      "consiglio": "Da ripassare: Can, must e have to; Il verbo essere (to be). Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a2-modali",
+        "a1-to-be"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 18,
+      "livello": "A2",
+      "testo": "Last summer I went to London with my sister. We visited many museums and we ate fish and chips. It was a wonderful holiday.",
+      "errori": []
+    },
+    "grezza": "{\"testoCorretto\":\"Last summer I went to London with my sister. We visited many museums and we ate fish and chips. It was a wonderful holiday.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 0,
+    "correttiGiusti": 0,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 10,
+      "errori": [],
+      "testoCorretto": "Last summer I went to London with my sister. We visited many museums and we ate fish and chips. It was a wonderful holiday.",
+      "consiglio": "Nessun errore: ottimo lavoro! La prossima volta prova a scrivere qualche frase in più.",
+      "ripassare": [],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 19,
+      "livello": "A2",
+      "testo": "I am agree with you. English is more easy than German, but the pronunciation is difficult.",
+      "errori": [
+        {
+          "originale": "I am agree",
+          "deve": [
+            "I agree"
+          ]
+        },
+        {
+          "originale": "more easy",
+          "deve": [
+            "easier"
+          ]
+        }
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"I agree with you. English is easier than German, but the pronunciation is difficult.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 7,
+      "errori": [
+        {
+          "originale": "I am agree",
+          "corretto": "I agree",
+          "inizio": 0,
+          "fine": 10,
+          "prima": "",
+          "dopo": "with",
+          "spiegazione": "\"Essere d'accordo\" in inglese è un verbo: I agree, non \"I am agree\".",
+          "fonte": "regola",
+          "soloRegola": false
+        },
+        {
+          "originale": "more easy",
+          "corretto": "easier",
+          "inizio": 32,
+          "fine": 41,
+          "prima": "English is ",
+          "dopo": "than",
+          "spiegazione": "Gli aggettivi corti fanno il comparativo con -er, senza more: easy → easier, big → bigger (good → better).",
+          "schedaId": "a2-comparativi",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "I agree with you. English is easier than German, but the pronunciation is difficult.",
+      "consiglio": "Da ripassare: Comparativi e superlativi. Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a2-comparativi"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  },
+  {
+    "caso": {
+      "id": 20,
+      "livello": "A2",
+      "testo": "Tomorrow I go to the doctor because I have the fever. I am very tired and I have hungry.",
+      "errori": [
+        {
+          "originale": "I have the fever",
+          "deve": [
+            "a fever",
+            "a temperature"
+          ]
+        },
+        {
+          "originale": "I have hungry",
+          "deve": [
+            "am hungry",
+            "i'm hungry"
+          ]
+        }
+      ],
+      "facoltativi": [
+        "I go"
+      ]
+    },
+    "grezza": "{\"testoCorretto\":\"Tomorrow I go to the doctor because I have the fever. I am very tired and I am hungry.\"}",
+    "validoPrimo": true,
+    "valido": true,
+    "trovati": 2,
+    "correttiGiusti": 2,
+    "mancati": [],
+    "inPiu": [],
+    "ms": 0,
+    "msSpiegazioni": 0,
+    "token": 0,
+    "correzione": {
+      "voto": 7,
+      "errori": [
+        {
+          "originale": "the",
+          "corretto": "a",
+          "inizio": 43,
+          "fine": 46,
+          "prima": "I have ",
+          "dopo": "fever",
+          "spiegazione": "Con febbre, mal di testa e raffreddore si usa \"a\": I have a fever, I have a headache, I have a cold.",
+          "fonte": "regola",
+          "soloRegola": true
+        },
+        {
+          "originale": "have",
+          "corretto": "am",
+          "inizio": 76,
+          "fine": 80,
+          "prima": "and I ",
+          "dopo": "hungry",
+          "spiegazione": "\"Avere fame, sete, freddo, caldo, sonno, paura\" in inglese si dice con essere: I am hungry, I am cold.",
+          "schedaId": "a1-to-be",
+          "fonte": "regola",
+          "soloRegola": false
+        }
+      ],
+      "testoCorretto": "Tomorrow I go to the doctor because I have a fever. I am very tired and I am hungry.",
+      "consiglio": "Da ripassare: Il verbo essere (to be). Poi riscrivi il testo e fallo correggere di nuovo.",
+      "ripassare": [
+        "a1-to-be"
+      ],
+      "soloRegole": false,
+      "scartate": []
+    }
+  }
+]

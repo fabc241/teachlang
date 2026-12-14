@@ -1,0 +1,42 @@
+[
+  { "id": 501, "livello": "C2", "testo": "Would you mind to pass me the salt? My cousin doesn't eat meat and neither do I eat fish. I'm afraid of we are closed on Sundays. We received your enquiry yesterday.",
+    "errori": [
+      { "originale": "mind to pass", "deve": ["mind passing"] },
+      { "originale": "neither do I eat fish", "deve": ["neither do I", "nor do I eat"] },
+      { "originale": "afraid of we are", "deve": ["afraid we are", "afraid that we are"] } ] },
+  { "id": 502, "livello": "C2", "testo": "The older he gets, the most stubborn he becomes. However rich he is, he is never happy. Whose is that umbrella? There is no use to wait for him.",
+    "errori": [
+      { "originale": "the most stubborn", "deve": ["the more stubborn"] },
+      { "originale": "no use to wait", "deve": ["no use waiting"] } ] },
+  { "id": 503, "livello": "C2", "testo": "It was a two-hours flight and a four-stars hotel. She is a ten-years-old girl with a long-legs dog. I could hardly not hear him.",
+    "errori": [
+      { "originale": "two-hours flight", "deve": ["two-hour flight"] },
+      { "originale": "four-stars hotel", "deve": ["four-star hotel"] },
+      { "originale": "ten-years-old", "deve": ["ten-year-old"] } ] },
+  { "id": 504, "livello": "C2", "testo": "A gang robbed my laptop at the station. He gazed at the clock for a second and left. The medicine had no affect on him. Rising of prices worries everyone.",
+    "errori": [
+      { "originale": "robbed my laptop", "deve": ["stole my laptop"] },
+      { "originale": "no affect on him", "deve": ["no effect on him"] } ] },
+  { "id": 505, "livello": "C2", "testo": "There has been a steady fall on temperatures. Employees should comply to the code of conduct. The committee abided with its promise. She keeps dwelling about the past.",
+    "errori": [
+      { "originale": "fall on temperatures", "deve": ["fall in temperatures"] },
+      { "originale": "comply to the code", "deve": ["comply with the code"] },
+      { "originale": "abided with its", "deve": ["abided by its"] },
+      { "originale": "dwelling about", "deve": ["dwelling on"] } ] },
+  { "id": 506, "livello": "C2", "testo": "Dear Mrs Green, I am writing in order to complain about the service. The food was cold, however the waiter was polite. We look forward to hear your reply. Yours faithfully, John Smith.",
+    "errori": [
+      { "originale": "however the waiter", "deve": ["but the waiter", "; however, the waiter"] },
+      { "originale": "look forward to hear", "deve": ["forward to hearing"] },
+      { "originale": "Yours faithfully", "deve": ["Yours sincerely"] } ] },
+  { "id": 507, "livello": "C2", "testo": "My sister is not like spicy food. Much though I try, I can't cook well. The more she practises, better she plays. He is not know the answer.",
+    "errori": [
+      { "originale": "is not like", "deve": ["does not like", "doesn't like"] },
+      { "originale": "better she plays", "deve": ["the better she plays"] },
+      { "originale": "is not know", "deve": ["does not know"] } ] },
+  { "id": 508, "livello": "C2", "testo": "The man who his car was stolen called the police. This is the woman whose I told you about. It's not worth to complain. There's no point to argue.",
+    "errori": [
+      { "originale": "who his car", "deve": ["whose car"] },
+      { "originale": "whose I told", "deve": ["whom I told", "who I told"] },
+      { "originale": "worth to complain", "deve": ["worth complaining"] },
+      { "originale": "no point to argue", "deve": ["point in arguing", "point arguing"] } ] }
+]

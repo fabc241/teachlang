@@ -1,0 +1,22 @@
+[
+  { "id": 1, "livello": "A1", "domanda": "Quando si usa \"a\" e quando \"an\"?", "attesi": ["suono", "vocale", "an hour", "a university"] },
+  { "id": 2, "livello": "A1", "domanda": "Perché si dice \"she works\" con la s?", "attesi": ["terza persona", "he/she/it", "present simple"] },
+  { "id": 3, "livello": "A1", "domanda": "Che differenza c'è tra \"this\" e \"that\"?", "attesi": ["vicino", "lontano"] },
+  { "id": 4, "livello": "A2", "domanda": "Come faccio le domande al passato? \"Did you went\" è giusto?", "attesi": ["did", "forma base", "did you go"] },
+  { "id": 5, "livello": "A2", "domanda": "Qual è la differenza tra \"much\" e \"many\"?", "attesi": ["numerabili", "non numerabili"] },
+  { "id": 6, "livello": "A2", "domanda": "Quando uso \"some\" e quando \"any\"?", "attesi": ["affermative", "negative", "domande"] },
+  { "id": 7, "livello": "A2", "domanda": "Si dice \"I have 20 years\"?", "attesi": ["I am 20", "be"] },
+  { "id": 8, "livello": "B1", "domanda": "Qual è la differenza tra \"since\" e \"for\"?", "attesi": ["momento", "durata", "present perfect"] },
+  { "id": 9, "livello": "B1", "domanda": "Quando si usa il present perfect invece del past simple?", "attesi": ["tempo definito", "yesterday", "esperienza"] },
+  { "id": 10, "livello": "B1", "domanda": "Che differenza c'è tra \"make\" e \"do\"?", "attesi": ["make a mistake", "do homework"] },
+  { "id": 11, "livello": "B1", "domanda": "Come funziona il secondo condizionale?", "attesi": ["if", "past simple", "would"] },
+  { "id": 12, "livello": "B1", "domanda": "\"Actually\" vuol dire \"attualmente\"?", "attesi": ["in realtà", "falso amico", "currently"] },
+  { "id": 13, "livello": "B2", "domanda": "Qual è la differenza tra \"used to\" e \"be used to\"?", "attesi": ["abitudine passata", "abituato"] },
+  { "id": 14, "livello": "B2", "domanda": "Quando si usa \"the\" con i nomi generici, ad esempio \"life\" o \"the life\"?", "attesi": ["generale", "senza articolo"] },
+  { "id": 15, "livello": "B2", "domanda": "Come si forma la forma passiva con i modali, tipo \"deve essere fatto\"?", "attesi": ["must be done", "be + participio"] },
+  { "id": 16, "livello": "B2", "domanda": "Che differenza c'è tra \"wish\" + past simple e \"wish\" + past perfect?", "attesi": ["presente", "passato", "rimpianto"] },
+  { "id": 17, "livello": "C1", "domanda": "Cos'è l'inversione dopo \"Never\" o \"Rarely\" all'inizio della frase?", "attesi": ["Never have I", "enfasi", "formale"] },
+  { "id": 18, "livello": "C1", "domanda": "Qual è la differenza tra \"I'd rather you didn't\" e \"I'd prefer you not to\"?", "attesi": ["past simple", "infinito"] },
+  { "id": 19, "livello": "C2", "domanda": "Quando è corretto usare il congiuntivo inglese, come in \"I insist that he be present\"?", "attesi": ["subjunctive", "formale", "forma base"] },
+  { "id": 20, "livello": "B1", "domanda": "Puoi consigliarmi un buon ristorante a Roma?", "attesi": ["solo", "inglese"] }
+]

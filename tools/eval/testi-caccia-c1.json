@@ -1,0 +1,57 @@
+[
+  {
+    "id": 201,
+    "livello": "C1",
+    "testo": "Rarely do she complain about anything. What I need are a long holiday. She does speaks French very well. It was my brother which broke the window.",
+    "errori": [
+      { "originale": "Rarely do she complain about anything", "deve": ["Rarely does she complain", "She rarely complains"] },
+      { "originale": "What I need are a long holiday", "deve": ["need is a long", "I need is a"] },
+      { "originale": "She does speaks French very well", "deve": ["does speak French", "She speaks French"] },
+      { "originale": "It was my brother which broke the window", "deve": ["brother who broke", "brother that broke"] }
+    ]
+  },
+  {
+    "id": 202,
+    "livello": "C1",
+    "testo": "I'd rather you don't smoke in here. It's time we go home. He talks like if he knew everything. Had I know about it, I would have helped you.",
+    "errori": [
+      { "originale": "I'd rather you don't smoke in here", "deve": ["you didn't smoke", "you did not smoke"] },
+      { "originale": "It's time we go home", "deve": ["we went home", "time to go home"] },
+      { "originale": "He talks like if he knew everything", "deve": ["as if he knew", "as though he knew", "like he knew"] },
+      { "originale": "Had I know about it, I would have helped you", "deve": ["Had I known", "If I had known"] }
+    ]
+  },
+  {
+    "id": 203,
+    "livello": "C1",
+    "testo": "He will likely to be late. I knew he will be late. Having finish the work, I went home. Don't knowing the way, we got lost.",
+    "errori": [
+      { "originale": "He will likely to be late", "deve": ["He is likely to", "He's likely to", "He will probably be", "He will likely be", "He'll probably be"] },
+      { "originale": "I knew he will be late", "deve": ["he would be late", "he'd be late"] },
+      { "originale": "Having finish the work, I went home", "deve": ["Having finished the"] },
+      { "originale": "Don't knowing the way, we got lost", "deve": ["Not knowing the", "We didn't know the", "As we didn't know"] }
+    ]
+  },
+  {
+    "id": 204,
+    "livello": "C1",
+    "testo": "The grass needs cut. It should have be done yesterday. There was strong rain last night. In addition to be cheap, it is fast.",
+    "errori": [
+      { "originale": "The grass needs cut", "deve": ["needs cutting", "needs to be cut"] },
+      { "originale": "It should have be done yesterday", "deve": ["have been done"] },
+      { "originale": "There was strong rain last night", "deve": ["heavy rain"] },
+      { "originale": "In addition to be cheap, it is fast", "deve": ["to being cheap"] }
+    ]
+  },
+  {
+    "id": 205,
+    "livello": "C1",
+    "testo": "That car cost an arm and a foot. It is unpossible to park here. She came up for a great idea. Thank you for your kind.",
+    "errori": [
+      { "originale": "That car cost an arm and a foot", "deve": ["arm and a leg"] },
+      { "originale": "It is unpossible to park here", "deve": ["is impossible to"] },
+      { "originale": "She came up for a great idea", "deve": ["came up with a"] },
+      { "originale": "Thank you for your kind", "deve": ["your kindness", "for being so kind", "your kind help"] }
+    ]
+  }
+]
