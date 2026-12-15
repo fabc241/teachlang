@@ -14,6 +14,7 @@
 <p align="center">
   <img alt="Expo SDK 58" src="https://img.shields.io/badge/Expo-SDK%2058-1D3A6E">
   <img alt="React Native 0.88" src="https://img.shields.io/badge/React%20Native-0.88-1D3A6E">
+  <img alt="iOS and Android" src="https://img.shields.io/badge/platforms-iOS%20%7C%20Android-1D3A6E">
   <img alt="Levels A1 to C2" src="https://img.shields.io/badge/levels-A1%E2%80%93C2-EF6A32">
   <img alt="On-device AI" src="https://img.shields.io/badge/AI-on--device-C9481B">
   <img alt="MIT License" src="https://img.shields.io/badge/license-MIT-1D3A6E">
@@ -26,6 +27,9 @@
 TeachLang teaches English to Italian speakers from **A1 to C2**, and is designed first of all for adults
 aged 50–60: large, highly legible text (Atkinson Hyperlegible Next), high contrast, one coloured action
 per screen and a friendly mascot, **Teddy** the corgi.
+
+It runs on **iPhone and Android** phones (Android 10 or later) from the same code. The AI features need
+a phone with at least 4 GB of memory (on iPhone, the iPhone 11 or later); the lessons work without them.
 
 The app's interface and lessons are **in Italian**, because that is the learners' language. The code,
 comments and documentation in this repository are in English.
