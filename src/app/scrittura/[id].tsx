@@ -12,6 +12,7 @@ import { it } from '@/i18n/it';
 import { giornoLocale, serieDaMostrare } from '@/progress/logica';
 import { useProgressi } from '@/progress/store';
 import { Icona, Mano, Pulsante } from '@/ui/componenti';
+import { useIndietroAndroid } from '@/ui/indietroAndroid';
 import { conferma } from '@/ui/Pagina';
 import { ScaricaProf, StaPensando } from '@/ui/Prof';
 import { QUADRETTO, colori, raggi, spazi, testo } from '@/ui/tema';
@@ -51,6 +52,13 @@ export default function ScritturaScreen() {
   // Leaving stops the correction in progress.
   useEffect(() => () => operazione.current?.annulla(), []);
 
+  const esci = () => {
+    if (fase.nome === 'scrivi' && scritto.trim())
+      conferma(it.scrittura.esci, it.scrittura.esciDettaglio, it.lezione.esciConferma, it.scrittura.resta, () => router.back(), true);
+    else router.back();
+  };
+  useIndietroAndroid(esci);
+
   if (!traccia) return <Redirect href="/scrittura" />;
 
   // A prompt from a higher level is corrected at the prompt's level.
@@ -58,12 +66,6 @@ export default function ScritturaScreen() {
     traccia.id !== 'libero' && ORDINE_LIVELLI.indexOf(traccia.livello) > ORDINE_LIVELLI.indexOf(livelloStudente) ? traccia.livello : livelloStudente;
 
   const parole = contaParole(scritto);
-
-  const esci = () => {
-    if (fase.nome === 'scrivi' && scritto.trim())
-      conferma(it.scrittura.esci, it.scrittura.esciDettaglio, it.lezione.esciConferma, it.scrittura.resta, () => router.back(), true);
-    else router.back();
-  };
 
   const correggi = async () => {
     const valido = testoValido(scritto);

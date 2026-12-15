@@ -17,6 +17,7 @@ import { giornoLocale, serieDaMostrare, stelle } from '@/progress/logica';
 import { useProgressi } from '@/progress/store';
 import { PulsanteAscolta } from '@/ui/Ascolta';
 import { MedaglieNuove } from '@/ui/Medaglie';
+import { useIndietroAndroid } from '@/ui/indietroAndroid';
 import { conferma } from '@/ui/Pagina';
 import { ScaricaModelli, useModelliPronti } from '@/ui/ScaricaModelli';
 import { Icona, Mano, Pulsante } from '@/ui/componenti';
@@ -63,6 +64,8 @@ function Sessione({ s }: { s: Scenario }) {
       mic.annulla();
       useRoleplay.getState().termina();
     });
+  // Android Back: like the arrow at the top (on the summary it just goes back).
+  useIndietroAndroid(() => (fase === 'finita' ? router.back() : esci()));
 
   if (fase === 'finita') return <Riepilogo s={s} onRipeti={() => router.replace(`/conversazione/${s.id}`)} />;
 

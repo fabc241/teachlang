@@ -12,6 +12,12 @@ describe('memoria del telefono per il Prof', () => {
     expect(memoriaSufficiente(2_000_000_000)).toBe(false); // iPhone 8
   });
 
+  it('Android: stessa soglia, sul totale che il sistema dichiara', () => {
+    expect(memoriaSufficiente(3_650_000_000)).toBe(true); // "4 GB" phone, part reserved by the system
+    expect(memoriaSufficiente(7_400_000_000)).toBe(true); // "8 GB" phone
+    expect(memoriaSufficiente(2_800_000_000)).toBe(false); // "3 GB" phone
+  });
+
   it('memoria sconosciuta (browser): si prova', () => {
     expect(memoriaSufficiente(null)).toBe(true);
   });

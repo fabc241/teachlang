@@ -2,6 +2,7 @@
 // Everything runs on the phone. In the browser (preview) qvac.web.ts, a simulation, is used.
 
 import * as sdk from '@qvac/sdk';
+import { Platform } from 'react-native';
 import type { Livello } from '../content/tipi';
 import type { Avanzamento, Download } from './comune';
 import { LLM_MODEL } from './models';
@@ -52,29 +53,35 @@ export const scaricaProf = (onAvanzamento: (a: Avanzamento) => void): Download =
 /** Loads the model into memory (only once). */
 async function caricaModello(): Promise<string> {
   if (modelId) return modelId;
-  caricamento ??= sdk
-    .loadModel({
-      modelSrc: MODELLO as never,
-      modelType: 'llamacpp-completion',
-      // ctx 2048: enough for prompt + card + 3 exchanges, and it leaves memory free (the iPhone 13 has 3.8 GB).
-      // cacheRamMib 0: by default llama.cpp keeps copies of past prompts in RAM (up to 8 GB) and the
-      // phone runs out of memory after the first answer. The on-disk caches (kvCache) stay.
-      // batchSize 128: the prompt is read 128 tokens at a time instead of 2048. The working memory
-      // on the GPU drops from 503 to 126 MB, at the same speed (measured on the Mac).
-      modelConfig: {
-        device: 'gpu',
-        ctx_size: 2048,
-        verbosity: sdk.VERBOSITY.ERROR,
-        cacheShareAcrossKeys: STRATEGIA === 'semi',
-        cacheRamMib: 0,
-        batchSize: 128,
-      },
-    } as never)
+  caricamento ??= carica('gpu')
+    // Android: some GPU drivers cannot run the model (on the emulator llama.cpp fails with
+    // "Failed to initialize model" on the Vulkan GPU); the processor is slower but always works.
+    .catch((e) => (Platform.OS === 'android' ? carica('cpu') : Promise.reject(e)))
     .then((id) => {
       return (modelId = id);
     })
     .finally(() => (caricamento = null));
   return caricamento;
+}
+
+function carica(device: 'gpu' | 'cpu'): Promise<string> {
+  return sdk.loadModel({
+    modelSrc: MODELLO as never,
+    modelType: 'llamacpp-completion',
+    // ctx 2048: enough for prompt + card + 3 exchanges, and it leaves memory free (the iPhone 13 has 3.8 GB).
+    // cacheRamMib 0: by default llama.cpp keeps copies of past prompts in RAM (up to 8 GB) and the
+    // phone runs out of memory after the first answer. The on-disk caches (kvCache) stay.
+    // batchSize 128: the prompt is read 128 tokens at a time instead of 2048. The working memory
+    // on the GPU drops from 503 to 126 MB, at the same speed (measured on the Mac).
+    modelConfig: {
+      device,
+      ctx_size: 2048,
+      verbosity: sdk.VERBOSITY.ERROR,
+      cacheShareAcrossKeys: STRATEGIA === 'semi',
+      cacheRamMib: 0,
+      batchSize: 128,
+    },
+  } as never);
 }
 
 /** Loads the model into memory (only once) and prepares the level's prompt in the cache. */

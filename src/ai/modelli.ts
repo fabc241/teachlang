@@ -28,8 +28,13 @@ type Voce = { model: string; bytes: number; modelsDir?: string };
 
 async function elencoFile(): Promise<{ miei: Voce[]; altri: Voce[] }> {
   const { apps, unlinked } = await sdk.cleanupStorage({ action: 'list' });
-  const miei = apps.filter((a) => a.current).flatMap((a) => a.models);
-  return { miei, altri: unlinked };
+  const collegati = apps.filter((a) => a.current).flatMap((a) => a.models);
+  // Android does not let apps create hard links, so the SDK cannot link the models to the app: they stay
+  // "unlinked" in the shared folder (and load from there). The folder is private to the app, so the files
+  // with our models' names are ours: without this, Settings showed them as not downloaded and offered to
+  // delete them as unused.
+  const nostri = unlinked.filter((v) => tuttiINomi.some((n) => eDi(v, n)));
+  return { miei: [...collegati, ...nostri], altri: unlinked.filter((v) => !nostri.includes(v)) };
 }
 
 const eDi = (v: Voce, nome: string) => v.model.endsWith(`_${nome}`) || v.model === nome;

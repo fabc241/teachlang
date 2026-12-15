@@ -425,7 +425,7 @@ export const it = {
     riprova: 'Riprova',
     nonAdattoTitolo: 'Il Prof non entra in questo telefono',
     nonAdattoTesto:
-      'Il Prof ha bisogno di un iPhone con almeno 4 GB di memoria (iPhone 11 o più recente). Il Corso, l\'Ascolto, il Parlato e i Giochi funzionano lo stesso.',
+      'Il Prof ha bisogno di un telefono con almeno 4 GB di memoria (su iPhone: dall\'iPhone 11 in poi). Il Corso, l\'Ascolto, il Parlato e i Giochi funzionano lo stesso.',
     livello: 'Spiegazioni per il livello',
     scrivi: 'Scrivi la tua domanda',
     segnaposto: 'Es. Quando si usa "since"?',
@@ -595,7 +595,7 @@ export const it = {
       'Il Prof, i personaggi e la correzione rispondono in alcuni secondi e possono sbagliare: quando hai un dubbio apri la scheda.',
       'Il riconoscimento della voce capisce meglio frasi complete e chiare; con rumore o parole isolate sbaglia di più.',
       'Il telefono ha poca memoria: l\'app libera i modelli quando esci dalle pagine che li usano, e la prima risposta dopo una pausa è più lenta.',
-      'Se l\'app va in background mentre un modello lavora, iOS può fermarlo: riapri la pagina e riprova.',
+      'Se l\'app va in background mentre un modello lavora, il telefono può fermarlo: riapri la pagina e riprova.',
     ],
   },
 } as const;

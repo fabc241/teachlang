@@ -94,7 +94,22 @@ def main() -> None:
     from PIL import ImageDraw
     ImageDraw.Draw(sfondo_android).ellipse((190, 190, 834, 834), fill=(*NUVOLA, 255))
     sfondo_android.save(ASSETS / "android-icon-background.png")
+    monocromatica(quadro("normale", 432, 0.62, None)).save(ASSETS / "android-icon-monochrome.png")
     print("icone in assets/")
+
+
+def monocromatica(figura: Image.Image) -> Image.Image:
+    """Android themed icon: only the shape counts (the system colours it). Teddy in one flat colour,
+    with the dark parts (glasses, eyes, nose, bandana) cut out so he stays recognisable."""
+    out = Image.new("RGBA", figura.size, (0, 0, 0, 0))
+    px, dst = figura.load(), out.load()
+    for y in range(figura.height):
+        for x in range(figura.width):
+            r, g, b, a = px[x, y]
+            luce = 0.299 * r + 0.587 * g + 0.114 * b
+            if a > 128 and luce > 95 and r >= b:  # r >= b: the bluish shadow under his paws is not Teddy
+                dst[x, y] = (255, 255, 255, 255)
+    return out
 
 
 if __name__ == "__main__":

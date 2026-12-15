@@ -65,7 +65,7 @@ The measurements behind these choices are in [`docs/`](docs) and the test benche
 
 ## Getting started
 
-Requirements: a recent Node.js LTS, npm, and for iOS a Mac with Xcode.
+Requirements: a recent Node.js LTS, npm; for iOS a Mac with Xcode, for Android JDK 17 and the Android SDK (NDK 29).
 
 ```bash
 npm install
@@ -85,6 +85,14 @@ npx expo run:ios --device
 ```
 
 `.env.local` is ignored by git; `app.config.js` reads the team ID from it.
+
+Run on Android (arm64 phones with Android 10 or later; the emulator works for everything but speed):
+
+```bash
+npx expo run:android --variant release
+```
+
+Setup, emulator and Android-specific notes: [docs/android.md](docs/android.md).
 
 ## Scripts
 
@@ -116,6 +124,7 @@ docs/         design decisions and measurements, phase by phase
 ## Documentation
 
 - [Technical decisions](docs/technical-decisions.md) — model choice and on-device benchmarks
+- [Android version](docs/android.md) — build setup and what differs from iOS
 - Phases [1](docs/phase-1.md) · [2](docs/phase-2.md) · [3](docs/phase-3.md) · [4](docs/phase-4.md) · [5](docs/phase-5.md) · [6](docs/phase-6.md) · [7](docs/phase-7.md) ([B1](docs/phase-7-b1.md), [B2](docs/phase-7-b2.md), [C1](docs/phase-7-c1.md), [C2](docs/phase-7-c2.md)) · [8](docs/phase-8.md)
 
 ## License

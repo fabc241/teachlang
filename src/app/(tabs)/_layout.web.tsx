@@ -1,4 +1,4 @@
-// Browser preview only: on the iPhone the native tabs are used (_layout.tsx).
+// Browser preview only: on the phone (iPhone and Android) the native tabs are used (_layout.tsx).
 import React from 'react';
 import { Tabs } from 'expo-router';
 import Ionicons from '@expo/vector-icons/Ionicons';

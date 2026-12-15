@@ -15,6 +15,7 @@ import { conMicrofono, rispostaInInglese } from '@/engine/audio';
 import { PulsanteAscolta } from '../Ascolta';
 import { EsitoParlato, LeggiView, RispondiView } from './Parlato';
 import { AscoltaView, CompletaView, DettatoView, RiordinaView, SceltaView, TraduciView } from './TipiEsercizio';
+import { useIndietroAndroid } from '../indietroAndroid';
 
 /**
  * Runs a set of exercises: instructions, answer, check, correction.
@@ -40,6 +41,7 @@ export function SessioneEsercizi({
   puoDireGiusta?: (e: Esercizio) => boolean;
   onDettaGiusta?: (e: Esercizio, risposta: Risposta | null) => void;
 }) {
+  useIndietroAndroid(onEsci);
   const insets = useSafeAreaInsets();
   const altezzaSchermo = useWindowDimensions().height;
   const [sessione, setSessione] = useState(() => nuovaSessione(esercizi.length));

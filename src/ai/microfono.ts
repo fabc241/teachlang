@@ -3,7 +3,7 @@
 // The file is temporary: it is deleted after transcription. In the browser microfono.web.ts is used.
 
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Linking } from 'react-native';
+import { Linking, Platform } from 'react-native';
 import {
   AudioQuality,
   IOSOutputFormat,
@@ -17,6 +17,14 @@ import { campione, livello, nuovoAscolto, type Ascolto } from './microfono-logic
 import { modoMicrofono } from './modoAudio';
 
 export const MICROFONO_SIMULATO = false;
+
+/**
+ * Android records AAC (it cannot record WAV) and the decoder in front of Whisper loses the first ~0.3 s
+ * of an AAC file: "Hello, my name is Anna" became "My name is Anna" (measured on the Mac with the same
+ * QVAC SDK; WAV loses nothing). So on Android the recorder starts this long before the screen says
+ * "speak": the lost part is only silence. Meanwhile the screen shows "Accendo il microfono…".
+ */
+export const PREAVVIO_ANDROID_MS = Platform.OS === 'android' ? 600 : 0;
 
 const OPZIONI: RecordingOptions = {
   extension: '.wav',
@@ -99,6 +107,10 @@ export function useMicrofono(onFine: (uri: string | null) => void) {
         await registratore.prepareToRecordAsync();
         registratore.record();
         attivo.current = true;
+        if (PREAVVIO_ANDROID_MS) {
+          await new Promise((fatto) => setTimeout(fatto, PREAVVIO_ANDROID_MS));
+          if (!attivo.current) return; // stopped or left during the wait
+        }
         ascolto.current = nuovoAscolto(Date.now());
         setStato('registra');
         timer.current = setInterval(() => {

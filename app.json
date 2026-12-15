@@ -14,13 +14,20 @@
       }
     },
     "android": {
+      "package": "com.scuolainglese.app",
+      "versionCode": 1,
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#1D3A6E",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -41,7 +48,8 @@
       ],
       "expo-router",
       "expo-font",
-      "./plugins/ios-native.js"
+      "./plugins/ios-native.js",
+      "./plugins/android-native.js"
     ],
     "scheme": "scuolainglese"
   }

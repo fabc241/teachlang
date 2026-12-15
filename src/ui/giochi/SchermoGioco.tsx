@@ -10,6 +10,7 @@ import { it } from '@/i18n/it';
 import { giornoLocale, serieDaMostrare, stelle, type TipoGioco } from '@/progress/logica';
 import { useProgressi } from '@/progress/store';
 import { Icona } from '../componenti';
+import { useIndietroAndroid } from '../indietroAndroid';
 import { conferma } from '../Pagina';
 import { Risultato } from '../Risultato';
 import { colori, spazi, testo } from '../tema';
@@ -36,6 +37,7 @@ export function SchermoGioco({
   fondo?: React.ReactNode;
   children: React.ReactNode;
 }) {
+  useIndietroAndroid(() => esciDalGioco(inCorso));
   const insets = useSafeAreaInsets();
   return (
     <View style={{ flex: 1, backgroundColor: colori.carta }}>
